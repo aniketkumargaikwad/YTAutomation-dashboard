@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-28T18:15:28Z",
- "stats_updated_at": "2026-11-28T18:15:28Z",
+ "generated_at": "2026-11-28T19:15:32Z",
+ "stats_updated_at": "2026-11-28T19:15:32Z",
  "budget": {
   "cap": 5,
   "left": 5,
@@ -29,13 +29,13 @@
     "name": "Five Stars Deep",
     "subscribers": 0,
     "views": 257,
-    "videos": 10,
+    "videos": 11,
     "source": "rss"
    },
    "totals": {
     "published": 11,
     "queued": 2,
-    "views": 256,
+    "views": 257,
     "likes": 14
    },
    "today": {
@@ -60,10 +60,16 @@
      "streamer": "Fanum",
      "score": 58.0,
      "url": "https://www.youtube.com/shorts/7rPWnpSjIAc",
-     "views": null,
-     "likes": null,
-     "comments": null,
-     "history": [],
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "history": [
+      [
+       "2026-11-28T19:15:32Z",
+       0,
+       0
+      ]
+     ],
      "seconds": 32.0,
      "source_url": "https://www.twitch.tv/videos/2939012870"
     },
@@ -183,7 +189,7 @@
      "streamer": "KaiCenat",
      "score": 66.0,
      "url": "https://www.youtube.com/shorts/tDI-ZrDlpJA",
-     "views": 3,
+     "views": 4,
      "likes": 0,
      "comments": 0,
      "history": [
@@ -603,14 +609,14 @@
    "stats": {
     "name": "Meltdown On Stream",
     "subscribers": 2,
-    "views": 3781,
+    "views": 3880,
     "videos": 4,
     "source": "rss"
    },
    "totals": {
     "published": 4,
     "queued": 3,
-    "views": 3880,
+    "views": 3873,
     "likes": 53
    },
    "today": {
@@ -634,7 +640,7 @@
      "streamer": "xQc",
      "score": 62.0,
      "url": "https://www.youtube.com/shorts/YdetazbrqW0",
-     "views": 1357,
+     "views": 1350,
      "likes": 22,
      "comments": 0,
      "history": [
@@ -1504,7 +1510,7 @@
     "likes": 3
    },
    "today": {
-    "date": "2026-11-28",
+    "date": "2026-11-29",
     "count": 1,
     "slots": [
      20
@@ -1787,7 +1793,7 @@
      "thumb_sm": "thumbs/sm/53009a8cd559.jpg",
      "score": 78,
      "seconds": 22.53,
-     "eta": null,
+     "eta": "2026-12-01T14:30:00Z",
      "thumb": "thumbs/53009a8cd559.jpg",
      "thumb_text": "STOP DOOMSCROLLING",
      "tags": [
@@ -1973,25 +1979,26 @@
    "review": [],
    "slots_waiting": [
     "2026-11-29T14:30:00Z",
-    "2026-11-30T14:30:00Z"
+    "2026-11-30T14:30:00Z",
+    "2026-12-01T14:30:00Z"
    ]
   }
  },
  "learned": {
-  "samples": 19,
-  "overall": 2.467,
+  "samples": 20,
+  "overall": 2.436,
   "style": {
    "stack": {
-    "n": 8,
-    "mean_log_views": 2.102,
+    "n": 9,
+    "mean_log_views": 2.072,
     "median_views": 4,
-    "weight": 0.694
+    "weight": 0.695
    },
    "fullframe": {
     "n": 6,
     "mean_log_views": 1.771,
     "median_views": 5,
-    "weight": 0.5
+    "weight": 0.514
    },
    "hookcard": {
     "n": 5,
@@ -2005,7 +2012,7 @@
     "n": 9,
     "mean_log_views": 2.129,
     "median_views": 5,
-    "weight": 0.713
+    "weight": 0.736
    },
    "CarryMinati": {
     "n": 4,
@@ -2033,8 +2040,14 @@
    },
    "KaiCenat": {
     "n": 1,
-    "mean_log_views": 1.386,
-    "median_views": 3,
+    "mean_log_views": 1.609,
+    "median_views": 4,
+    "weight": 1.0
+   },
+   "Jynxzi": {
+    "n": 1,
+    "mean_log_views": 1.609,
+    "median_views": 4,
     "weight": 1.0
    }
   },
@@ -2052,9 +2065,9 @@
     "weight": 1.0
    },
    "13": {
-    "n": 4,
-    "mean_log_views": 1.454,
-    "median_views": 3,
+    "n": 5,
+    "mean_log_views": 1.53,
+    "median_views": 4,
     "weight": 0.5
    },
    "18": {
