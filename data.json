@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-28T20:15:38Z",
- "stats_updated_at": "2026-11-28T20:15:38Z",
+ "generated_at": "2026-11-28T21:15:34Z",
+ "stats_updated_at": "2026-11-28T21:15:34Z",
  "budget": {
   "cap": 5,
   "left": 5,
@@ -616,7 +616,7 @@
    "totals": {
     "published": 4,
     "queued": 3,
-    "views": 3910,
+    "views": 3900,
     "likes": 53
    },
    "today": {
@@ -640,7 +640,7 @@
      "streamer": "xQc",
      "score": 62.0,
      "url": "https://www.youtube.com/shorts/YdetazbrqW0",
-     "views": 1387,
+     "views": 1377,
      "likes": 22,
      "comments": 0,
      "history": [
