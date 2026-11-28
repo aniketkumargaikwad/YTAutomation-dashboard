@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-28T21:15:34Z",
- "stats_updated_at": "2026-11-28T21:15:34Z",
+ "generated_at": "2026-11-28T22:15:26Z",
+ "stats_updated_at": "2026-11-28T22:15:26Z",
  "budget": {
   "cap": 5,
   "left": 5,
@@ -201,6 +201,11 @@
       [
        "2026-11-27T12:15:33Z",
        3,
+       0
+      ],
+      [
+       "2026-11-28T22:15:26Z",
+       4,
        0
       ]
      ],
@@ -609,14 +614,14 @@
    "stats": {
     "name": "Meltdown On Stream",
     "subscribers": 2,
-    "views": 3880,
+    "views": 3919,
     "videos": 4,
     "source": "rss"
    },
    "totals": {
     "published": 4,
     "queued": 3,
-    "views": 3900,
+    "views": 3919,
     "likes": 53
    },
    "today": {
@@ -640,7 +645,7 @@
      "streamer": "xQc",
      "score": 62.0,
      "url": "https://www.youtube.com/shorts/YdetazbrqW0",
-     "views": 1377,
+     "views": 1396,
      "likes": 22,
      "comments": 0,
      "history": [
@@ -657,6 +662,11 @@
       [
        "2026-11-28T14:15:46Z",
        1147,
+       22
+      ],
+      [
+       "2026-11-28T22:15:26Z",
+       1396,
        22
       ]
      ],
@@ -1500,7 +1510,7 @@
     "name": "Gully wanted",
     "subscribers": 0,
     "views": 15,
-    "videos": 4,
+    "videos": 5,
     "source": "rss"
    },
    "totals": {
