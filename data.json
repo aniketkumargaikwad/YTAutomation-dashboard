@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-11-28T22:15:26Z",
- "stats_updated_at": "2026-11-28T22:15:26Z",
+ "generated_at": "2026-11-28T23:15:33Z",
+ "stats_updated_at": "2026-11-28T23:15:33Z",
  "budget": {
   "cap": 5,
   "left": 5,
   "next_free": null,
   "api": {
-   "left": 4,
+   "left": 3,
    "cap": 6,
    "resets": "2026-11-29T08:00:00Z",
    "channels": [
@@ -33,8 +33,8 @@
     "source": "rss"
    },
    "totals": {
-    "published": 11,
-    "queued": 2,
+    "published": 12,
+    "queued": 1,
     "views": 257,
     "likes": 14
    },
@@ -47,6 +47,26 @@
     ]
    },
    "published": [
+    {
+     "title": "KaiCenat Loses It When Speed Won't Call His Car 😭 | GTA 6",
+     "published_at": "2026-11-28T23:15:33Z",
+     "slot": "2026-11-28@18",
+     "youtube_id": "mQM3BDKULIc",
+     "thumb": "thumbs/6ab74cabd89a.jpg",
+     "thumb_alt": "https://i.ytimg.com/vi/mQM3BDKULIc/hqdefault.jpg",
+     "thumb_sm": "thumbs/sm/6ab74cabd89a.jpg",
+     "thumb_text": "CALL YOUR CAR",
+     "style": "stack",
+     "streamer": "KaiCenat",
+     "score": 55.0,
+     "url": "https://www.youtube.com/shorts/mQM3BDKULIc",
+     "views": null,
+     "likes": null,
+     "comments": null,
+     "history": [],
+     "seconds": 33.0,
+     "source_url": "https://www.twitch.tv/videos/2939504732"
+    },
     {
      "title": "Fanum Gets FRIED at the Tanning Booth, GTA 6 Style 💀",
      "published_at": "2026-11-28T18:15:28Z",
@@ -521,44 +541,6 @@
    ],
    "queue": [
     {
-     "id": "6ab74cabd89a",
-     "title": "KaiCenat Loses It When Speed Won't Call His Car 😭 | GTA 6",
-     "streamer": "KaiCenat",
-     "style": "stack",
-     "thumb_sm": "thumbs/sm/6ab74cabd89a.jpg",
-     "score": 55.0,
-     "seconds": 33.0,
-     "eta": "2026-11-28T23:00:00Z",
-     "thumb": "thumbs/6ab74cabd89a.jpg",
-     "thumb_text": "CALL YOUR CAR",
-     "tags": [
-      "kaicenat",
-      "kai cenat",
-      "speed",
-      "ishowspeed",
-      "gta 6",
-      "call your car",
-      "gta 6 race",
-      "streamer rage",
-      "gta 6 funny moments",
-      "gta vi",
-      "gta 6 gameplay",
-      "gta 6 shorts",
-      "streamer clips"
-     ],
-     "description": "Kai spams 'call your car' while Speed just stalls in GTA 6. Who's the worst teammate?\n\n🎮 Streamer: KaiCenat\n📺 Full stream: https://www.twitch.tv/videos/2939504732\n\nClipped with credit. All rights belong to the streamer.\n\n#gta6 #shorts #KaiCenat #Speed #Streamer #Funny",
-     "drive_id": "10wfXqKpfDTDr_j3_tu0sb8IxBOD1KTfW",
-     "review": "approved",
-     "why": "Kai's escalating chat-fueled rage at Speed not calling his car, ending in a shout-down, is chaotic and quotable.",
-     "hook2": "IT GETS WORSE",
-     "end_text": "NO WAY",
-     "next": false,
-     "created_at": "2026-11-26T04:04:42Z",
-     "source_url": "https://www.twitch.tv/videos/2939504732",
-     "v2": true,
-     "hd": true
-    },
-    {
      "id": "fb49520ebb9f",
      "title": "Fanum Robs a Store in GTA 6: \"Nobody's Gonna Die\" 😳",
      "streamer": "Fanum",
@@ -599,7 +581,6 @@
    ],
    "review": [],
    "slots_waiting": [
-    "2026-11-28T23:00:00Z",
     "2026-11-29T18:00:00Z",
     "2026-11-29T23:00:00Z",
     "2026-11-30T18:00:00Z",
@@ -1995,25 +1976,25 @@
   }
  },
  "learned": {
-  "samples": 20,
-  "overall": 2.436,
+  "samples": 21,
+  "overall": 2.665,
   "style": {
    "stack": {
     "n": 9,
     "mean_log_views": 2.072,
     "median_views": 4,
-    "weight": 0.695
+    "weight": 0.553
    },
    "fullframe": {
     "n": 6,
     "mean_log_views": 1.771,
     "median_views": 5,
-    "weight": 0.514
+    "weight": 0.5
    },
    "hookcard": {
-    "n": 5,
-    "mean_log_views": 3.889,
-    "median_views": 10,
+    "n": 6,
+    "mean_log_views": 4.447,
+    "median_views": 114,
     "weight": 2.0
    }
   },
@@ -2022,7 +2003,7 @@
     "n": 9,
     "mean_log_views": 2.129,
     "median_views": 5,
-    "weight": 0.736
+    "weight": 0.586
    },
    "CarryMinati": {
     "n": 4,
@@ -2058,6 +2039,12 @@
     "n": 1,
     "mean_log_views": 1.609,
     "median_views": 4,
+    "weight": 1.0
+   },
+   "xQc": {
+    "n": 1,
+    "mean_log_views": 7.242,
+    "median_views": 1396,
     "weight": 1.0
    }
   },
@@ -2097,10 +2084,23 @@
     "mean_log_views": 1.666,
     "median_views": 4,
     "weight": 1.0
+   },
+   "17": {
+    "n": 1,
+    "mean_log_views": 7.242,
+    "median_views": 1396,
+    "weight": 1.0
    }
   }
  },
  "runs": [
+  {
+   "job": "publish",
+   "at": "2026-11-28T23:16:28Z",
+   "status": "ok",
+   "message": "fivestars: KaiCenat Loses It When Speed Won't Call His Car 😭 | GTA 6 (via own uploader)",
+   "slot": "2026-11-28@18"
+  },
   {
    "job": "publish",
    "at": "2026-11-28T18:16:33Z",
@@ -2346,12 +2346,6 @@
    "at": "2026-11-26T08:45:54Z",
    "status": "ok",
    "message": "1 change(s): reject fivestars: KaiCenat Catches Speed CHEATING Before the Race?! 😳 | GTA 6"
-  },
-  {
-   "job": "review",
-   "at": "2026-11-26T08:45:16Z",
-   "status": "ok",
-   "message": "1 change(s): approve fivestars: KaiCenat Loses It When Speed Won't Call His Car 😭 | GTA 6"
   }
  ]
 }
