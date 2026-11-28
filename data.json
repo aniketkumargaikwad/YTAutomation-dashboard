@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-28T19:55:56Z",
- "stats_updated_at": "2026-11-28T19:55:56Z",
+ "generated_at": "2026-11-28T20:15:38Z",
+ "stats_updated_at": "2026-11-28T20:15:38Z",
  "budget": {
   "cap": 5,
   "left": 5,
@@ -616,7 +616,7 @@
    "totals": {
     "published": 4,
     "queued": 3,
-    "views": 3873,
+    "views": 3910,
     "likes": 53
    },
    "today": {
@@ -640,7 +640,7 @@
      "streamer": "xQc",
      "score": 62.0,
      "url": "https://www.youtube.com/shorts/YdetazbrqW0",
-     "views": 1350,
+     "views": 1387,
      "likes": 22,
      "comments": 0,
      "history": [
@@ -1500,7 +1500,7 @@
     "name": "Gully wanted",
     "subscribers": 0,
     "views": 15,
-    "videos": 5,
+    "videos": 4,
     "source": "rss"
    },
    "totals": {
