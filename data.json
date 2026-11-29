@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-29T01:15:34Z",
- "stats_updated_at": "2026-11-29T01:15:34Z",
+ "generated_at": "2026-11-29T02:15:34Z",
+ "stats_updated_at": "2026-11-29T02:15:34Z",
  "budget": {
   "cap": 5,
   "left": 5,
@@ -608,7 +608,7 @@
    "totals": {
     "published": 5,
     "queued": 2,
-    "views": 3945,
+    "views": 3936,
     "likes": 53
    },
    "today": {
@@ -658,7 +658,7 @@
      "streamer": "xQc",
      "score": 62.0,
      "url": "https://www.youtube.com/shorts/YdetazbrqW0",
-     "views": 1422,
+     "views": 1413,
      "likes": 22,
      "comments": 0,
      "history": [
@@ -1138,10 +1138,16 @@
      "streamer": "iShowSpeed",
      "score": 71,
      "url": "https://www.youtube.com/shorts/xAT0gv9P_DY",
-     "views": null,
-     "likes": null,
-     "comments": null,
-     "history": [],
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "history": [
+      [
+       "2026-11-29T02:15:34Z",
+       0,
+       0
+      ]
+     ],
      "seconds": 32.73,
      "source_url": "https://youtu.be/kR8bhkVAgBY"
     },
@@ -1954,7 +1960,7 @@
  },
  "learned": {
   "samples": 23,
-  "overall": 2.512,
+  "overall": 2.511,
   "style": {
    "stack": {
     "n": 10,
@@ -1970,7 +1976,7 @@
    },
    "hookcard": {
     "n": 6,
-    "mean_log_views": 4.451,
+    "mean_log_views": 4.449,
     "median_views": 114,
     "weight": 2.0
    }
@@ -2020,8 +2026,8 @@
    },
    "xQc": {
     "n": 1,
-    "mean_log_views": 7.261,
-    "median_views": 1422,
+    "mean_log_views": 7.254,
+    "median_views": 1413,
     "weight": 1.0
    }
   },
@@ -2064,8 +2070,8 @@
    },
    "17": {
     "n": 1,
-    "mean_log_views": 7.261,
-    "median_views": 1422,
+    "mean_log_views": 7.254,
+    "median_views": 1413,
     "weight": 1.0
    }
   }
