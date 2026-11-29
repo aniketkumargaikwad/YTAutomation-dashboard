@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-29T20:26:33Z",
- "stats_updated_at": "2026-11-29T20:26:33Z",
+ "generated_at": "2026-11-29T21:15:45Z",
+ "stats_updated_at": "2026-11-29T21:15:45Z",
  "budget": {
   "cap": 5,
   "left": 5,
@@ -903,14 +903,14 @@
    "stats": {
     "name": "Meltdown On Stream",
     "subscribers": 2,
-    "views": 4321,
+    "views": 4326,
     "videos": 5,
     "source": "rss"
    },
    "totals": {
     "published": 5,
     "queued": 6,
-    "views": 4324,
+    "views": 4313,
     "likes": 57
    },
    "today": {
@@ -934,7 +934,7 @@
      "streamer": "CYR",
      "score": 52.0,
      "url": "https://www.youtube.com/shorts/ApPEW9ZSPgI",
-     "views": 356,
+     "views": 347,
      "likes": 3,
      "comments": 1,
      "history": [
@@ -975,7 +975,7 @@
      "streamer": "xQc",
      "score": 62.0,
      "url": "https://www.youtube.com/shorts/YdetazbrqW0",
-     "views": 1445,
+     "views": 1443,
      "likes": 23,
      "comments": 0,
      "history": [
@@ -2513,8 +2513,8 @@
    },
    "xQc": {
     "n": 1,
-    "mean_log_views": 7.277,
-    "median_views": 1445,
+    "mean_log_views": 7.275,
+    "median_views": 1443,
     "weight": 1.0
    },
    "Fanum": {
@@ -2563,8 +2563,8 @@
    },
    "17": {
     "n": 1,
-    "mean_log_views": 7.277,
-    "median_views": 1445,
+    "mean_log_views": 7.275,
+    "median_views": 1443,
     "weight": 1.0
    }
   }
