@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-29T10:15:50Z",
- "stats_updated_at": "2026-11-29T10:15:50Z",
+ "generated_at": "2026-11-29T12:15:38Z",
+ "stats_updated_at": "2026-11-29T12:15:38Z",
  "budget": {
   "cap": 5,
   "left": 5,
@@ -770,7 +770,7 @@
    "totals": {
     "published": 5,
     "queued": 2,
-    "views": 3966,
+    "views": 3969,
     "likes": 55
    },
    "today": {
@@ -794,7 +794,7 @@
      "streamer": "CYR",
      "score": 52.0,
      "url": "https://www.youtube.com/shorts/ApPEW9ZSPgI",
-     "views": 2,
+     "views": 4,
      "likes": 1,
      "comments": 1,
      "history": [
@@ -806,6 +806,11 @@
       [
        "2026-11-29T03:15:27Z",
        1,
+       1
+      ],
+      [
+       "2026-11-29T12:15:38Z",
+       4,
        1
       ]
      ],
@@ -825,7 +830,7 @@
      "streamer": "xQc",
      "score": 62.0,
      "url": "https://www.youtube.com/shorts/YdetazbrqW0",
-     "views": 1441,
+     "views": 1442,
      "likes": 23,
      "comments": 0,
      "history": [
@@ -853,6 +858,11 @@
        "2026-11-29T03:15:27Z",
        1422,
        22
+      ],
+      [
+       "2026-11-29T12:15:38Z",
+       1441,
+       23
       ]
      ],
      "seconds": 32.0,
@@ -2206,7 +2216,7 @@
    "xQc": {
     "n": 1,
     "mean_log_views": 7.274,
-    "median_views": 1441,
+    "median_views": 1442,
     "weight": 1.0
    }
   },
@@ -2250,7 +2260,7 @@
    "17": {
     "n": 1,
     "mean_log_views": 7.274,
-    "median_views": 1441,
+    "median_views": 1442,
     "weight": 1.0
    }
   }
