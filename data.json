@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-29T03:15:27Z",
- "stats_updated_at": "2026-11-29T03:15:27Z",
+ "generated_at": "2026-11-29T04:15:31Z",
+ "stats_updated_at": "2026-11-29T04:15:31Z",
  "budget": {
   "cap": 5,
   "left": 5,
@@ -768,7 +768,7 @@
    "totals": {
     "published": 5,
     "queued": 2,
-    "views": 3961,
+    "views": 3962,
     "likes": 55
    },
    "today": {
@@ -792,7 +792,7 @@
      "streamer": "CYR",
      "score": 52.0,
      "url": "https://www.youtube.com/shorts/ApPEW9ZSPgI",
-     "views": 1,
+     "views": 2,
      "likes": 1,
      "comments": 1,
      "history": [
@@ -1278,7 +1278,7 @@
     "name": "W In Chat",
     "subscribers": 0,
     "views": 24,
-    "videos": 6,
+    "videos": 5,
     "source": "rss"
    },
    "totals": {
