@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-11-29T17:15:32Z",
- "stats_updated_at": "2026-11-29T17:15:32Z",
+ "generated_at": "2026-11-29T18:15:24Z",
+ "stats_updated_at": "2026-11-29T18:15:24Z",
  "budget": {
   "cap": 5,
   "left": 5,
   "next_free": null,
   "api": {
-   "left": 5,
+   "left": 4,
    "cap": 6,
    "resets": "2026-11-30T08:00:00Z",
    "channels": [
@@ -33,8 +33,8 @@
     "source": "rss"
    },
    "totals": {
-    "published": 12,
-    "queued": 9,
+    "published": 13,
+    "queued": 8,
     "views": 258,
     "likes": 14
    },
@@ -47,6 +47,26 @@
     ]
    },
    "published": [
+    {
+     "title": "Fanum Robs a Store in GTA 6: \"Nobody's Gonna Die\" 😳",
+     "published_at": "2026-11-29T18:15:24Z",
+     "slot": "2026-11-29@13",
+     "youtube_id": "BKGe7wMNNnE",
+     "thumb": "thumbs/fb49520ebb9f.jpg",
+     "thumb_alt": "https://i.ytimg.com/vi/BKGe7wMNNnE/hqdefault.jpg",
+     "thumb_sm": "thumbs/sm/fb49520ebb9f.jpg",
+     "thumb_text": "NOBODY'S GONNA DIE",
+     "style": "stack",
+     "streamer": "Fanum",
+     "score": 52.0,
+     "url": "https://www.youtube.com/shorts/BKGe7wMNNnE",
+     "views": null,
+     "likes": null,
+     "comments": null,
+     "history": [],
+     "seconds": 29.8,
+     "source_url": "https://www.twitch.tv/videos/2939012870"
+    },
     {
      "title": "KaiCenat Loses It When Speed Won't Call His Car 😭 | GTA 6",
      "published_at": "2026-11-28T23:15:33Z",
@@ -550,46 +570,7 @@
      "source_url": "https://www.youtube.com/live/OIeLbmyraRQ"
     }
    ],
-   "queue": [
-    {
-     "id": "fb49520ebb9f",
-     "title": "Fanum Robs a Store in GTA 6: \"Nobody's Gonna Die\" 😳",
-     "streamer": "Fanum",
-     "style": "stack",
-     "thumb_sm": "thumbs/sm/fb49520ebb9f.jpg",
-     "score": 52.0,
-     "seconds": 29.8,
-     "eta": "2026-11-29T18:00:00Z",
-     "thumb": "thumbs/fb49520ebb9f.jpg",
-     "thumb_text": "NOBODY'S GONNA DIE",
-     "tags": [
-      "fanum",
-      "fanum gta 6",
-      "gta 6",
-      "gta 6 robbery",
-      "gta 6 store robbery",
-      "fanum robs store",
-      "gta 6 funny moments",
-      "streamer gta 6",
-      "gta 6 clips",
-      "gta vi",
-      "gta 6 gameplay",
-      "gta 6 shorts",
-      "streamer clips"
-     ],
-     "description": "Fanum goes full robber and the clerk has no clue what's coming. Would you rob the store too?\n\n🎮 Streamer: Fanum\n📺 Full stream: https://www.twitch.tv/videos/2939012870\n\nClipped with credit. All rights belong to the streamer.\n\n#gta6 #shorts #Fanum #GTAOnline #Gaming #Funny",
-     "drive_id": "1xlaNwi8VeK5_FP4DTo88o_lzEd9Z5Rm6",
-     "review": "approved",
-     "why": "A tense robbery with Fanum talking the clerk down, ending on a shocked 'Oh my god' reaction.",
-     "hook2": "THE CLERK'S FACE",
-     "end_text": "BUSTED",
-     "next": false,
-     "created_at": "2026-11-27T15:53:56Z",
-     "source_url": "https://www.twitch.tv/videos/2939012870",
-     "v2": true,
-     "hd": true
-    }
-   ],
+   "queue": [],
    "review": [
     {
      "id": "a447ad8cee3d",
@@ -901,7 +882,6 @@
     }
    ],
    "slots_waiting": [
-    "2026-11-29T18:00:00Z",
     "2026-11-29T23:00:00Z",
     "2026-11-30T18:00:00Z",
     "2026-11-30T23:00:00Z",
@@ -917,15 +897,15 @@
    "stats": {
     "name": "Meltdown On Stream",
     "subscribers": 2,
-    "views": 4237,
+    "views": 4258,
     "videos": 5,
     "source": "rss"
    },
    "totals": {
     "published": 5,
     "queued": 6,
-    "views": 4237,
-    "likes": 58
+    "views": 4258,
+    "likes": 57
    },
    "today": {
     "date": "2026-11-29",
@@ -948,8 +928,8 @@
      "streamer": "CYR",
      "score": 52.0,
      "url": "https://www.youtube.com/shorts/ApPEW9ZSPgI",
-     "views": 272,
-     "likes": 4,
+     "views": 293,
+     "likes": 3,
      "comments": 1,
      "history": [
       [
@@ -1601,7 +1581,7 @@
    "totals": {
     "published": 6,
     "queued": 3,
-    "views": 24,
+    "views": 25,
     "likes": 8
    },
    "today": {
@@ -1656,7 +1636,7 @@
      "streamer": "iShowSpeed",
      "score": 76,
      "url": "https://www.youtube.com/shorts/pwlp6sEIePQ",
-     "views": 2,
+     "views": 3,
      "likes": 1,
      "comments": 0,
      "history": [
@@ -2440,17 +2420,17 @@
  },
  "learned": {
   "samples": 24,
-  "overall": 2.408,
+  "overall": 2.419,
   "style": {
    "stack": {
     "n": 10,
     "mean_log_views": 1.934,
     "median_views": 4,
-    "weight": 0.623
+    "weight": 0.615
    },
    "fullframe": {
     "n": 7,
-    "mean_log_views": 1.675,
+    "mean_log_views": 1.716,
     "median_views": 5,
     "weight": 0.5
    },
@@ -2464,9 +2444,9 @@
   "streamer": {
    "iShowSpeed": {
     "n": 10,
-    "mean_log_views": 2.026,
+    "mean_log_views": 2.055,
     "median_views": 5,
-    "weight": 0.683
+    "weight": 0.695
    },
    "CarryMinati": {
     "n": 5,
@@ -2544,7 +2524,7 @@
    },
    "19": {
     "n": 3,
-    "mean_log_views": 1.477,
+    "mean_log_views": 1.573,
     "median_views": 3,
     "weight": 1.0
    },
@@ -2557,6 +2537,13 @@
   }
  },
  "runs": [
+  {
+   "job": "publish",
+   "at": "2026-11-29T18:15:51Z",
+   "status": "ok",
+   "message": "fivestars: Fanum Robs a Store in GTA 6: \"Nobody's Gonna Die\" 😳 (via own uploader)",
+   "slot": "2026-11-29@13"
+  },
   {
    "job": "produce",
    "at": "2026-11-29T15:39:43Z",
@@ -2806,12 +2793,6 @@
    "at": "2026-11-26T08:48:35Z",
    "status": "ok",
    "message": "1 change(s): approve winchat: Speed's First GTA 6 Flight Ends in a Rainbow 🌈"
-  },
-  {
-   "job": "review",
-   "at": "2026-11-26T08:48:18Z",
-   "status": "ok",
-   "message": "1 change(s): approve winchat: Speed's First 5 Minutes of GTA 6 Went Wrong 💀"
   }
  ]
 }
