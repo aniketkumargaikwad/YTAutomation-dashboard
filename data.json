@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-29T01:13:34Z",
- "stats_updated_at": "2026-11-29T01:13:34Z",
+ "generated_at": "2026-11-29T01:15:34Z",
+ "stats_updated_at": "2026-11-29T01:15:34Z",
  "budget": {
   "cap": 5,
   "left": 5,
@@ -608,7 +608,7 @@
    "totals": {
     "published": 5,
     "queued": 2,
-    "views": 3936,
+    "views": 3945,
     "likes": 53
    },
    "today": {
@@ -658,7 +658,7 @@
      "streamer": "xQc",
      "score": 62.0,
      "url": "https://www.youtube.com/shorts/YdetazbrqW0",
-     "views": 1413,
+     "views": 1422,
      "likes": 22,
      "comments": 0,
      "history": [
@@ -1108,7 +1108,7 @@
     "name": "W In Chat",
     "subscribers": 0,
     "views": 23,
-    "videos": 5,
+    "videos": 6,
     "source": "rss"
    },
    "totals": {
@@ -1954,7 +1954,7 @@
  },
  "learned": {
   "samples": 23,
-  "overall": 2.511,
+  "overall": 2.512,
   "style": {
    "stack": {
     "n": 10,
@@ -1970,7 +1970,7 @@
    },
    "hookcard": {
     "n": 6,
-    "mean_log_views": 4.449,
+    "mean_log_views": 4.451,
     "median_views": 114,
     "weight": 2.0
    }
@@ -2020,8 +2020,8 @@
    },
    "xQc": {
     "n": 1,
-    "mean_log_views": 7.254,
-    "median_views": 1413,
+    "mean_log_views": 7.261,
+    "median_views": 1422,
     "weight": 1.0
    }
   },
@@ -2064,8 +2064,8 @@
    },
    "17": {
     "n": 1,
-    "mean_log_views": 7.254,
-    "median_views": 1413,
+    "mean_log_views": 7.261,
+    "median_views": 1422,
     "weight": 1.0
    }
   }
