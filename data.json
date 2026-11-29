@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-11-29T22:15:33Z",
- "stats_updated_at": "2026-11-29T22:15:33Z",
+ "generated_at": "2026-11-29T23:15:39Z",
+ "stats_updated_at": "2026-11-29T23:15:39Z",
  "budget": {
   "cap": 5,
   "left": 5,
   "next_free": null,
   "api": {
-   "left": 4,
+   "left": 3,
    "cap": 6,
    "resets": "2026-11-30T08:00:00Z",
    "channels": [
@@ -903,14 +903,14 @@
    "stats": {
     "name": "Meltdown On Stream",
     "subscribers": 2,
-    "views": 4326,
+    "views": 4358,
     "videos": 5,
     "source": "rss"
    },
    "totals": {
-    "published": 5,
-    "queued": 6,
-    "views": 4324,
+    "published": 6,
+    "queued": 5,
+    "views": 4358,
     "likes": 57
    },
    "today": {
@@ -921,6 +921,26 @@
     ]
    },
    "published": [
+    {
+     "title": "xQc Opens the GTA 6 Heist Bag and Loses It 😭",
+     "published_at": "2026-11-29T23:15:39Z",
+     "slot": "2026-11-29@18",
+     "youtube_id": "A1iDh_-X2mc",
+     "thumb": "thumbs/d0baf187300e.jpg",
+     "thumb_alt": "https://i.ytimg.com/vi/A1iDh_-X2mc/hqdefault.jpg",
+     "thumb_sm": "thumbs/sm/d0baf187300e.jpg",
+     "thumb_text": "BAG IS EMPTY",
+     "style": "hookcard",
+     "streamer": "xQc",
+     "score": 58.0,
+     "url": "https://www.youtube.com/shorts/A1iDh_-X2mc",
+     "views": null,
+     "likes": null,
+     "comments": null,
+     "history": [],
+     "seconds": 31.5,
+     "source_url": "https://www.twitch.tv/videos/2937629817"
+    },
     {
      "title": "CYR Photographs a GTA 6 NPC and She Says \"I Know You're Real\" 😳",
      "published_at": "2026-11-29T00:15:27Z",
@@ -934,7 +954,7 @@
      "streamer": "CYR",
      "score": 52.0,
      "url": "https://www.youtube.com/shorts/ApPEW9ZSPgI",
-     "views": 356,
+     "views": 388,
      "likes": 3,
      "comments": 1,
      "history": [
@@ -975,7 +995,7 @@
      "streamer": "xQc",
      "score": 62.0,
      "url": "https://www.youtube.com/shorts/YdetazbrqW0",
-     "views": 1445,
+     "views": 1447,
      "likes": 23,
      "comments": 0,
      "history": [
@@ -1349,44 +1369,6 @@
    ],
    "queue": [
     {
-     "id": "d0baf187300e",
-     "title": "xQc Opens the GTA 6 Heist Bag and Loses It 😭",
-     "streamer": "xQc",
-     "style": "hookcard",
-     "thumb_sm": "thumbs/sm/d0baf187300e.jpg",
-     "score": 58.0,
-     "seconds": 31.5,
-     "eta": "2026-11-29T23:00:00Z",
-     "thumb": "thumbs/d0baf187300e.jpg",
-     "thumb_text": "BAG IS EMPTY",
-     "tags": [
-      "xqc",
-      "gta 6",
-      "gta 6 heist",
-      "gta 6 airport",
-      "xqc gta 6",
-      "empty bag",
-      "gta 6 funny moments",
-      "xqc rage",
-      "gta 6 stream clips",
-      "gta vi",
-      "gta 6 gameplay",
-      "gta 6 shorts",
-      "streamer clips"
-     ],
-     "description": "xQc opens the heist bag and there's no money, then shots ring out. Would you have run too?\n\n🎮 Streamer: xQc\n📺 Full stream: https://www.twitch.tv/videos/2937629817\n\nClipped with credit. All rights belong to the streamer.\n\n#gta6 #shorts #streamer #gta6gameplay #gtavi #heist",
-     "drive_id": "1z6OFjLAEExrZnoYgrlT6rjjePg_Zw80u",
-     "review": "approved",
-     "why": "Payoff of the bag reveal flows straight into shouting and chaos on the tarmac, backed by a volume spike.",
-     "hook2": "IT GETS WORSE",
-     "end_text": "NO WAY",
-     "next": false,
-     "created_at": "2026-11-26T16:11:45Z",
-     "source_url": "https://www.twitch.tv/videos/2937629817",
-     "v2": true,
-     "hd": true
-    },
-    {
      "id": "faf43afb006a",
      "title": "xQc Won't Stop Checking Bags in GTA 6 and It Costs Him 😳",
      "streamer": "xQc",
@@ -1577,7 +1559,6 @@
     }
    ],
    "slots_waiting": [
-    "2026-11-29T23:00:00Z",
     "2026-11-30T23:00:00Z",
     "2026-12-01T23:00:00Z"
    ]
@@ -2446,20 +2427,20 @@
   }
  },
  "learned": {
-  "samples": 25,
-  "overall": 2.323,
+  "samples": 26,
+  "overall": 2.26,
   "style": {
    "stack": {
-    "n": 11,
-    "mean_log_views": 1.758,
+    "n": 12,
+    "mean_log_views": 1.669,
     "median_views": 4,
-    "weight": 0.569
+    "weight": 0.554
    },
    "fullframe": {
     "n": 7,
     "mean_log_views": 1.716,
     "median_views": 5,
-    "weight": 0.545
+    "weight": 0.58
    },
    "hookcard": {
     "n": 7,
@@ -2473,7 +2454,7 @@
     "n": 10,
     "mean_log_views": 2.055,
     "median_views": 5,
-    "weight": 0.765
+    "weight": 0.815
    },
    "CarryMinati": {
     "n": 5,
@@ -2500,9 +2481,9 @@
     "weight": 1.0
    },
    "KaiCenat": {
-    "n": 2,
-    "mean_log_views": 1.151,
-    "median_views": 2,
+    "n": 3,
+    "mean_log_views": 0.999,
+    "median_views": 1,
     "weight": 1.0
    },
    "Jynxzi": {
@@ -2513,8 +2494,8 @@
    },
    "xQc": {
     "n": 1,
-    "mean_log_views": 7.277,
-    "median_views": 1445,
+    "mean_log_views": 7.278,
+    "median_views": 1447,
     "weight": 1.0
    },
    "Fanum": {
@@ -2544,9 +2525,9 @@
     "weight": 0.5
    },
    "18": {
-    "n": 5,
-    "mean_log_views": 3.795,
-    "median_views": 10,
+    "n": 6,
+    "mean_log_views": 3.278,
+    "median_views": 6,
     "weight": 2.0
    },
    "20": {
@@ -2563,13 +2544,26 @@
    },
    "17": {
     "n": 1,
-    "mean_log_views": 7.277,
-    "median_views": 1445,
+    "mean_log_views": 7.278,
+    "median_views": 1447,
     "weight": 1.0
    }
   }
  },
  "runs": [
+  {
+   "job": "publish",
+   "at": "2026-11-29T23:16:37Z",
+   "status": "ok",
+   "message": "meltdown: xQc Opens the GTA 6 Heist Bag and Loses It 😭 (via own uploader)",
+   "slot": "2026-11-29@18"
+  },
+  {
+   "job": "publish",
+   "at": "2026-11-29T23:15:48Z",
+   "status": "warn",
+   "message": "fivestars: slot 2026-11-29@18 skipped: no approved Shorts (8 waiting for your review on the dashboard)"
+  },
   {
    "job": "publish",
    "at": "2026-11-29T18:15:51Z",
@@ -2814,18 +2808,6 @@
    "at": "2026-11-26T08:48:54Z",
    "status": "ok",
    "message": "1 change(s): approve winchat: Speed Asked Chat If He Could Pee Mid-GTA 6 😭"
-  },
-  {
-   "job": "review",
-   "at": "2026-11-26T08:48:48Z",
-   "status": "ok",
-   "message": "1 change(s): reject fivestars: Speed's Friend Won't Risk His 50-Hour GTA 6 Save"
-  },
-  {
-   "job": "review",
-   "at": "2026-11-26T08:48:35Z",
-   "status": "ok",
-   "message": "1 change(s): approve winchat: Speed's First GTA 6 Flight Ends in a Rainbow 🌈"
   }
  ]
 }
