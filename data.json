@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-30T02:15:34Z",
- "stats_updated_at": "2026-11-30T02:15:34Z",
+ "generated_at": "2026-11-30T02:41:20Z",
+ "stats_updated_at": "2026-11-30T02:41:20Z",
  "budget": {
   "cap": 5,
   "left": 5,
@@ -909,7 +909,7 @@
    "totals": {
     "published": 6,
     "queued": 5,
-    "views": 4391,
+    "views": 4403,
     "likes": 585
    },
    "today": {
@@ -959,7 +959,7 @@
      "streamer": "CYR",
      "score": 52.0,
      "url": "https://www.youtube.com/shorts/ApPEW9ZSPgI",
-     "views": 419,
+     "views": 431,
      "likes": 3,
      "comments": 1,
      "history": [
@@ -2433,13 +2433,13 @@
  },
  "learned": {
   "samples": 28,
-  "overall": 2.339,
+  "overall": 2.34,
   "style": {
    "stack": {
     "n": 12,
     "mean_log_views": 1.669,
     "median_views": 4,
-    "weight": 0.512
+    "weight": 0.511
    },
    "fullframe": {
     "n": 8,
@@ -2449,8 +2449,8 @@
    },
    "hookcard": {
     "n": 8,
-    "mean_log_views": 4.095,
-    "median_views": 67,
+    "mean_log_views": 4.099,
+    "median_views": 68,
     "weight": 2.0
    }
   },
@@ -2459,7 +2459,7 @@
     "n": 11,
     "mean_log_views": 1.931,
     "median_views": 5,
-    "weight": 0.665
+    "weight": 0.664
    },
    "CarryMinati": {
     "n": 5,
@@ -2481,8 +2481,8 @@
    },
    "CYR": {
     "n": 3,
-    "mean_log_views": 5.178,
-    "median_views": 419,
+    "mean_log_views": 5.187,
+    "median_views": 431,
     "weight": 1.0
    },
    "KaiCenat": {
@@ -2543,9 +2543,9 @@
    },
    "19": {
     "n": 4,
-    "mean_log_views": 2.69,
+    "mean_log_views": 2.697,
     "median_views": 4,
-    "weight": 1.42
+    "weight": 1.428
    },
    "17": {
     "n": 1,
