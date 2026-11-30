@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-30T03:07:43Z",
- "stats_updated_at": "2026-11-30T02:41:20Z",
+ "generated_at": "2026-11-30T03:15:38Z",
+ "stats_updated_at": "2026-11-30T03:15:38Z",
  "budget": {
   "cap": 5,
   "left": 5,
@@ -902,8 +902,8 @@
    "stats": {
     "name": "Meltdown On Stream",
     "subscribers": 2,
-    "views": 4391,
-    "videos": 6,
+    "views": 4403,
+    "videos": 5,
     "source": "rss"
    },
    "totals": {
@@ -1587,7 +1587,7 @@
     "name": "W In Chat",
     "subscribers": 0,
     "views": 25,
-    "videos": 7,
+    "videos": 6,
     "source": "rss"
    },
    "totals": {
