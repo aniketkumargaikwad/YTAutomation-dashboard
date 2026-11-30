@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-30T18:16:00Z",
- "stats_updated_at": "2026-11-30T18:16:00Z",
+ "generated_at": "2026-11-30T19:15:50Z",
+ "stats_updated_at": "2026-11-30T19:15:50Z",
  "budget": {
   "cap": 5,
   "left": 5,
@@ -2136,7 +2136,7 @@
     "likes": 3
    },
    "today": {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "count": 1,
     "slots": [
      19
@@ -2471,7 +2471,7 @@
      "thumb_sm": "thumbs/sm/823a74559558.jpg",
      "score": 72,
      "seconds": 27.7,
-     "eta": null,
+     "eta": "2026-12-03T13:30:00Z",
      "thumb": "thumbs/823a74559558.jpg",
      "thumb_text": "GTA 6 IS BAD?",
      "tags": [
@@ -2581,7 +2581,8 @@
    "review": [],
    "slots_waiting": [
     "2026-12-01T13:30:00Z",
-    "2026-12-02T13:30:00Z"
+    "2026-12-02T13:30:00Z",
+    "2026-12-03T13:30:00Z"
    ]
   }
  },
