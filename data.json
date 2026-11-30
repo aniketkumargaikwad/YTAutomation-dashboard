@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-11-30T22:15:40Z",
- "stats_updated_at": "2026-11-30T22:15:40Z",
+ "generated_at": "2026-11-30T23:15:26Z",
+ "stats_updated_at": "2026-11-30T23:15:26Z",
  "budget": {
   "cap": 5,
   "left": 5,
   "next_free": null,
   "api": {
-   "left": 5,
+   "left": 4,
    "cap": 6,
    "resets": "2026-12-01T08:00:00Z",
    "channels": [
@@ -908,8 +908,8 @@
     "source": "rss"
    },
    "totals": {
-    "published": 6,
-    "queued": 5,
+    "published": 7,
+    "queued": 4,
     "views": 4405,
     "likes": 57
    },
@@ -921,6 +921,26 @@
     ]
    },
    "published": [
+    {
+     "title": "xQc Won't Stop Checking Bags in GTA 6 and It Costs Him 😳",
+     "published_at": "2026-11-30T23:15:26Z",
+     "slot": "2026-11-30@18",
+     "youtube_id": "OUviOwrDNjY",
+     "thumb": "thumbs/faf43afb006a.jpg",
+     "thumb_alt": "https://i.ytimg.com/vi/OUviOwrDNjY/hqdefault.jpg",
+     "thumb_sm": "thumbs/sm/faf43afb006a.jpg",
+     "thumb_text": "NO TIME LEFT",
+     "style": "hookcard",
+     "streamer": "xQc",
+     "score": 52.0,
+     "url": "https://www.youtube.com/shorts/OUviOwrDNjY",
+     "views": null,
+     "likes": null,
+     "comments": null,
+     "history": [],
+     "seconds": 32.5,
+     "source_url": "https://www.twitch.tv/videos/2937629817"
+    },
     {
      "title": "xQc Opens the GTA 6 Heist Bag and Loses It 😭",
      "published_at": "2026-11-29T23:15:39Z",
@@ -1393,46 +1413,7 @@
      "source_url": "https://www.twitch.tv/videos/2936386266"
     }
    ],
-   "queue": [
-    {
-     "id": "faf43afb006a",
-     "title": "xQc Won't Stop Checking Bags in GTA 6 and It Costs Him 😳",
-     "streamer": "xQc",
-     "style": "hookcard",
-     "thumb_sm": "thumbs/sm/faf43afb006a.jpg",
-     "score": 52.0,
-     "seconds": 32.5,
-     "eta": "2026-11-30T23:00:00Z",
-     "thumb": "thumbs/faf43afb006a.jpg",
-     "thumb_text": "NO TIME LEFT",
-     "tags": [
-      "xqc",
-      "gta 6",
-      "gta 6 heist",
-      "gta 6 airport",
-      "xqc gta 6",
-      "gta 6 crew",
-      "gta 6 funny moments",
-      "xqc reaction",
-      "gta 6 stream clips",
-      "gta vi",
-      "gta 6 gameplay",
-      "gta 6 shorts",
-      "streamer clips"
-     ],
-     "description": "The crew yells there's no time, but xQc keeps checking the bags. Would you have let him?\n\n🎮 Streamer: xQc\n📺 Full stream: https://www.twitch.tv/videos/2937629817\n\nClipped with credit. All rights belong to the streamer.\n\n#gta6 #shorts #streamer #gta6gameplay #gtavi #heist",
-     "drive_id": "15PEO0ApsxQr8kuQYdO6dyBWdju4_j0I4",
-     "review": "approved",
-     "why": "Tense heist build with yelling and volume spikes, though the dialogue is hard to follow.",
-     "hook2": "WAIT FOR IT",
-     "end_text": "BUSTED",
-     "next": false,
-     "created_at": "2026-11-26T16:15:31Z",
-     "source_url": "https://www.twitch.tv/videos/2937629817",
-     "v2": true,
-     "hd": true
-    }
-   ],
+   "queue": [],
    "review": [
     {
      "id": "30154585c9db",
@@ -1585,7 +1566,6 @@
     }
    ],
    "slots_waiting": [
-    "2026-11-30T23:00:00Z",
     "2026-12-01T23:00:00Z",
     "2026-12-03T00:00:00Z"
    ]
@@ -2712,6 +2692,19 @@
  "runs": [
   {
    "job": "publish",
+   "at": "2026-11-30T23:16:28Z",
+   "status": "ok",
+   "message": "meltdown: xQc Won't Stop Checking Bags in GTA 6 and It Costs Him 😳 (via own uploader)",
+   "slot": "2026-11-30@18"
+  },
+  {
+   "job": "publish",
+   "at": "2026-11-30T23:15:36Z",
+   "status": "warn",
+   "message": "fivestars: slot 2026-11-30@18 skipped: no approved Shorts (8 waiting for your review on the dashboard)"
+  },
+  {
+   "job": "publish",
    "at": "2026-11-30T18:16:44Z",
    "status": "warn",
    "message": "fivestars: slot 2026-11-30@13 skipped: no approved Shorts (8 waiting for your review on the dashboard)"
@@ -2953,20 +2946,6 @@
    "status": "ok",
    "message": "winchat: Speed Found Out He Has a SON in GTA 6 😭 (via own uploader)",
    "slot": "2026-11-26@20"
-  },
-  {
-   "job": "publish",
-   "at": "2026-11-27T00:16:35Z",
-   "status": "ok",
-   "message": "fivestars: IShowSpeed BLAMES GTA 6 for Losing Rico 😂 (via own uploader)",
-   "slot": "2026-11-26@19"
-  },
-  {
-   "job": "publish",
-   "at": "2026-11-26T23:17:38Z",
-   "status": "ok",
-   "message": "meltdown: CYR Loses $407 in GTA 6 and Begs to Reload the Save 😂 (via own uploader)",
-   "slot": "2026-11-26@18"
   }
  ]
 }
