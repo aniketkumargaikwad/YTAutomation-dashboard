@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-11-30T04:15:39Z",
- "stats_updated_at": "2026-11-30T04:15:39Z",
+ "generated_at": "2026-11-30T12:15:26Z",
+ "stats_updated_at": "2026-11-30T12:15:26Z",
  "budget": {
   "cap": 5,
   "left": 5,
   "next_free": null,
   "api": {
-   "left": 2,
+   "left": 6,
    "cap": 6,
-   "resets": "2026-11-30T08:00:00Z",
+   "resets": "2026-12-01T08:00:00Z",
    "channels": [
     "Five Stars Deep",
     "Meltdown On Stream",
@@ -39,7 +39,7 @@
     "likes": 14
    },
    "today": {
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "count": 2,
     "slots": [
      13,
@@ -891,7 +891,9 @@
     "2026-11-30T18:00:00Z",
     "2026-11-30T23:00:00Z",
     "2026-12-01T18:00:00Z",
-    "2026-12-01T23:00:00Z"
+    "2026-12-01T23:00:00Z",
+    "2026-12-02T17:00:00Z",
+    "2026-12-02T23:00:00Z"
    ]
   },
   "meltdown": {
@@ -902,18 +904,18 @@
    "stats": {
     "name": "Meltdown On Stream",
     "subscribers": 2,
-    "views": 4403,
+    "views": 4405,
     "videos": 6,
     "source": "rss"
    },
    "totals": {
     "published": 6,
     "queued": 5,
-    "views": 4403,
-    "likes": 585
+    "views": 4405,
+    "likes": 57
    },
    "today": {
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "count": 1,
     "slots": [
      18
@@ -959,7 +961,7 @@
      "streamer": "CYR",
      "score": 52.0,
      "url": "https://www.youtube.com/shorts/ApPEW9ZSPgI",
-     "views": 431,
+     "views": 433,
      "likes": 3,
      "comments": 1,
      "history": [
@@ -987,6 +989,11 @@
        "2026-11-30T02:15:34Z",
        388,
        3
+      ],
+      [
+       "2026-11-30T12:15:26Z",
+       433,
+       3
       ]
      ],
      "seconds": 33.43,
@@ -1006,7 +1013,7 @@
      "score": 62.0,
      "url": "https://www.youtube.com/shorts/YdetazbrqW0",
      "views": 1449,
-     "likes": 551,
+     "likes": 23,
      "comments": 0,
      "history": [
       [
@@ -1048,6 +1055,11 @@
        "2026-11-30T02:15:34Z",
        1449,
        551
+      ],
+      [
+       "2026-11-30T12:15:26Z",
+       1449,
+       23
       ]
      ],
      "seconds": 32.0,
@@ -1575,7 +1587,8 @@
    ],
    "slots_waiting": [
     "2026-11-30T23:00:00Z",
-    "2026-12-01T23:00:00Z"
+    "2026-12-01T23:00:00Z",
+    "2026-12-03T00:00:00Z"
    ]
   },
   "winchat": {
@@ -1597,7 +1610,7 @@
     "likes": 7
    },
    "today": {
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "count": 1,
     "slots": [
      19
@@ -2100,7 +2113,8 @@
    ],
    "slots_waiting": [
     "2026-12-01T00:00:00Z",
-    "2026-12-02T00:00:00Z"
+    "2026-12-02T00:00:00Z",
+    "2026-12-03T00:00:00Z"
    ]
   },
   "hindi": {
@@ -2634,8 +2648,8 @@
    },
    "CYR": {
     "n": 3,
-    "mean_log_views": 5.187,
-    "median_views": 431,
+    "mean_log_views": 5.189,
+    "median_views": 433,
     "weight": 1.0
    },
    "KaiCenat": {
@@ -2696,9 +2710,9 @@
    },
    "19": {
     "n": 4,
-    "mean_log_views": 2.697,
+    "mean_log_views": 2.698,
     "median_views": 4,
-    "weight": 1.428
+    "weight": 1.43
    },
    "17": {
     "n": 1,
