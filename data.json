@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-11-29T23:15:39Z",
- "stats_updated_at": "2026-11-29T23:15:39Z",
+ "generated_at": "2026-11-30T00:15:37Z",
+ "stats_updated_at": "2026-11-30T00:15:37Z",
  "budget": {
   "cap": 5,
   "left": 5,
   "next_free": null,
   "api": {
-   "left": 3,
+   "left": 2,
    "cap": 6,
    "resets": "2026-11-30T08:00:00Z",
    "channels": [
@@ -903,14 +903,14 @@
    "stats": {
     "name": "Meltdown On Stream",
     "subscribers": 2,
-    "views": 4358,
-    "videos": 5,
+    "views": 4360,
+    "videos": 6,
     "source": "rss"
    },
    "totals": {
     "published": 6,
     "queued": 5,
-    "views": 4358,
+    "views": 4360,
     "likes": 57
    },
    "today": {
@@ -934,10 +934,16 @@
      "streamer": "xQc",
      "score": 58.0,
      "url": "https://www.youtube.com/shorts/A1iDh_-X2mc",
-     "views": null,
-     "likes": null,
-     "comments": null,
-     "history": [],
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "history": [
+      [
+       "2026-11-30T00:15:37Z",
+       0,
+       0
+      ]
+     ],
      "seconds": 31.5,
      "source_url": "https://www.twitch.tv/videos/2937629817"
     },
@@ -995,7 +1001,7 @@
      "streamer": "xQc",
      "score": 62.0,
      "url": "https://www.youtube.com/shorts/YdetazbrqW0",
-     "views": 1447,
+     "views": 1449,
      "likes": 23,
      "comments": 0,
      "history": [
@@ -1576,8 +1582,8 @@
     "source": "rss"
    },
    "totals": {
-    "published": 6,
-    "queued": 3,
+    "published": 7,
+    "queued": 2,
     "views": 25,
     "likes": 7
    },
@@ -1585,10 +1591,30 @@
     "date": "2026-11-29",
     "count": 1,
     "slots": [
-     20
+     19
     ]
    },
    "published": [
+    {
+     "title": "Speed Asked Chat If He Could Pee Mid-GTA 6 😭",
+     "published_at": "2026-11-30T00:15:37Z",
+     "slot": "2026-11-29@19",
+     "youtube_id": "IIMorzRwmsg",
+     "thumb": "thumbs/99305593a9b7.jpg",
+     "thumb_alt": "https://i.ytimg.com/vi/IIMorzRwmsg/hqdefault.jpg",
+     "thumb_sm": "thumbs/sm/99305593a9b7.jpg",
+     "thumb_text": "CAN I PEE?",
+     "style": "fullframe",
+     "streamer": "iShowSpeed",
+     "score": 66,
+     "url": "https://www.youtube.com/shorts/IIMorzRwmsg",
+     "views": null,
+     "likes": null,
+     "comments": null,
+     "history": [],
+     "seconds": 33.4,
+     "source_url": "https://youtu.be/kR8bhkVAgBY"
+    },
     {
      "title": "Speed's First GTA 6 Flight Ends in a Rainbow 🌈",
      "published_at": "2026-11-29T01:13:34Z",
@@ -1833,41 +1859,6 @@
    ],
    "queue": [
     {
-     "id": "99305593a9b7",
-     "title": "Speed Asked Chat If He Could Pee Mid-GTA 6 😭",
-     "streamer": "iShowSpeed",
-     "style": "fullframe",
-     "thumb_sm": "thumbs/sm/99305593a9b7.jpg",
-     "score": 66,
-     "seconds": 33.4,
-     "eta": "2026-11-30T01:00:00Z",
-     "thumb": "thumbs/99305593a9b7.jpg",
-     "thumb_text": "CAN I PEE?",
-     "tags": [
-      "ishowspeed",
-      "ishowspeed gta 6",
-      "gta 6 first time",
-      "gta 6 highlights",
-      "gta 6",
-      "gta vi",
-      "gta 6 gameplay",
-      "gta 6 funny moments",
-      "gta 6 shorts",
-      "streamer clips"
-     ],
-     "description": "A rage landing, then \"Chat, can I pee real quick or no?\" Chat said no. 💀\n\n🎮 Streamer: iShowSpeed\n📺 Full stream: https://youtu.be/kR8bhkVAgBY\n\nClipped with credit. All rights belong to the streamer.\n\n#gta6 #shorts #gaming #ishowspeed #streamer",
-     "drive_id": "102hLwyl7UrVDgTG4iyng2D8qNGrZMh-X",
-     "review": "approved",
-     "why": null,
-     "hook2": "HERE IT COMES",
-     "end_text": "NOT NOW",
-     "next": false,
-     "created_at": "2026-11-19T06:00:00Z",
-     "source_url": "https://youtu.be/kR8bhkVAgBY",
-     "v2": true,
-     "hd": true
-    },
-    {
      "id": "f8193af5abe3",
      "title": "Speed Can't Believe GTA 6 Graphics Are Real 🤯",
      "streamer": "iShowSpeed",
@@ -1875,7 +1866,7 @@
      "thumb_sm": "thumbs/sm/f8193af5abe3.jpg",
      "score": 62,
      "seconds": 19.83,
-     "eta": "2026-12-01T01:00:00Z",
+     "eta": "2026-12-01T00:00:00Z",
      "thumb": "thumbs/f8193af5abe3.jpg",
      "thumb_text": "THIS ISN'T REAL",
      "tags": [
@@ -1940,9 +1931,8 @@
    ],
    "review": [],
    "slots_waiting": [
-    "2026-11-30T01:00:00Z",
-    "2026-12-01T01:00:00Z",
-    "2026-12-02T01:00:00Z"
+    "2026-12-01T00:00:00Z",
+    "2026-12-02T00:00:00Z"
    ]
   },
   "hindi": {
@@ -1967,7 +1957,7 @@
     "date": "2026-11-30",
     "count": 1,
     "slots": [
-     20
+     19
     ]
    },
    "published": [
@@ -2197,7 +2187,7 @@
      "thumb_sm": "thumbs/sm/582c8df46323.jpg",
      "score": 80,
      "seconds": 33.4,
-     "eta": "2026-11-30T14:30:00Z",
+     "eta": "2026-11-30T13:30:00Z",
      "thumb": "thumbs/582c8df46323.jpg",
      "thumb_text": "TOO FAST BHAI",
      "tags": [
@@ -2235,7 +2225,7 @@
      "thumb_sm": "thumbs/sm/53009a8cd559.jpg",
      "score": 78,
      "seconds": 22.53,
-     "eta": "2026-12-01T14:30:00Z",
+     "eta": "2026-12-01T13:30:00Z",
      "thumb": "thumbs/53009a8cd559.jpg",
      "thumb_text": "STOP DOOMSCROLLING",
      "tags": [
@@ -2273,7 +2263,7 @@
      "thumb_sm": "thumbs/sm/621c0ca3cc43.jpg",
      "score": 76,
      "seconds": 33.4,
-     "eta": "2026-12-02T14:30:00Z",
+     "eta": "2026-12-02T13:30:00Z",
      "thumb": "thumbs/621c0ca3cc43.jpg",
      "thumb_text": "AM I DREAMING?",
      "tags": [
@@ -2420,32 +2410,32 @@
    ],
    "review": [],
    "slots_waiting": [
-    "2026-11-30T14:30:00Z",
-    "2026-12-01T14:30:00Z",
-    "2026-12-02T14:30:00Z"
+    "2026-11-30T13:30:00Z",
+    "2026-12-01T13:30:00Z",
+    "2026-12-02T13:30:00Z"
    ]
   }
  },
  "learned": {
-  "samples": 26,
-  "overall": 2.26,
+  "samples": 27,
+  "overall": 2.397,
   "style": {
    "stack": {
     "n": 12,
     "mean_log_views": 1.669,
     "median_views": 4,
-    "weight": 0.554
+    "weight": 0.5
    },
    "fullframe": {
     "n": 7,
     "mean_log_views": 1.716,
     "median_views": 5,
-    "weight": 0.58
+    "weight": 0.506
    },
    "hookcard": {
-    "n": 7,
-    "mean_log_views": 3.817,
-    "median_views": 10,
+    "n": 8,
+    "mean_log_views": 4.086,
+    "median_views": 64,
     "weight": 2.0
    }
   },
@@ -2454,7 +2444,7 @@
     "n": 10,
     "mean_log_views": 2.055,
     "median_views": 5,
-    "weight": 0.815
+    "weight": 0.71
    },
    "CarryMinati": {
     "n": 5,
@@ -2475,9 +2465,9 @@
     "weight": 1.0
    },
    "CYR": {
-    "n": 2,
-    "mean_log_views": 4.746,
-    "median_views": 114,
+    "n": 3,
+    "mean_log_views": 5.152,
+    "median_views": 388,
     "weight": 1.0
    },
    "KaiCenat": {
@@ -2494,8 +2484,8 @@
    },
    "xQc": {
     "n": 1,
-    "mean_log_views": 7.278,
-    "median_views": 1447,
+    "mean_log_views": 7.279,
+    "median_views": 1449,
     "weight": 1.0
    },
    "Fanum": {
@@ -2537,20 +2527,27 @@
     "weight": 0.5
    },
    "19": {
-    "n": 3,
-    "mean_log_views": 1.573,
-    "median_views": 3,
-    "weight": 1.0
+    "n": 4,
+    "mean_log_views": 2.671,
+    "median_views": 4,
+    "weight": 1.314
    },
    "17": {
     "n": 1,
-    "mean_log_views": 7.278,
-    "median_views": 1447,
+    "mean_log_views": 7.279,
+    "median_views": 1449,
     "weight": 1.0
    }
   }
  },
  "runs": [
+  {
+   "job": "publish",
+   "at": "2026-11-30T00:16:46Z",
+   "status": "ok",
+   "message": "winchat: Speed Asked Chat If He Could Pee Mid-GTA 6 😭 (via own uploader)",
+   "slot": "2026-11-29@19"
+  },
   {
    "job": "publish",
    "at": "2026-11-29T23:16:37Z",
@@ -2802,12 +2799,6 @@
    "status": "ok",
    "message": "hindi: Lucia Walks Out of Prison and Carry Loses It 😭 (via own uploader)",
    "slot": "2026-11-26@20"
-  },
-  {
-   "job": "review",
-   "at": "2026-11-26T08:48:54Z",
-   "status": "ok",
-   "message": "1 change(s): approve winchat: Speed Asked Chat If He Could Pee Mid-GTA 6 😭"
   }
  ]
 }
