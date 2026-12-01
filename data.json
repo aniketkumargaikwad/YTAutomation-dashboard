@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-01T04:15:33Z",
- "stats_updated_at": "2026-12-01T04:15:33Z",
+ "generated_at": "2026-12-01T04:39:23Z",
+ "stats_updated_at": "2026-12-01T04:39:23Z",
  "budget": {
   "cap": 5,
   "left": 5,
@@ -28,7 +28,7 @@
    "stats": {
     "name": "Five Stars Deep",
     "subscribers": 0,
-    "views": 258,
+    "views": 267,
     "videos": 13,
     "source": "rss"
    },
@@ -633,7 +633,7 @@
    "stats": {
     "name": "Meltdown On Stream",
     "subscribers": 2,
-    "views": 4411,
+    "views": 4409,
     "videos": 7,
     "source": "rss"
    },
@@ -1326,8 +1326,8 @@
    "totals": {
     "published": 8,
     "queued": 1,
-    "views": 32,
-    "likes": 9
+    "views": 30,
+    "likes": 8
    },
    "today": {
     "date": "2026-11-30",
@@ -1350,7 +1350,7 @@
      "streamer": "iShowSpeed",
      "score": 62,
      "url": "https://www.youtube.com/shorts/sHFU4_y6yUc",
-     "views": 3,
+     "views": 2,
      "likes": 1,
      "comments": 0,
      "history": [
@@ -1386,8 +1386,8 @@
      "streamer": "iShowSpeed",
      "score": 66,
      "url": "https://www.youtube.com/shorts/IIMorzRwmsg",
-     "views": 3,
-     "likes": 1,
+     "views": 2,
+     "likes": 0,
      "comments": 0,
      "history": [
       [
@@ -2155,17 +2155,17 @@
  },
  "learned": {
   "samples": 32,
-  "overall": 2.336,
+  "overall": 2.327,
   "style": {
    "stack": {
     "n": 13,
     "mean_log_views": 1.834,
     "median_views": 4,
-    "weight": 0.605
+    "weight": 0.611
    },
    "fullframe": {
     "n": 10,
-    "mean_log_views": 1.588,
+    "mean_log_views": 1.56,
     "median_views": 3,
     "weight": 0.5
    },
@@ -2179,9 +2179,9 @@
   "streamer": {
    "iShowSpeed": {
     "n": 12,
-    "mean_log_views": 1.92,
+    "mean_log_views": 1.896,
     "median_views": 4,
-    "weight": 0.659
+    "weight": 0.65
    },
    "CarryMinati": {
     "n": 6,
@@ -2265,9 +2265,9 @@
    },
    "19": {
     "n": 5,
-    "mean_log_views": 2.48,
+    "mean_log_views": 2.423,
     "median_views": 4,
-    "weight": 1.155
+    "weight": 1.1
    },
    "17": {
     "n": 1,
