@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-01T02:50:39Z",
- "stats_updated_at": "2026-12-01T02:15:27Z",
+ "generated_at": "2026-12-01T03:15:41Z",
+ "stats_updated_at": "2026-12-01T03:15:41Z",
  "budget": {
   "cap": 5,
   "left": 5,
@@ -35,8 +35,8 @@
    "totals": {
     "published": 13,
     "queued": 1,
-    "views": 258,
-    "likes": 14
+    "views": 267,
+    "likes": 19
    },
    "today": {
     "date": "2026-11-30",
@@ -60,8 +60,8 @@
      "streamer": "Fanum",
      "score": 52.0,
      "url": "https://www.youtube.com/shorts/BKGe7wMNNnE",
-     "views": 0,
-     "likes": 0,
+     "views": 4,
+     "likes": 1,
      "comments": 0,
      "history": [
       [
@@ -86,8 +86,8 @@
      "streamer": "KaiCenat",
      "score": 55.0,
      "url": "https://www.youtube.com/shorts/mQM3BDKULIc",
-     "views": 1,
-     "likes": 0,
+     "views": 2,
+     "likes": 1,
      "comments": 0,
      "history": [
       [
@@ -117,8 +117,8 @@
      "streamer": "Fanum",
      "score": 58.0,
      "url": "https://www.youtube.com/shorts/7rPWnpSjIAc",
-     "views": 0,
-     "likes": 0,
+     "views": 2,
+     "likes": 1,
      "comments": 0,
      "history": [
       [
@@ -143,8 +143,8 @@
      "streamer": "KaiCenat",
      "score": 55.0,
      "url": "https://www.youtube.com/shorts/1lCGg2w25y8",
-     "views": 1,
-     "likes": 1,
+     "views": 3,
+     "likes": 2,
      "comments": 0,
      "history": [
       [
@@ -175,7 +175,7 @@
      "score": 62.0,
      "url": "https://www.youtube.com/shorts/qYZSJQXpdjI",
      "views": 4,
-     "likes": 0,
+     "likes": 1,
      "comments": 0,
      "history": [
       [
@@ -633,15 +633,15 @@
    "stats": {
     "name": "Meltdown On Stream",
     "subscribers": 2,
-    "views": 4405,
+    "views": 4409,
     "videos": 7,
     "source": "rss"
    },
    "totals": {
     "published": 7,
     "queued": 4,
-    "views": 4406,
-    "likes": 57
+    "views": 4412,
+    "likes": 59
    },
    "today": {
     "date": "2026-11-30",
@@ -664,8 +664,8 @@
      "streamer": "xQc",
      "score": 52.0,
      "url": "https://www.youtube.com/shorts/OUviOwrDNjY",
-     "views": 0,
-     "likes": 0,
+     "views": 4,
+     "likes": 1,
      "comments": 0,
      "history": [
       [
@@ -690,8 +690,8 @@
      "streamer": "xQc",
      "score": 58.0,
      "url": "https://www.youtube.com/shorts/A1iDh_-X2mc",
-     "views": 0,
-     "likes": 0,
+     "views": 2,
+     "likes": 1,
      "comments": 0,
      "history": [
       [
@@ -1319,14 +1319,14 @@
    "stats": {
     "name": "W In Chat",
     "subscribers": 0,
-    "views": 29,
+    "views": 27,
     "videos": 8,
     "source": "rss"
    },
    "totals": {
     "published": 8,
     "queued": 1,
-    "views": 27,
+    "views": 30,
     "likes": 7
    },
    "today": {
@@ -1358,6 +1358,11 @@
        "2026-12-01T01:15:36Z",
        2,
        0
+      ],
+      [
+       "2026-12-01T03:15:41Z",
+       0,
+       0
       ]
      ],
      "seconds": 19.83,
@@ -1376,7 +1381,7 @@
      "streamer": "iShowSpeed",
      "score": 66,
      "url": "https://www.youtube.com/shorts/IIMorzRwmsg",
-     "views": 0,
+     "views": 2,
      "likes": 0,
      "comments": 0,
      "history": [
@@ -1402,7 +1407,7 @@
      "streamer": "iShowSpeed",
      "score": 71,
      "url": "https://www.youtube.com/shorts/xAT0gv9P_DY",
-     "views": 1,
+     "views": 2,
      "likes": 0,
      "comments": 0,
      "history": [
@@ -1682,15 +1687,15 @@
    "stats": {
     "name": "Gully wanted",
     "subscribers": 0,
-    "views": 15,
+    "views": 21,
     "videos": 7,
     "source": "rss"
    },
    "totals": {
     "published": 7,
     "queued": 5,
-    "views": 15,
-    "likes": 3
+    "views": 21,
+    "likes": 6
    },
    "today": {
     "date": "2026-12-01",
@@ -1739,8 +1744,8 @@
      "streamer": "CarryMinati",
      "score": 84,
      "url": "https://www.youtube.com/shorts/vtTvxzwlB1Q",
-     "views": 0,
-     "likes": 0,
+     "views": 3,
+     "likes": 1,
      "comments": 0,
      "history": [
       [
@@ -1765,8 +1770,8 @@
      "streamer": "CarryMinati",
      "score": 68,
      "url": "https://www.youtube.com/shorts/j1m0Az1z9yo",
-     "views": 0,
-     "likes": 0,
+     "views": 1,
+     "likes": 1,
      "comments": 0,
      "history": [
       [
@@ -1791,8 +1796,8 @@
      "streamer": "CarryMinati",
      "score": 74,
      "url": "https://www.youtube.com/shorts/G2GAMpVue70",
-     "views": 3,
-     "likes": 1,
+     "views": 4,
+     "likes": 2,
      "comments": 0,
      "history": [
       [
@@ -1822,7 +1827,7 @@
      "streamer": "CarryMinati",
      "score": 88,
      "url": "https://www.youtube.com/shorts/0SgN8O_A-KI",
-     "views": 3,
+     "views": 4,
      "likes": 1,
      "comments": 0,
      "history": [
@@ -2145,23 +2150,23 @@
  },
  "learned": {
   "samples": 32,
-  "overall": 2.048,
+  "overall": 2.327,
   "style": {
    "stack": {
     "n": 13,
-    "mean_log_views": 1.541,
+    "mean_log_views": 1.834,
     "median_views": 4,
-    "weight": 0.602
+    "weight": 0.611
    },
    "fullframe": {
     "n": 10,
-    "mean_log_views": 1.27,
+    "mean_log_views": 1.56,
     "median_views": 3,
     "weight": 0.5
    },
    "hookcard": {
     "n": 9,
-    "mean_log_views": 3.644,
+    "mean_log_views": 3.893,
     "median_views": 10,
     "weight": 2.0
    }
@@ -2169,13 +2174,13 @@
   "streamer": {
    "iShowSpeed": {
     "n": 12,
-    "mean_log_views": 1.77,
+    "mean_log_views": 1.896,
     "median_views": 4,
-    "weight": 0.758
+    "weight": 0.65
    },
    "CarryMinati": {
     "n": 6,
-    "mean_log_views": 1.017,
+    "mean_log_views": 1.438,
     "median_views": 3,
     "weight": 0.5
    },
@@ -2199,8 +2204,8 @@
    },
    "KaiCenat": {
     "n": 3,
-    "mean_log_views": 0.999,
-    "median_views": 1,
+    "mean_log_views": 1.365,
+    "median_views": 3,
     "weight": 1.0
    },
    "Jynxzi": {
@@ -2211,14 +2216,14 @@
    },
    "xQc": {
     "n": 2,
-    "mean_log_views": 3.64,
-    "median_views": 37,
+    "mean_log_views": 4.189,
+    "median_views": 65,
     "weight": 1.0
    },
    "Fanum": {
     "n": 2,
-    "mean_log_views": 0.0,
-    "median_views": 0,
+    "mean_log_views": 1.354,
+    "median_views": 3,
     "weight": 1.0
    }
   },
@@ -2237,27 +2242,27 @@
    },
    "13": {
     "n": 7,
-    "mean_log_views": 1.093,
-    "median_views": 3,
+    "mean_log_views": 1.48,
+    "median_views": 4,
     "weight": 0.5
    },
    "18": {
     "n": 7,
-    "mean_log_views": 2.809,
+    "mean_log_views": 3.123,
     "median_views": 4,
     "weight": 2.0
    },
    "20": {
     "n": 8,
-    "mean_log_views": 1.102,
+    "mean_log_views": 1.44,
     "median_views": 3,
     "weight": 0.5
    },
    "19": {
     "n": 5,
-    "mean_log_views": 2.158,
-    "median_views": 3,
-    "weight": 1.117
+    "mean_log_views": 2.423,
+    "median_views": 4,
+    "weight": 1.1
    },
    "17": {
     "n": 1,
