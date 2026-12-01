@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T02:47:36Z",
+ "generated_at": "2026-12-01T02:47:46Z",
  "stats_updated_at": "2026-12-01T02:15:27Z",
  "budget": {
   "cap": 5,
@@ -34,7 +34,7 @@
    },
    "totals": {
     "published": 13,
-    "queued": 8,
+    "queued": 7,
     "views": 258,
     "likes": 14
    },
@@ -618,44 +618,6 @@
     }
    ],
    "review": [
-    {
-     "id": "4bde82a308fb",
-     "title": "Agent00 Can't Believe the Engagement Twist in GTA 6 😳",
-     "streamer": "Agent00",
-     "style": "fullframe",
-     "thumb_sm": "thumbs/sm/4bde82a308fb.jpg",
-     "score": 66.0,
-     "seconds": 30.9,
-     "eta": null,
-     "thumb": "thumbs/4bde82a308fb.jpg",
-     "thumb_text": "ENGAGEMENT TWIST",
-     "tags": [
-      "agent00",
-      "gta 6",
-      "agent00 engagement",
-      "engagement twist",
-      "streamer reaction",
-      "gta 6 clips",
-      "shocked reaction",
-      "gta 6 funny moments",
-      "agent00 reacts",
-      "gta vi",
-      "gta 6 gameplay",
-      "gta 6 shorts",
-      "streamer clips"
-     ],
-     "description": "Weeks away and now he's doubting the engagement?! Would you stay or walk away?\n\n🎮 Streamer: Agent00\n📺 Full stream: https://www.twitch.tv/videos/2943706810\n\nClipped with credit. All rights belong to the streamer.\n\n#gta6 #shorts #Agent00 #reaction #drama",
-     "drive_id": "1LV5eKFyw3BBL0-MFfMiX_caL-_jQvuHQ",
-     "review": "pending",
-     "why": "A sudden shock reveal about the engagement, followed straight away by Agent00's 'things just got interesting' reaction.",
-     "hook2": "HE DIDN'T SEE THIS",
-     "end_text": "PLOT TWIST",
-     "next": false,
-     "created_at": "2026-11-29T15:00:40Z",
-     "source_url": "https://www.twitch.tv/videos/2943706810",
-     "v2": true,
-     "hd": true
-    },
     {
      "id": "13eddc192698",
      "title": "Agent00 Almost Got ARRESTED in the Netherlands 😭 | GTA 6",
@@ -2540,6 +2502,12 @@
  "runs": [
   {
    "job": "review",
+   "at": "2026-12-01T02:47:46Z",
+   "status": "ok",
+   "message": "1 change(s): reject fivestars: Agent00 Can't Believe the Engagement Twist in GTA 6 😳"
+  },
+  {
+   "job": "review",
    "at": "2026-12-01T02:47:36Z",
    "status": "ok",
    "message": "1 change(s): reject winchat: yourragegaming Played Dead in a Pool in GTA 6 😭"
@@ -2786,13 +2754,6 @@
    "status": "ok",
    "message": "meltdown: xQc Runs Into a GTA 6 Vault Heist Gone Wrong 😳 (via own uploader)",
    "slot": "2026-11-27@17"
-  },
-  {
-   "job": "publish",
-   "at": "2026-11-27T18:16:38Z",
-   "status": "ok",
-   "message": "fivestars: Jynxzi Thought He Was on Controller in GTA 6 😭 (via own uploader)",
-   "slot": "2026-11-27@13"
   }
  ]
 }
