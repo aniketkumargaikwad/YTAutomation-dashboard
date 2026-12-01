@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-01T13:15:26Z",
- "stats_updated_at": "2026-12-01T13:15:26Z",
+ "generated_at": "2026-12-01T14:15:41Z",
+ "stats_updated_at": "2026-12-01T14:15:41Z",
  "budget": {
   "cap": 5,
   "left": 5,
@@ -1536,7 +1536,7 @@
     "date": "2026-12-01",
     "count": 1,
     "slots": [
-     19
+     20
     ]
    },
    "published": [
@@ -2053,8 +2053,8 @@
     }
    ],
    "slots_waiting": [
-    "2026-12-02T00:00:00Z",
-    "2026-12-03T00:00:00Z",
+    "2026-12-02T01:00:00Z",
+    "2026-12-03T01:00:00Z",
     "2026-12-04T00:00:00Z"
    ]
   },
@@ -2080,7 +2080,7 @@
     "date": "2026-12-01",
     "count": 1,
     "slots": [
-     19
+     20
     ]
    },
    "published": [
@@ -2361,7 +2361,7 @@
      "thumb_sm": "thumbs/sm/53009a8cd559.jpg",
      "score": 78,
      "seconds": 22.53,
-     "eta": "2026-12-01T13:30:00Z",
+     "eta": "2026-12-01T14:30:00Z",
      "thumb": "thumbs/53009a8cd559.jpg",
      "thumb_text": "STOP DOOMSCROLLING",
      "tags": [
@@ -2399,7 +2399,7 @@
      "thumb_sm": "thumbs/sm/621c0ca3cc43.jpg",
      "score": 76,
      "seconds": 33.4,
-     "eta": "2026-12-02T13:30:00Z",
+     "eta": "2026-12-02T14:30:00Z",
      "thumb": "thumbs/621c0ca3cc43.jpg",
      "thumb_text": "AM I DREAMING?",
      "tags": [
@@ -2437,7 +2437,7 @@
      "thumb_sm": "thumbs/sm/823a74559558.jpg",
      "score": 72,
      "seconds": 27.7,
-     "eta": "2026-12-03T13:30:00Z",
+     "eta": "2026-12-03T14:30:00Z",
      "thumb": "thumbs/823a74559558.jpg",
      "thumb_text": "GTA 6 IS BAD?",
      "tags": [
@@ -2546,25 +2546,25 @@
    ],
    "review": [],
    "slots_waiting": [
-    "2026-12-01T13:30:00Z",
-    "2026-12-02T13:30:00Z",
-    "2026-12-03T13:30:00Z"
+    "2026-12-01T14:30:00Z",
+    "2026-12-02T14:30:00Z",
+    "2026-12-03T14:30:00Z"
    ]
   }
  },
  "learned": {
-  "samples": 32,
-  "overall": 2.352,
+  "samples": 33,
+  "overall": 2.314,
   "style": {
    "stack": {
     "n": 13,
     "mean_log_views": 1.858,
     "median_views": 4,
-    "weight": 0.61
+    "weight": 0.634
    },
    "fullframe": {
-    "n": 10,
-    "mean_log_views": 1.588,
+    "n": 11,
+    "mean_log_views": 1.544,
     "median_views": 3,
     "weight": 0.5
    },
@@ -2580,11 +2580,11 @@
     "n": 12,
     "mean_log_views": 1.92,
     "median_views": 4,
-    "weight": 0.649
+    "weight": 0.674
    },
    "CarryMinati": {
-    "n": 6,
-    "mean_log_views": 1.469,
+    "n": 7,
+    "mean_log_views": 1.416,
     "median_views": 3,
     "weight": 0.5
    },
@@ -2663,10 +2663,10 @@
     "weight": 0.5
    },
    "19": {
-    "n": 5,
-    "mean_log_views": 2.545,
-    "median_views": 5,
-    "weight": 1.213
+    "n": 6,
+    "mean_log_views": 2.304,
+    "median_views": 4,
+    "weight": 0.99
    },
    "17": {
     "n": 1,
