@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-01T00:15:35Z",
- "stats_updated_at": "2026-12-01T00:15:35Z",
+ "generated_at": "2026-12-01T01:15:36Z",
+ "stats_updated_at": "2026-12-01T01:15:36Z",
  "budget": {
   "cap": 5,
   "left": 5,
@@ -888,7 +888,6 @@
     }
    ],
    "slots_waiting": [
-    "2026-11-30T23:00:00Z",
     "2026-12-01T18:00:00Z",
     "2026-12-01T23:00:00Z",
     "2026-12-02T17:00:00Z",
@@ -1589,14 +1588,14 @@
    "stats": {
     "name": "W In Chat",
     "subscribers": 0,
-    "views": 25,
-    "videos": 7,
+    "views": 29,
+    "videos": 8,
     "source": "rss"
    },
    "totals": {
     "published": 8,
     "queued": 5,
-    "views": 25,
+    "views": 29,
     "likes": 7
    },
    "today": {
@@ -1620,10 +1619,16 @@
      "streamer": "iShowSpeed",
      "score": 62,
      "url": "https://www.youtube.com/shorts/sHFU4_y6yUc",
-     "views": null,
-     "likes": null,
-     "comments": null,
-     "history": [],
+     "views": 2,
+     "likes": 0,
+     "comments": 0,
+     "history": [
+      [
+       "2026-12-01T01:15:36Z",
+       2,
+       0
+      ]
+     ],
      "seconds": 19.83,
      "source_url": "https://youtu.be/kR8bhkVAgBY"
     },
@@ -1640,7 +1645,7 @@
      "streamer": "iShowSpeed",
      "score": 66,
      "url": "https://www.youtube.com/shorts/IIMorzRwmsg",
-     "views": 0,
+     "views": 2,
      "likes": 0,
      "comments": 0,
      "history": [
@@ -2561,19 +2566,19 @@
   }
  },
  "learned": {
-  "samples": 31,
-  "overall": 2.114,
+  "samples": 32,
+  "overall": 2.082,
   "style": {
    "stack": {
     "n": 13,
     "mean_log_views": 1.541,
     "median_views": 4,
-    "weight": 0.564
+    "weight": 0.582
    },
    "fullframe": {
-    "n": 9,
-    "mean_log_views": 1.412,
-    "median_views": 4,
+    "n": 10,
+    "mean_log_views": 1.38,
+    "median_views": 3,
     "weight": 0.5
    },
    "hookcard": {
@@ -2585,10 +2590,10 @@
   },
   "streamer": {
    "iShowSpeed": {
-    "n": 11,
-    "mean_log_views": 1.931,
-    "median_views": 5,
-    "weight": 0.833
+    "n": 12,
+    "mean_log_views": 1.862,
+    "median_views": 4,
+    "weight": 0.802
    },
    "CarryMinati": {
     "n": 6,
@@ -2671,10 +2676,10 @@
     "weight": 0.5
    },
    "19": {
-    "n": 4,
-    "mean_log_views": 2.698,
-    "median_views": 4,
-    "weight": 1.793
+    "n": 5,
+    "mean_log_views": 2.378,
+    "median_views": 3,
+    "weight": 1.344
    },
    "17": {
     "n": 1,
