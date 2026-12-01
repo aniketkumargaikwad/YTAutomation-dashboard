@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-01T18:15:31Z",
- "stats_updated_at": "2026-12-01T18:15:31Z",
+ "generated_at": "2026-12-01T19:15:31Z",
+ "stats_updated_at": "2026-12-01T19:15:31Z",
  "budget": {
   "cap": 5,
   "left": 5,
@@ -28,14 +28,14 @@
    "stats": {
     "name": "Five Stars Deep",
     "subscribers": 0,
-    "views": 269,
-    "videos": 13,
+    "views": 272,
+    "videos": 14,
     "source": "rss"
    },
    "totals": {
     "published": 14,
     "queued": 4,
-    "views": 269,
+    "views": 272,
     "likes": 19
    },
    "today": {
@@ -60,10 +60,16 @@
      "streamer": "Agent00",
      "score": 66.0,
      "url": "https://www.youtube.com/shorts/gGvU2PILXpI",
-     "views": null,
-     "likes": null,
-     "comments": null,
-     "history": [],
+     "views": 3,
+     "likes": 0,
+     "comments": 0,
+     "history": [
+      [
+       "2026-12-01T19:15:31Z",
+       3,
+       0
+      ]
+     ],
      "seconds": 30.7,
      "source_url": "https://www.twitch.tv/videos/2943706810"
     },
@@ -799,14 +805,14 @@
    "stats": {
     "name": "Meltdown On Stream",
     "subscribers": 2,
-    "views": 4414,
+    "views": 4416,
     "videos": 7,
     "source": "rss"
    },
    "totals": {
     "published": 7,
     "queued": 4,
-    "views": 4415,
+    "views": 4417,
     "likes": 59
    },
    "today": {
@@ -892,7 +898,7 @@
      "streamer": "CYR",
      "score": 52.0,
      "url": "https://www.youtube.com/shorts/ApPEW9ZSPgI",
-     "views": 436,
+     "views": 438,
      "likes": 3,
      "comments": 1,
      "history": [
@@ -2056,7 +2062,7 @@
     "likes": 7
    },
    "today": {
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "count": 1,
     "slots": [
      20
@@ -2442,7 +2448,7 @@
      "thumb_sm": "thumbs/sm/5700a3b84b22.jpg",
      "score": 66,
      "seconds": 20.8,
-     "eta": null,
+     "eta": "2026-12-04T14:30:00Z",
      "thumb": "thumbs/5700a3b84b22.jpg",
      "thumb_text": "PURE NOSTALGIA",
      "tags": [
@@ -2514,7 +2520,8 @@
    "review": [],
    "slots_waiting": [
     "2026-12-02T14:30:00Z",
-    "2026-12-03T14:30:00Z"
+    "2026-12-03T14:30:00Z",
+    "2026-12-04T14:30:00Z"
    ]
   }
  },
@@ -2568,8 +2575,8 @@
    },
    "CYR": {
     "n": 3,
-    "mean_log_views": 5.191,
-    "median_views": 436,
+    "mean_log_views": 5.192,
+    "median_views": 438,
     "weight": 1.0
    },
    "KaiCenat": {
