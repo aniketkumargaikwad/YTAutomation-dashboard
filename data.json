@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T02:46:11Z",
+ "generated_at": "2026-12-01T02:46:13Z",
  "stats_updated_at": "2026-12-01T02:15:27Z",
  "budget": {
   "cap": 5,
@@ -1425,6 +1425,43 @@
    ],
    "queue": [
     {
+     "id": "66e9d8714615",
+     "title": "zackrawrr Can't Stop Laughing at This GTA 6 Scene 😭",
+     "streamer": "zackrawrr",
+     "style": "hookcard",
+     "thumb_sm": "thumbs/sm/66e9d8714615.jpg",
+     "score": 80.0,
+     "seconds": 30.0,
+     "eta": "2026-12-01T23:00:00Z",
+     "thumb": "thumbs/66e9d8714615.jpg",
+     "thumb_text": "HE LOST IT",
+     "tags": [
+      "zackrawrr",
+      "gta 6",
+      "gta 6 reaction",
+      "gta 6 funny moments",
+      "gta 6 killer",
+      "streamer reaction",
+      "zackrawrr laughing",
+      "gta 6 clips",
+      "gta vi",
+      "gta 6 gameplay",
+      "gta 6 shorts",
+      "streamer clips"
+     ],
+     "description": "zackrawrr completely lost it during this GTA 6 scene. Would you have laughed too?\n\n🎮 Streamer: zackrawrr\n📺 Full stream: https://www.twitch.tv/videos/2943501971\n\nClipped with credit. All rights belong to the streamer.\n\n#gta6 #shorts #streamer #gaming #fyp #zackrawrr",
+     "drive_id": "1UkjCORa93JYV-WAQE_ix1iADKFsNXF_G",
+     "review": "approved",
+     "why": "loudest moment around 53:57 (no AI used)",
+     "hook2": "WAIT FOR IT",
+     "end_text": "NO WAY",
+     "next": false,
+     "created_at": "2026-11-29T15:29:37Z",
+     "source_url": "https://www.twitch.tv/videos/2943501971",
+     "v2": true,
+     "hd": true
+    },
+    {
      "id": "c7ce49491e31",
      "title": "zackrawrr Loses It Over the GTA 6 7-Day Download Guy 😂",
      "streamer": "zackrawrr",
@@ -1432,7 +1469,7 @@
      "thumb_sm": "thumbs/sm/c7ce49491e31.jpg",
      "score": 75.0,
      "seconds": 32.0,
-     "eta": "2026-12-01T23:00:00Z",
+     "eta": "2026-12-03T00:00:00Z",
      "thumb": "thumbs/c7ce49491e31.jpg",
      "thumb_text": "SEVEN DAYS?!",
      "tags": [
@@ -1470,7 +1507,7 @@
      "thumb_sm": "thumbs/sm/30154585c9db.jpg",
      "score": 71.0,
      "seconds": 31.5,
-     "eta": "2026-12-03T00:00:00Z",
+     "eta": null,
      "thumb": "thumbs/30154585c9db.jpg",
      "thumb_text": "WORST VOLUNTEER EVER",
      "tags": [
@@ -1501,43 +1538,6 @@
     }
    ],
    "review": [
-    {
-     "id": "66e9d8714615",
-     "title": "zackrawrr Can't Stop Laughing at This GTA 6 Scene 😭",
-     "streamer": "zackrawrr",
-     "style": "hookcard",
-     "thumb_sm": "thumbs/sm/66e9d8714615.jpg",
-     "score": 80.0,
-     "seconds": 30.0,
-     "eta": null,
-     "thumb": "thumbs/66e9d8714615.jpg",
-     "thumb_text": "HE LOST IT",
-     "tags": [
-      "zackrawrr",
-      "gta 6",
-      "gta 6 reaction",
-      "gta 6 funny moments",
-      "gta 6 killer",
-      "streamer reaction",
-      "zackrawrr laughing",
-      "gta 6 clips",
-      "gta vi",
-      "gta 6 gameplay",
-      "gta 6 shorts",
-      "streamer clips"
-     ],
-     "description": "zackrawrr completely lost it during this GTA 6 scene. Would you have laughed too?\n\n🎮 Streamer: zackrawrr\n📺 Full stream: https://www.twitch.tv/videos/2943501971\n\nClipped with credit. All rights belong to the streamer.\n\n#gta6 #shorts #streamer #gaming #fyp #zackrawrr",
-     "drive_id": "1UkjCORa93JYV-WAQE_ix1iADKFsNXF_G",
-     "review": "pending",
-     "why": "loudest moment around 53:57 (no AI used)",
-     "hook2": "WAIT FOR IT",
-     "end_text": "NO WAY",
-     "next": false,
-     "created_at": "2026-11-29T15:29:37Z",
-     "source_url": "https://www.twitch.tv/videos/2943501971",
-     "v2": true,
-     "hd": true
-    },
     {
      "id": "35dec66c0b60",
      "title": "zackrawrr Broke GTA 6 So Hard It Ran Out of Cops 😭",
@@ -2617,6 +2617,12 @@
  "runs": [
   {
    "job": "review",
+   "at": "2026-12-01T02:46:13Z",
+   "status": "ok",
+   "message": "1 change(s): approve meltdown: zackrawrr Can't Stop Laughing at This GTA 6 Scene 😭"
+  },
+  {
+   "job": "review",
    "at": "2026-12-01T02:46:11Z",
    "status": "ok",
    "message": "1 change(s): approve meltdown: zackrawrr Loses It Over the GTA 6 7-Day Download Guy 😂"
@@ -2865,12 +2871,6 @@
    "at": "2026-11-27T04:36:29Z",
    "status": "ok",
    "message": "1 change(s): reject fivestars: Jynxzi Spots One Thing in GTA 6 and Loses It 🤯"
-  },
-  {
-   "job": "review",
-   "at": "2026-11-27T04:35:31Z",
-   "status": "ok",
-   "message": "1 change(s): reject fivestars: Jynxzi's Comeback Was Unreal in GTA 6 😤"
   }
  ]
 }
