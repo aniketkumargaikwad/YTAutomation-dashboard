@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-01T01:15:36Z",
- "stats_updated_at": "2026-12-01T01:15:36Z",
+ "generated_at": "2026-12-01T02:15:27Z",
+ "stats_updated_at": "2026-12-01T02:15:27Z",
  "budget": {
   "cap": 5,
   "left": 5,
@@ -1595,7 +1595,7 @@
    "totals": {
     "published": 8,
     "queued": 5,
-    "views": 29,
+    "views": 27,
     "likes": 7
    },
    "today": {
@@ -1645,7 +1645,7 @@
      "streamer": "iShowSpeed",
      "score": 66,
      "url": "https://www.youtube.com/shorts/IIMorzRwmsg",
-     "views": 2,
+     "views": 0,
      "likes": 0,
      "comments": 0,
      "history": [
@@ -2567,17 +2567,17 @@
  },
  "learned": {
   "samples": 32,
-  "overall": 2.082,
+  "overall": 2.048,
   "style": {
    "stack": {
     "n": 13,
     "mean_log_views": 1.541,
     "median_views": 4,
-    "weight": 0.582
+    "weight": 0.602
    },
    "fullframe": {
     "n": 10,
-    "mean_log_views": 1.38,
+    "mean_log_views": 1.27,
     "median_views": 3,
     "weight": 0.5
    },
@@ -2591,9 +2591,9 @@
   "streamer": {
    "iShowSpeed": {
     "n": 12,
-    "mean_log_views": 1.862,
+    "mean_log_views": 1.77,
     "median_views": 4,
-    "weight": 0.802
+    "weight": 0.758
    },
    "CarryMinati": {
     "n": 6,
@@ -2677,9 +2677,9 @@
    },
    "19": {
     "n": 5,
-    "mean_log_views": 2.378,
+    "mean_log_views": 2.158,
     "median_views": 3,
-    "weight": 1.344
+    "weight": 1.117
    },
    "17": {
     "n": 1,
