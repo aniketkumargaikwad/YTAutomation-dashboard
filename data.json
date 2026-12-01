@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-01T11:00:50Z",
- "stats_updated_at": "2026-12-01T04:39:23Z",
+ "generated_at": "2026-12-01T12:15:44Z",
+ "stats_updated_at": "2026-12-01T12:15:44Z",
  "budget": {
   "cap": 5,
   "left": 5,
@@ -28,14 +28,14 @@
    "stats": {
     "name": "Five Stars Deep",
     "subscribers": 0,
-    "views": 267,
+    "views": 269,
     "videos": 13,
     "source": "rss"
    },
    "totals": {
     "published": 13,
     "queued": 5,
-    "views": 267,
+    "views": 269,
     "likes": 19
    },
    "today": {
@@ -68,6 +68,11 @@
        "2026-11-29T19:15:41Z",
        0,
        0
+      ],
+      [
+       "2026-12-01T12:15:44Z",
+       4,
+       1
       ]
      ],
      "seconds": 29.8,
@@ -99,6 +104,11 @@
        "2026-11-29T03:15:27Z",
        1,
        0
+      ],
+      [
+       "2026-12-01T12:15:44Z",
+       2,
+       1
       ]
      ],
      "seconds": 33.0,
@@ -125,6 +135,11 @@
        "2026-11-28T19:15:32Z",
        0,
        0
+      ],
+      [
+       "2026-12-01T12:15:44Z",
+       2,
+       1
       ]
      ],
      "seconds": 32.0,
@@ -156,6 +171,11 @@
        "2026-11-28T14:15:46Z",
        1,
        1
+      ],
+      [
+       "2026-12-01T12:15:44Z",
+       3,
+       2
       ]
      ],
      "seconds": 32.6,
@@ -174,7 +194,7 @@
      "streamer": "Jynxzi",
      "score": 62.0,
      "url": "https://www.youtube.com/shorts/qYZSJQXpdjI",
-     "views": 4,
+     "views": 5,
      "likes": 1,
      "comments": 0,
      "history": [
@@ -187,6 +207,11 @@
        "2026-11-28T14:15:46Z",
        4,
        0
+      ],
+      [
+       "2026-12-01T12:15:44Z",
+       5,
+       1
       ]
      ],
      "seconds": 32.1,
@@ -205,7 +230,7 @@
      "streamer": "IShowSpeed",
      "score": 55.0,
      "url": "https://www.youtube.com/shorts/L_pGeDAwqCc",
-     "views": 6,
+     "views": 7,
      "likes": 1,
      "comments": 0,
      "history": [
@@ -227,6 +252,11 @@
       [
        "2026-11-27T23:15:31Z",
        6,
+       1
+      ],
+      [
+       "2026-12-01T12:15:44Z",
+       7,
        1
       ]
      ],
@@ -790,14 +820,14 @@
    "stats": {
     "name": "Meltdown On Stream",
     "subscribers": 2,
-    "views": 4409,
+    "views": 4414,
     "videos": 7,
     "source": "rss"
    },
    "totals": {
     "published": 7,
     "queued": 4,
-    "views": 4412,
+    "views": 4415,
     "likes": 59
    },
    "today": {
@@ -829,6 +859,11 @@
        "2026-12-01T00:15:35Z",
        0,
        0
+      ],
+      [
+       "2026-12-01T12:15:44Z",
+       4,
+       1
       ]
      ],
      "seconds": 32.5,
@@ -855,6 +890,11 @@
        "2026-11-30T00:15:37Z",
        0,
        0
+      ],
+      [
+       "2026-12-01T12:15:44Z",
+       2,
+       1
       ]
      ],
      "seconds": 31.5,
@@ -873,7 +913,7 @@
      "streamer": "CYR",
      "score": 52.0,
      "url": "https://www.youtube.com/shorts/ApPEW9ZSPgI",
-     "views": 433,
+     "views": 436,
      "likes": 3,
      "comments": 1,
      "history": [
@@ -905,6 +945,11 @@
       [
        "2026-11-30T12:15:26Z",
        433,
+       3
+      ],
+      [
+       "2026-12-01T12:15:44Z",
+       436,
        3
       ]
      ],
@@ -1477,15 +1522,15 @@
    "stats": {
     "name": "W In Chat",
     "subscribers": 0,
-    "views": 30,
+    "views": 33,
     "videos": 8,
     "source": "rss"
    },
    "totals": {
     "published": 8,
     "queued": 5,
-    "views": 30,
-    "likes": 8
+    "views": 33,
+    "likes": 9
    },
    "today": {
     "date": "2026-12-01",
@@ -1508,7 +1553,7 @@
      "streamer": "iShowSpeed",
      "score": 62,
      "url": "https://www.youtube.com/shorts/sHFU4_y6yUc",
-     "views": 2,
+     "views": 4,
      "likes": 1,
      "comments": 0,
      "history": [
@@ -1525,6 +1570,11 @@
       [
        "2026-12-01T04:15:33Z",
        2,
+       1
+      ],
+      [
+       "2026-12-01T12:15:44Z",
+       4,
        1
       ]
      ],
@@ -1544,14 +1594,19 @@
      "streamer": "iShowSpeed",
      "score": 66,
      "url": "https://www.youtube.com/shorts/IIMorzRwmsg",
-     "views": 2,
-     "likes": 0,
+     "views": 3,
+     "likes": 1,
      "comments": 0,
      "history": [
       [
        "2026-11-30T01:15:31Z",
        0,
        0
+      ],
+      [
+       "2026-12-01T12:15:44Z",
+       3,
+       1
       ]
      ],
      "seconds": 33.4,
@@ -1587,6 +1642,11 @@
       [
        "2026-11-29T19:15:41Z",
        1,
+       0
+      ],
+      [
+       "2026-12-01T12:15:44Z",
+       2,
        0
       ]
      ],
@@ -2006,15 +2066,15 @@
    "stats": {
     "name": "Gully wanted",
     "subscribers": 0,
-    "views": 15,
+    "views": 24,
     "videos": 7,
     "source": "rss"
    },
    "totals": {
     "published": 7,
     "queued": 5,
-    "views": 21,
-    "likes": 6
+    "views": 24,
+    "likes": 7
    },
    "today": {
     "date": "2026-12-01",
@@ -2037,14 +2097,19 @@
      "streamer": "CarryMinati",
      "score": 80,
      "url": "https://www.youtube.com/shorts/ydiLKI3mn9M",
-     "views": 0,
-     "likes": 0,
+     "views": 2,
+     "likes": 1,
      "comments": 0,
      "history": [
       [
        "2026-11-30T15:15:34Z",
        0,
        0
+      ],
+      [
+       "2026-12-01T12:15:44Z",
+       2,
+       1
       ]
      ],
      "seconds": 33.4,
@@ -2071,6 +2136,11 @@
        "2026-11-29T16:15:34Z",
        0,
        0
+      ],
+      [
+       "2026-12-01T12:15:44Z",
+       3,
+       1
       ]
      ],
      "seconds": 33.4,
@@ -2097,6 +2167,11 @@
        "2026-11-28T16:15:47Z",
        0,
        0
+      ],
+      [
+       "2026-12-01T12:15:44Z",
+       1,
+       1
       ]
      ],
      "seconds": 33.43,
@@ -2115,7 +2190,7 @@
      "streamer": "CarryMinati",
      "score": 74,
      "url": "https://www.youtube.com/shorts/G2GAMpVue70",
-     "views": 4,
+     "views": 5,
      "likes": 2,
      "comments": 0,
      "history": [
@@ -2128,6 +2203,11 @@
        "2026-11-28T14:15:46Z",
        3,
        1
+      ],
+      [
+       "2026-12-01T12:15:44Z",
+       5,
+       2
       ]
      ],
      "seconds": 33.43,
@@ -2178,6 +2258,11 @@
       [
        "2026-11-28T14:15:46Z",
        3,
+       1
+      ],
+      [
+       "2026-12-01T12:15:44Z",
+       4,
        1
       ]
      ],
@@ -2469,23 +2554,23 @@
  },
  "learned": {
   "samples": 32,
-  "overall": 2.327,
+  "overall": 2.352,
   "style": {
    "stack": {
     "n": 13,
-    "mean_log_views": 1.834,
+    "mean_log_views": 1.858,
     "median_views": 4,
-    "weight": 0.611
+    "weight": 0.61
    },
    "fullframe": {
     "n": 10,
-    "mean_log_views": 1.56,
+    "mean_log_views": 1.588,
     "median_views": 3,
     "weight": 0.5
    },
    "hookcard": {
     "n": 9,
-    "mean_log_views": 3.893,
+    "mean_log_views": 3.914,
     "median_views": 10,
     "weight": 2.0
    }
@@ -2493,13 +2578,13 @@
   "streamer": {
    "iShowSpeed": {
     "n": 12,
-    "mean_log_views": 1.896,
+    "mean_log_views": 1.92,
     "median_views": 4,
-    "weight": 0.65
+    "weight": 0.649
    },
    "CarryMinati": {
     "n": 6,
-    "mean_log_views": 1.438,
+    "mean_log_views": 1.469,
     "median_views": 3,
     "weight": 0.5
    },
@@ -2511,14 +2596,14 @@
    },
    "IShowSpeed": {
     "n": 2,
-    "mean_log_views": 1.778,
+    "mean_log_views": 1.844,
     "median_views": 5,
     "weight": 1.0
    },
    "CYR": {
     "n": 3,
-    "mean_log_views": 5.189,
-    "median_views": 433,
+    "mean_log_views": 5.191,
+    "median_views": 436,
     "weight": 1.0
    },
    "KaiCenat": {
@@ -2529,8 +2614,8 @@
    },
    "Jynxzi": {
     "n": 1,
-    "mean_log_views": 1.609,
-    "median_views": 4,
+    "mean_log_views": 1.792,
+    "median_views": 5,
     "weight": 1.0
    },
    "xQc": {
@@ -2561,7 +2646,7 @@
    },
    "13": {
     "n": 7,
-    "mean_log_views": 1.48,
+    "mean_log_views": 1.506,
     "median_views": 4,
     "weight": 0.5
    },
@@ -2579,9 +2664,9 @@
    },
    "19": {
     "n": 5,
-    "mean_log_views": 2.423,
-    "median_views": 4,
-    "weight": 1.1
+    "mean_log_views": 2.545,
+    "median_views": 5,
+    "weight": 1.213
    },
    "17": {
     "n": 1,
