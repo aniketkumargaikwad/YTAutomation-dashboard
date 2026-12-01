@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T02:49:29Z",
+ "generated_at": "2026-12-01T02:49:45Z",
  "stats_updated_at": "2026-12-01T02:15:27Z",
  "budget": {
   "cap": 5,
@@ -34,7 +34,7 @@
    },
    "totals": {
     "published": 13,
-    "queued": 3,
+    "queued": 2,
     "views": 258,
     "likes": 14
    },
@@ -618,45 +618,6 @@
     }
    ],
    "review": [
-    {
-     "id": "5fc3a24b8d90",
-     "title": "Jynxzi Threatens To Sue Over $5 'Unlimited' Plan 😂 | GTA 6",
-     "streamer": "Jynxzi",
-     "style": "stack",
-     "thumb_sm": "thumbs/sm/5fc3a24b8d90.jpg",
-     "score": 58.0,
-     "seconds": 32.3,
-     "eta": null,
-     "thumb": "thumbs/5fc3a24b8d90.jpg",
-     "thumb_text": "I WANT MY $5",
-     "tags": [
-      "jynxzi",
-      "gta 6",
-      "jynxzi rant",
-      "jynxzi lawsuit",
-      "crillion",
-      "unlimited not unlimited",
-      "jynxzi funny moments",
-      "streamer rant",
-      "jynxzi $5",
-      "gta vi",
-      "gta 6 gameplay",
-      "gta 6 funny moments",
-      "gta 6 shorts",
-      "streamer clips"
-     ],
-     "description": "Jynxzi says 'unlimited' isn't really unlimited and wants his money back. Is he right?\n\n🎮 Streamer: Jynxzi\n📺 Full stream: https://www.twitch.tv/videos/2942559633\n\nClipped with credit. All rights belong to the streamer.\n\n#gta6 #shorts #jynxzi #gaming #streamer #funny",
-     "drive_id": "1h1kszxaSErZQAxIOpM5lZx1WKgw5Lpim",
-     "review": "pending",
-     "why": "A fast, escalating rant with a relatable gripe, though it isn't about GTA 6.",
-     "hook2": "IT GETS WORSE",
-     "end_text": "SEE YOU IN COURT",
-     "next": false,
-     "created_at": "2026-11-29T02:48:53Z",
-     "source_url": "https://www.twitch.tv/videos/2942559633",
-     "v2": true,
-     "hd": true
-    },
     {
      "id": "a2731c18b6ce",
      "title": "Jynxzi Says He'd Catch 8 Passes On The Cowboys 😳 | GTA 6",
@@ -2349,6 +2310,12 @@
  "runs": [
   {
    "job": "review",
+   "at": "2026-12-01T02:49:45Z",
+   "status": "ok",
+   "message": "1 change(s): reject fivestars: Jynxzi Threatens To Sue Over $5 'Unlimited' Plan 😂 | GTA 6"
+  },
+  {
+   "job": "review",
    "at": "2026-12-01T02:49:29Z",
    "status": "ok",
    "message": "1 change(s): reject fivestars: Jynxzi Opens A Viewer Clip And It's A GTA 6 Spoiler 😡"
@@ -2591,13 +2558,6 @@
    "at": "2026-11-28T16:54:33Z",
    "status": "ok",
    "message": "1 change(s): reject fivestars: Agent00: \"This Is NOT a Punishment\" in GTA 6 💀"
-  },
-  {
-   "job": "publish",
-   "at": "2026-11-28T15:16:33Z",
-   "status": "ok",
-   "message": "hindi: Seaplane Escape in Under a Minute | GTA 6 (via own uploader)",
-   "slot": "2026-11-28@20"
   }
  ]
 }
