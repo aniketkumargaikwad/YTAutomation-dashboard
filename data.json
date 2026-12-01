@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-11-30T23:15:26Z",
- "stats_updated_at": "2026-11-30T23:15:26Z",
+ "generated_at": "2026-12-01T00:15:35Z",
+ "stats_updated_at": "2026-12-01T00:15:35Z",
  "budget": {
   "cap": 5,
   "left": 5,
   "next_free": null,
   "api": {
-   "left": 4,
+   "left": 3,
    "cap": 6,
    "resets": "2026-12-01T08:00:00Z",
    "channels": [
@@ -904,13 +904,13 @@
     "name": "Meltdown On Stream",
     "subscribers": 2,
     "views": 4405,
-    "videos": 6,
+    "videos": 7,
     "source": "rss"
    },
    "totals": {
     "published": 7,
     "queued": 4,
-    "views": 4405,
+    "views": 4406,
     "likes": 57
    },
    "today": {
@@ -934,10 +934,16 @@
      "streamer": "xQc",
      "score": 52.0,
      "url": "https://www.youtube.com/shorts/OUviOwrDNjY",
-     "views": null,
-     "likes": null,
-     "comments": null,
-     "history": [],
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "history": [
+      [
+       "2026-12-01T00:15:35Z",
+       0,
+       0
+      ]
+     ],
      "seconds": 32.5,
      "source_url": "https://www.twitch.tv/videos/2937629817"
     },
@@ -1254,7 +1260,7 @@
      "streamer": "zackrawrr",
      "score": 58.0,
      "url": "https://www.youtube.com/shorts/Qq7xMInMNCA",
-     "views": 1308,
+     "views": 1309,
      "likes": 11,
      "comments": 0,
      "history": [
@@ -1406,6 +1412,11 @@
       [
        "2026-11-28T14:15:46Z",
        1308,
+       11
+      ],
+      [
+       "2026-12-01T00:15:35Z",
+       1309,
        11
       ]
      ],
@@ -1583,8 +1594,8 @@
     "source": "rss"
    },
    "totals": {
-    "published": 7,
-    "queued": 6,
+    "published": 8,
+    "queued": 5,
     "views": 25,
     "likes": 7
    },
@@ -1596,6 +1607,26 @@
     ]
    },
    "published": [
+    {
+     "title": "Speed Can't Believe GTA 6 Graphics Are Real 🤯",
+     "published_at": "2026-12-01T00:15:35Z",
+     "slot": "2026-11-30@19",
+     "youtube_id": "sHFU4_y6yUc",
+     "thumb": "thumbs/f8193af5abe3.jpg",
+     "thumb_alt": "https://i.ytimg.com/vi/sHFU4_y6yUc/hqdefault.jpg",
+     "thumb_sm": "thumbs/sm/f8193af5abe3.jpg",
+     "thumb_text": "THIS ISN'T REAL",
+     "style": "fullframe",
+     "streamer": "iShowSpeed",
+     "score": 62,
+     "url": "https://www.youtube.com/shorts/sHFU4_y6yUc",
+     "views": null,
+     "likes": null,
+     "comments": null,
+     "history": [],
+     "seconds": 19.83,
+     "source_url": "https://youtu.be/kR8bhkVAgBY"
+    },
     {
      "title": "Speed Asked Chat If He Could Pee Mid-GTA 6 😭",
      "published_at": "2026-11-30T00:15:37Z",
@@ -1866,41 +1897,6 @@
    ],
    "queue": [
     {
-     "id": "f8193af5abe3",
-     "title": "Speed Can't Believe GTA 6 Graphics Are Real 🤯",
-     "streamer": "iShowSpeed",
-     "style": "fullframe",
-     "thumb_sm": "thumbs/sm/f8193af5abe3.jpg",
-     "score": 62,
-     "seconds": 19.83,
-     "eta": "2026-12-01T00:00:00Z",
-     "thumb": "thumbs/f8193af5abe3.jpg",
-     "thumb_text": "THIS ISN'T REAL",
-     "tags": [
-      "ishowspeed",
-      "ishowspeed gta 6",
-      "gta 6 first time",
-      "gta 6 highlights",
-      "gta 6",
-      "gta vi",
-      "gta 6 gameplay",
-      "gta 6 funny moments",
-      "gta 6 shorts",
-      "streamer clips"
-     ],
-     "description": "Night drive through Leonida and Speed keeps asking: \"How is this game real?\"\n\n🎮 Streamer: iShowSpeed\n📺 Full stream: https://youtu.be/kR8bhkVAgBY\n\nClipped with credit. All rights belong to the streamer.\n\n#gta6 #shorts #gaming #ishowspeed #graphics",
-     "drive_id": "175C1iRQwB1ATOSq9bzbQA409QA5X_SP-",
-     "review": "approved",
-     "why": null,
-     "hook2": "WAIT FOR IT",
-     "end_text": "NOT NOW",
-     "next": false,
-     "created_at": "2026-11-19T06:00:00Z",
-     "source_url": "https://youtu.be/kR8bhkVAgBY",
-     "v2": true,
-     "hd": true
-    },
-    {
      "id": "planefxv2",
      "title": "Speed Can't Fly a Plane in GTA 6 😭",
      "streamer": "iShowSpeed",
@@ -2091,7 +2087,6 @@
     }
    ],
    "slots_waiting": [
-    "2026-12-01T00:00:00Z",
     "2026-12-02T00:00:00Z",
     "2026-12-03T00:00:00Z"
    ]
@@ -2566,14 +2561,14 @@
   }
  },
  "learned": {
-  "samples": 30,
-  "overall": 2.184,
+  "samples": 31,
+  "overall": 2.114,
   "style": {
    "stack": {
     "n": 13,
     "mean_log_views": 1.541,
     "median_views": 4,
-    "weight": 0.525
+    "weight": 0.564
    },
    "fullframe": {
     "n": 9,
@@ -2582,9 +2577,9 @@
     "weight": 0.5
    },
    "hookcard": {
-    "n": 8,
-    "mean_log_views": 4.099,
-    "median_views": 68,
+    "n": 9,
+    "mean_log_views": 3.644,
+    "median_views": 10,
     "weight": 2.0
    }
   },
@@ -2593,7 +2588,7 @@
     "n": 11,
     "mean_log_views": 1.931,
     "median_views": 5,
-    "weight": 0.776
+    "weight": 0.833
    },
    "CarryMinati": {
     "n": 6,
@@ -2603,8 +2598,8 @@
    },
    "zackrawrr": {
     "n": 1,
-    "mean_log_views": 7.177,
-    "median_views": 1308,
+    "mean_log_views": 7.178,
+    "median_views": 1309,
     "weight": 1.0
    },
    "IShowSpeed": {
@@ -2632,9 +2627,9 @@
     "weight": 1.0
    },
    "xQc": {
-    "n": 1,
-    "mean_log_views": 7.279,
-    "median_views": 1449,
+    "n": 2,
+    "mean_log_views": 3.64,
+    "median_views": 37,
     "weight": 1.0
    },
    "Fanum": {
@@ -2664,9 +2659,9 @@
     "weight": 0.5
    },
    "18": {
-    "n": 6,
-    "mean_log_views": 3.278,
-    "median_views": 6,
+    "n": 7,
+    "mean_log_views": 2.809,
+    "median_views": 4,
     "weight": 2.0
    },
    "20": {
@@ -2679,7 +2674,7 @@
     "n": 4,
     "mean_log_views": 2.698,
     "median_views": 4,
-    "weight": 1.671
+    "weight": 1.793
    },
    "17": {
     "n": 1,
@@ -2690,6 +2685,13 @@
   }
  },
  "runs": [
+  {
+   "job": "publish",
+   "at": "2026-12-01T00:16:40Z",
+   "status": "ok",
+   "message": "winchat: Speed Can't Believe GTA 6 Graphics Are Real 🤯 (via own uploader)",
+   "slot": "2026-11-30@19"
+  },
   {
    "job": "publish",
    "at": "2026-11-30T23:16:28Z",
@@ -2939,13 +2941,6 @@
    "at": "2026-11-27T04:33:51Z",
    "status": "ok",
    "message": "1 change(s): approve meltdown: xQc Won't Stop Checking Bags in GTA 6 and It Costs Him 😳"
-  },
-  {
-   "job": "publish",
-   "at": "2026-11-27T01:16:28Z",
-   "status": "ok",
-   "message": "winchat: Speed Found Out He Has a SON in GTA 6 😭 (via own uploader)",
-   "slot": "2026-11-26@20"
   }
  ]
 }
