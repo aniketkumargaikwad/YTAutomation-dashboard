@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T02:45:38Z",
+ "generated_at": "2026-12-01T02:45:47Z",
  "stats_updated_at": "2026-12-01T02:15:27Z",
  "budget": {
   "cap": 5,
@@ -1594,7 +1594,7 @@
    },
    "totals": {
     "published": 8,
-    "queued": 4,
+    "queued": 3,
     "views": 27,
     "likes": 7
    },
@@ -1972,44 +1972,6 @@
      "end_text": "PLOT TWIST",
      "next": false,
      "created_at": "2026-11-30T03:07:41Z",
-     "source_url": "https://www.twitch.tv/videos/2943926244",
-     "v2": true,
-     "hd": true
-    },
-    {
-     "id": "8360387ca700",
-     "title": "yourragegaming's Strict Childhood Got Roasted in GTA 6 😂",
-     "streamer": "yourragegaming",
-     "style": "fullframe",
-     "thumb_sm": "thumbs/sm/8360387ca700.jpg",
-     "score": 70.0,
-     "seconds": 32.57,
-     "eta": null,
-     "thumb": "thumbs/8360387ca700.jpg",
-     "thumb_text": "CHAT ROASTED HIM",
-     "tags": [
-      "yourragegaming",
-      "gta 6",
-      "strict parents",
-      "childhood story",
-      "first curse word",
-      "chat roast",
-      "gta 6 funny moments",
-      "stream clips",
-      "gta 6 clips",
-      "gta vi",
-      "gta 6 gameplay",
-      "gta 6 shorts",
-      "streamer clips"
-     ],
-     "description": "His upbringing was that strict, and chat noticed. What was your first curse word?\n\n🎮 Streamer: yourragegaming\n📺 Full stream: https://www.twitch.tv/videos/2943926244\n\nClipped with credit. All rights belong to the streamer.\n\n#gta6 #shorts #gaming #yourragegaming #streamer #funny",
-     "drive_id": "1sQQH0UbrFpUOtfe8BQUqx2RoC5evnddP",
-     "review": "pending",
-     "why": "A relatable childhood story with an exaggeration ('I would die'), then an instant roast that lands the punchline. Quotable and comment-bait.",
-     "hook2": "CHAT NOTICED",
-     "end_text": "BUSTED",
-     "next": false,
-     "created_at": "2026-11-30T03:05:39Z",
      "source_url": "https://www.twitch.tv/videos/2943926244",
      "v2": true,
      "hd": true
@@ -2654,6 +2616,12 @@
  "runs": [
   {
    "job": "review",
+   "at": "2026-12-01T02:45:47Z",
+   "status": "ok",
+   "message": "1 change(s): reject winchat: yourragegaming's Strict Childhood Got Roasted in GTA 6 😂"
+  },
+  {
+   "job": "review",
    "at": "2026-12-01T02:45:38Z",
    "status": "ok",
    "message": "1 change(s): reject winchat: yourragegaming's Hot Take Has Chat Split in GTA 6 💀"
@@ -2902,12 +2870,6 @@
    "at": "2026-11-27T04:34:28Z",
    "status": "ok",
    "message": "1 change(s): approve meltdown: xQc Runs Into a GTA 6 Vault Heist Gone Wrong 😳"
-  },
-  {
-   "job": "review",
-   "at": "2026-11-27T04:33:59Z",
-   "status": "ok",
-   "message": "1 change(s): approve meltdown: xQc Opens the GTA 6 Heist Bag and Loses It 😭"
   }
  ]
 }
