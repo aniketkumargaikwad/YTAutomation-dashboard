@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-01T22:15:35Z",
- "stats_updated_at": "2026-12-01T22:15:35Z",
+ "generated_at": "2026-12-01T23:15:40Z",
+ "stats_updated_at": "2026-12-01T23:15:40Z",
  "budget": {
   "cap": 5,
   "left": 5,
   "next_free": null,
   "api": {
-   "left": 4,
+   "left": 3,
    "cap": 6,
    "resets": "2026-12-02T08:00:00Z",
    "channels": [
@@ -810,13 +810,13 @@
    "stats": {
     "name": "Meltdown On Stream",
     "subscribers": 2,
-    "views": 4414,
+    "views": 4416,
     "videos": 7,
     "source": "rss"
    },
    "totals": {
-    "published": 7,
-    "queued": 4,
+    "published": 8,
+    "queued": 3,
     "views": 4417,
     "likes": 59
    },
@@ -828,6 +828,26 @@
     ]
    },
    "published": [
+    {
+     "title": "zackrawrr Can't Stop Laughing at This GTA 6 Scene 😭",
+     "published_at": "2026-12-01T23:15:40Z",
+     "slot": "2026-12-01@18",
+     "youtube_id": "wcY8RqnGrPs",
+     "thumb": "thumbs/66e9d8714615.jpg",
+     "thumb_alt": "https://i.ytimg.com/vi/wcY8RqnGrPs/hqdefault.jpg",
+     "thumb_sm": "thumbs/sm/66e9d8714615.jpg",
+     "thumb_text": "HE LOST IT",
+     "style": "hookcard",
+     "streamer": "zackrawrr",
+     "score": 80.0,
+     "url": "https://www.youtube.com/shorts/wcY8RqnGrPs",
+     "views": null,
+     "likes": null,
+     "comments": null,
+     "history": [],
+     "seconds": 30.0,
+     "source_url": "https://www.twitch.tv/videos/2943501971"
+    },
     {
      "title": "xQc Won't Stop Checking Bags in GTA 6 and It Costs Him 😳",
      "published_at": "2026-11-30T23:15:26Z",
@@ -1348,43 +1368,6 @@
    ],
    "queue": [
     {
-     "id": "66e9d8714615",
-     "title": "zackrawrr Can't Stop Laughing at This GTA 6 Scene 😭",
-     "streamer": "zackrawrr",
-     "style": "hookcard",
-     "thumb_sm": "thumbs/sm/66e9d8714615.jpg",
-     "score": 80.0,
-     "seconds": 30.0,
-     "eta": "2026-12-01T23:00:00Z",
-     "thumb": "thumbs/66e9d8714615.jpg",
-     "thumb_text": "HE LOST IT",
-     "tags": [
-      "zackrawrr",
-      "gta 6",
-      "gta 6 reaction",
-      "gta 6 funny moments",
-      "gta 6 killer",
-      "streamer reaction",
-      "zackrawrr laughing",
-      "gta 6 clips",
-      "gta vi",
-      "gta 6 gameplay",
-      "gta 6 shorts",
-      "streamer clips"
-     ],
-     "description": "zackrawrr completely lost it during this GTA 6 scene. Would you have laughed too?\n\n🎮 Streamer: zackrawrr\n📺 Full stream: https://www.twitch.tv/videos/2943501971\n\nClipped with credit. All rights belong to the streamer.\n\n#gta6 #shorts #streamer #gaming #fyp #zackrawrr",
-     "drive_id": "1UkjCORa93JYV-WAQE_ix1iADKFsNXF_G",
-     "review": "approved",
-     "why": "loudest moment around 53:57 (no AI used)",
-     "hook2": "WAIT FOR IT",
-     "end_text": "NO WAY",
-     "next": false,
-     "created_at": "2026-11-29T15:29:37Z",
-     "source_url": "https://www.twitch.tv/videos/2943501971",
-     "v2": true,
-     "hd": true
-    },
-    {
      "id": "c7ce49491e31",
      "title": "zackrawrr Loses It Over the GTA 6 7-Day Download Guy 😂",
      "streamer": "zackrawrr",
@@ -1499,7 +1482,6 @@
    ],
    "review": [],
    "slots_waiting": [
-    "2026-12-01T23:00:00Z",
     "2026-12-03T00:00:00Z",
     "2026-12-03T23:00:00Z"
    ]
@@ -1526,7 +1508,7 @@
     "date": "2026-12-01",
     "count": 1,
     "slots": [
-     20
+     19
     ]
    },
    "published": [
@@ -2043,8 +2025,8 @@
     }
    ],
    "slots_waiting": [
-    "2026-12-02T01:00:00Z",
-    "2026-12-03T01:00:00Z",
+    "2026-12-02T00:00:00Z",
+    "2026-12-03T00:00:00Z",
     "2026-12-04T00:00:00Z"
    ]
   },
@@ -2070,7 +2052,7 @@
     "date": "2026-12-02",
     "count": 1,
     "slots": [
-     20
+     19
     ]
    },
    "published": [
@@ -2377,7 +2359,7 @@
      "thumb_sm": "thumbs/sm/621c0ca3cc43.jpg",
      "score": 76,
      "seconds": 33.4,
-     "eta": "2026-12-02T14:30:00Z",
+     "eta": "2026-12-02T13:30:00Z",
      "thumb": "thumbs/621c0ca3cc43.jpg",
      "thumb_text": "AM I DREAMING?",
      "tags": [
@@ -2415,7 +2397,7 @@
      "thumb_sm": "thumbs/sm/823a74559558.jpg",
      "score": 72,
      "seconds": 27.7,
-     "eta": "2026-12-03T14:30:00Z",
+     "eta": "2026-12-03T13:30:00Z",
      "thumb": "thumbs/823a74559558.jpg",
      "thumb_text": "GTA 6 IS BAD?",
      "tags": [
@@ -2453,7 +2435,7 @@
      "thumb_sm": "thumbs/sm/5700a3b84b22.jpg",
      "score": 66,
      "seconds": 20.8,
-     "eta": "2026-12-04T14:30:00Z",
+     "eta": "2026-12-04T13:30:00Z",
      "thumb": "thumbs/5700a3b84b22.jpg",
      "thumb_text": "PURE NOSTALGIA",
      "tags": [
@@ -2524,21 +2506,21 @@
    ],
    "review": [],
    "slots_waiting": [
-    "2026-12-02T14:30:00Z",
-    "2026-12-03T14:30:00Z",
-    "2026-12-04T14:30:00Z"
+    "2026-12-02T13:30:00Z",
+    "2026-12-03T13:30:00Z",
+    "2026-12-04T13:30:00Z"
    ]
   }
  },
  "learned": {
-  "samples": 33,
-  "overall": 2.314,
+  "samples": 34,
+  "overall": 2.293,
   "style": {
    "stack": {
     "n": 13,
     "mean_log_views": 1.858,
     "median_views": 4,
-    "weight": 0.634
+    "weight": 0.647
    },
    "fullframe": {
     "n": 11,
@@ -2547,9 +2529,9 @@
     "weight": 0.5
    },
    "hookcard": {
-    "n": 9,
-    "mean_log_views": 3.914,
-    "median_views": 10,
+    "n": 10,
+    "mean_log_views": 3.684,
+    "median_views": 7,
     "weight": 2.0
    }
   },
@@ -2558,7 +2540,7 @@
     "n": 12,
     "mean_log_views": 1.92,
     "median_views": 4,
-    "weight": 0.674
+    "weight": 0.688
    },
    "CarryMinati": {
     "n": 7,
@@ -2597,9 +2579,9 @@
     "weight": 1.0
    },
    "xQc": {
-    "n": 2,
-    "mean_log_views": 4.189,
-    "median_views": 65,
+    "n": 3,
+    "mean_log_views": 3.329,
+    "median_views": 4,
     "weight": 1.0
    },
    "Fanum": {
@@ -2629,10 +2611,10 @@
     "weight": 0.5
    },
    "18": {
-    "n": 7,
-    "mean_log_views": 3.123,
+    "n": 8,
+    "mean_log_views": 2.934,
     "median_views": 4,
-    "weight": 2.0
+    "weight": 1.898
    },
    "20": {
     "n": 8,
@@ -2644,7 +2626,7 @@
     "n": 6,
     "mean_log_views": 2.304,
     "median_views": 4,
-    "weight": 0.99
+    "weight": 1.011
    },
    "17": {
     "n": 1,
@@ -2655,6 +2637,19 @@
   }
  },
  "runs": [
+  {
+   "job": "publish",
+   "at": "2026-12-01T23:16:36Z",
+   "status": "ok",
+   "message": "meltdown: zackrawrr Can't Stop Laughing at This GTA 6 Scene 😭 (via own uploader)",
+   "slot": "2026-12-01@18"
+  },
+  {
+   "job": "publish",
+   "at": "2026-12-01T23:15:49Z",
+   "status": "warn",
+   "message": "fivestars: slot 2026-12-01@18 skipped: no approved Shorts (4 waiting for your review on the dashboard)"
+  },
   {
    "job": "publish",
    "at": "2026-12-01T18:16:31Z",
@@ -2895,18 +2890,6 @@
    "at": "2026-11-28T16:57:35Z",
    "status": "ok",
    "message": "1 change(s): reject fivestars: Agent00 Roasts the 2AM Group Chat Prank in GTA 6 😂"
-  },
-  {
-   "job": "review",
-   "at": "2026-11-28T16:56:49Z",
-   "status": "ok",
-   "message": "1 change(s): reject fivestars: Agent00's Placebo Pills Made Him Smash His Max in GTA 6 💊"
-  },
-  {
-   "job": "review",
-   "at": "2026-11-28T16:56:42Z",
-   "status": "ok",
-   "message": "1 change(s): approve fivestars: Fanum Gets FRIED at the Tanning Booth, GTA 6 Style 💀"
   }
  ]
 }
