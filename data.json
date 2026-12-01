@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T02:45:47Z",
+ "generated_at": "2026-12-01T02:46:11Z",
  "stats_updated_at": "2026-12-01T02:15:27Z",
  "budget": {
   "cap": 5,
@@ -1423,45 +1423,7 @@
      "source_url": "https://www.twitch.tv/videos/2936386266"
     }
    ],
-   "queue": [],
-   "review": [
-    {
-     "id": "30154585c9db",
-     "title": "zackrawrr Cracks Up as GTA 6 Propeller Takes an Arm 😂",
-     "streamer": "zackrawrr",
-     "style": "hookcard",
-     "thumb_sm": "thumbs/sm/30154585c9db.jpg",
-     "score": 71.0,
-     "seconds": 31.5,
-     "eta": null,
-     "thumb": "thumbs/30154585c9db.jpg",
-     "thumb_text": "WORST VOLUNTEER EVER",
-     "tags": [
-      "zackrawrr",
-      "gta 6",
-      "gta 6 plane",
-      "gta 6 propeller",
-      "gta 6 funny moments",
-      "gta 6 fails",
-      "streamer reaction",
-      "gta 6 clips",
-      "gta vi",
-      "gta 6 gameplay",
-      "gta 6 shorts",
-      "streamer clips"
-     ],
-     "description": "He asked for one volunteer and the propeller took an arm. Would you have stepped up?\n\n🎮 Streamer: zackrawrr\n📺 Full stream: https://www.twitch.tv/videos/2943501971\n\nClipped with credit. All rights belong to the streamer.\n\n#gta6 #shorts #streamer #gaming #fyp #zackrawrr",
-     "drive_id": "11_7RhcjI62S3v_jgG27ralxOJ3UCyH0G",
-     "review": "pending",
-     "why": "loudest moment around 53:26 (no AI used)",
-     "hook2": "HE ASKED FOR IT",
-     "end_text": "WASTED",
-     "next": false,
-     "created_at": "2026-11-29T15:39:42Z",
-     "source_url": "https://www.twitch.tv/videos/2943501971",
-     "v2": true,
-     "hd": true
-    },
+   "queue": [
     {
      "id": "c7ce49491e31",
      "title": "zackrawrr Loses It Over the GTA 6 7-Day Download Guy 😂",
@@ -1470,7 +1432,7 @@
      "thumb_sm": "thumbs/sm/c7ce49491e31.jpg",
      "score": 75.0,
      "seconds": 32.0,
-     "eta": null,
+     "eta": "2026-12-01T23:00:00Z",
      "thumb": "thumbs/c7ce49491e31.jpg",
      "thumb_text": "SEVEN DAYS?!",
      "tags": [
@@ -1490,7 +1452,7 @@
      ],
      "description": "Someone waited a full week for GTA 6 to download and zackrawrr can't handle it. Would you?\n\n🎮 Streamer: zackrawrr\n📺 Full stream: https://www.twitch.tv/videos/2943501971\n\nClipped with credit. All rights belong to the streamer.\n\n#gta6 #shorts #streamer #gaming #fyp #zackrawrr",
      "drive_id": "1lNlWhteQ0cvU3QRzVroNBOuGbt0mDN4X",
-     "review": "pending",
+     "review": "approved",
      "why": "loudest moment around 57:15 (no AI used)",
      "hook2": "IT GETS WORSE",
      "end_text": "NO WAY",
@@ -1500,6 +1462,45 @@
      "v2": true,
      "hd": true
     },
+    {
+     "id": "30154585c9db",
+     "title": "zackrawrr Cracks Up as GTA 6 Propeller Takes an Arm 😂",
+     "streamer": "zackrawrr",
+     "style": "hookcard",
+     "thumb_sm": "thumbs/sm/30154585c9db.jpg",
+     "score": 71.0,
+     "seconds": 31.5,
+     "eta": "2026-12-03T00:00:00Z",
+     "thumb": "thumbs/30154585c9db.jpg",
+     "thumb_text": "WORST VOLUNTEER EVER",
+     "tags": [
+      "zackrawrr",
+      "gta 6",
+      "gta 6 plane",
+      "gta 6 propeller",
+      "gta 6 funny moments",
+      "gta 6 fails",
+      "streamer reaction",
+      "gta 6 clips",
+      "gta vi",
+      "gta 6 gameplay",
+      "gta 6 shorts",
+      "streamer clips"
+     ],
+     "description": "He asked for one volunteer and the propeller took an arm. Would you have stepped up?\n\n🎮 Streamer: zackrawrr\n📺 Full stream: https://www.twitch.tv/videos/2943501971\n\nClipped with credit. All rights belong to the streamer.\n\n#gta6 #shorts #streamer #gaming #fyp #zackrawrr",
+     "drive_id": "11_7RhcjI62S3v_jgG27ralxOJ3UCyH0G",
+     "review": "approved",
+     "why": "loudest moment around 53:26 (no AI used)",
+     "hook2": "HE ASKED FOR IT",
+     "end_text": "WASTED",
+     "next": false,
+     "created_at": "2026-11-29T15:39:42Z",
+     "source_url": "https://www.twitch.tv/videos/2943501971",
+     "v2": true,
+     "hd": true
+    }
+   ],
+   "review": [
     {
      "id": "66e9d8714615",
      "title": "zackrawrr Can't Stop Laughing at This GTA 6 Scene 😭",
@@ -2616,6 +2617,18 @@
  "runs": [
   {
    "job": "review",
+   "at": "2026-12-01T02:46:11Z",
+   "status": "ok",
+   "message": "1 change(s): approve meltdown: zackrawrr Loses It Over the GTA 6 7-Day Download Guy 😂"
+  },
+  {
+   "job": "review",
+   "at": "2026-12-01T02:45:51Z",
+   "status": "ok",
+   "message": "1 change(s): approve meltdown: zackrawrr Cracks Up as GTA 6 Propeller Takes an Arm 😂"
+  },
+  {
+   "job": "review",
    "at": "2026-12-01T02:45:47Z",
    "status": "ok",
    "message": "1 change(s): reject winchat: yourragegaming's Strict Childhood Got Roasted in GTA 6 😂"
@@ -2858,18 +2871,6 @@
    "at": "2026-11-27T04:35:31Z",
    "status": "ok",
    "message": "1 change(s): reject fivestars: Jynxzi's Comeback Was Unreal in GTA 6 😤"
-  },
-  {
-   "job": "review",
-   "at": "2026-11-27T04:34:51Z",
-   "status": "ok",
-   "message": "1 change(s): approve fivestars: Jynxzi Thought He Was on Controller in GTA 6 😭"
-  },
-  {
-   "job": "review",
-   "at": "2026-11-27T04:34:28Z",
-   "status": "ok",
-   "message": "1 change(s): approve meltdown: xQc Runs Into a GTA 6 Vault Heist Gone Wrong 😳"
   }
  ]
 }
