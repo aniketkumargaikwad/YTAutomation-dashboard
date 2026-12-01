@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-01T04:39:23Z",
+ "generated_at": "2026-12-01T11:00:50Z",
  "stats_updated_at": "2026-12-01T04:39:23Z",
  "budget": {
   "cap": 5,
   "left": 5,
   "next_free": null,
   "api": {
-   "left": 3,
+   "left": 6,
    "cap": 6,
-   "resets": "2026-12-01T08:00:00Z",
+   "resets": "2026-12-02T08:00:00Z",
    "channels": [
     "Five Stars Deep",
     "Meltdown On Stream",
@@ -34,12 +34,12 @@
    },
    "totals": {
     "published": 13,
-    "queued": 1,
+    "queued": 5,
     "views": 267,
     "likes": 19
    },
    "today": {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "count": 2,
     "slots": [
      13,
@@ -617,12 +617,169 @@
      "hd": true
     }
    ],
-   "review": [],
+   "review": [
+    {
+     "id": "6dab62c7ec4e",
+     "title": "Agent00's Hot Take on the GTA 6 Outrage Is Wild 🔥",
+     "streamer": "Agent00",
+     "style": "stack",
+     "thumb_sm": "thumbs/sm/6dab62c7ec4e.jpg",
+     "score": 66.0,
+     "seconds": 33.0,
+     "eta": null,
+     "thumb": "thumbs/6dab62c7ec4e.jpg",
+     "thumb_text": "WHY IS THIS THE LINE?",
+     "tags": [
+      "agent00",
+      "gta 6",
+      "gta outrage",
+      "hot take",
+      "gta controversy",
+      "gta 6 debate",
+      "agent00 clips",
+      "gta 6 news",
+      "gta vi",
+      "gta 6 gameplay",
+      "gta 6 funny moments",
+      "gta 6 shorts",
+      "streamer clips"
+     ],
+     "description": "We stole helicopters and drove through malls in every GTA, so why is this the line? Agree?\n\n🎮 Streamer: Agent00\n📺 Full stream: https://www.twitch.tv/videos/2945602997\n\nClipped with credit. All rights belong to the streamer.\n\n#gta6 #shorts #Agent00 #GTA #Gaming",
+     "drive_id": "1rvAyiGXPiYc416EcOO5S3ByuxRDu1WId",
+     "review": "pending",
+     "why": "A bold, relatable take with a rapid list of classic GTA chaos that invites arguing in the comments.",
+     "hook2": "IT GETS WORSE",
+     "end_text": "FACTS",
+     "next": false,
+     "created_at": "2026-12-01T10:32:52Z",
+     "source_url": "https://www.twitch.tv/videos/2945602997",
+     "v2": true,
+     "hd": true
+    },
+    {
+     "id": "b15fe7d129d0",
+     "title": "Agent00 LOSES IT Over Age-Restricted GTA 6 Clips 😭",
+     "streamer": "Agent00",
+     "style": "fullframe",
+     "thumb_sm": "thumbs/sm/b15fe7d129d0.jpg",
+     "score": 72.0,
+     "seconds": 33.0,
+     "eta": null,
+     "thumb": "thumbs/b15fe7d129d0.jpg",
+     "thumb_text": "AGE RESTRICTED?!",
+     "tags": [
+      "agent00",
+      "gta 6",
+      "nick 830",
+      "age restricted",
+      "youtube age restriction",
+      "gta 6 clips",
+      "agent00 reaction",
+      "gta 6 news",
+      "funny reaction",
+      "gta vi",
+      "gta 6 gameplay",
+      "gta 6 funny moments",
+      "gta 6 shorts",
+      "streamer clips"
+     ],
+     "description": "Nick 830's GTA 6 clips just got age restricted. Is YouTube going too far?\n\n🎮 Streamer: Agent00\n📺 Full stream: https://www.twitch.tv/videos/2945602997\n\nClipped with credit. All rights belong to the streamer.\n\n#gta6 #shorts #Agent00 #Nick830 #Gaming",
+     "drive_id": "1mTpawiZP0x2PTvjpXRMS2EeFsNcK4pOP",
+     "review": "pending",
+     "why": "Surprising news delivered with a big, loud, funny reaction and a clear punchline.",
+     "hook2": "WAIT FOR IT",
+     "end_text": "PLOT TWIST",
+     "next": false,
+     "created_at": "2026-12-01T10:26:43Z",
+     "source_url": "https://www.twitch.tv/videos/2945602997",
+     "v2": true,
+     "hd": true
+    },
+    {
+     "id": "8d99bd4cdd2f",
+     "title": "Agent00 Reveals the Airport Trick Racers Used on Cops, GTA 6 🚁",
+     "streamer": "Agent00",
+     "style": "stack",
+     "thumb_sm": "thumbs/sm/8d99bd4cdd2f.jpg",
+     "score": 62.0,
+     "seconds": 28.75,
+     "eta": null,
+     "thumb": "thumbs/8d99bd4cdd2f.jpg",
+     "thumb_text": "THE AIRPORT TRICK",
+     "tags": [
+      "agent00",
+      "gta 6",
+      "street racing",
+      "police helicopter",
+      "airport trick",
+      "ex-con story",
+      "gta 6 cops",
+      "agent00 clips",
+      "gta 6 clips",
+      "gta vi",
+      "gta 6 gameplay",
+      "gta 6 funny moments",
+      "gta 6 shorts",
+      "streamer clips"
+     ],
+     "description": "Street racers dodged police helicopters with one simple trick. Would it still work today?\n\n🎮 Streamer: Agent00\n📺 Full stream: https://www.twitch.tv/videos/2945602997\n\nClipped with credit. All rights belong to the streamer.\n\n#gta6 #shorts #Agent00 #excon #storytime #gaming",
+     "drive_id": "1uYK3bg4LFL66RKDDb9DcXGVWSGvOFcSw",
+     "review": "pending",
+     "why": "A first-hand story from someone who has lived it, with a clever punchline about why racers met near airports.",
+     "hook2": "HERE'S THE TRICK",
+     "end_text": "OUTPLAYED",
+     "next": false,
+     "created_at": "2026-12-01T10:22:44Z",
+     "source_url": "https://www.twitch.tv/videos/2945602997",
+     "v2": true,
+     "hd": true
+    },
+    {
+     "id": "ebc8eaca440d",
+     "title": "Agent00: Why His Kitchen Is a Heroin Playground in GTA 6 😭",
+     "streamer": "Agent00",
+     "style": "stack",
+     "thumb_sm": "thumbs/sm/ebc8eaca440d.jpg",
+     "score": 66.0,
+     "seconds": 31.5,
+     "eta": null,
+     "thumb": "thumbs/ebc8eaca440d.jpg",
+     "thumb_text": "KITCHEN IS THE PROBLEM",
+     "tags": [
+      "agent00",
+      "gta 6",
+      "agent00 clips",
+      "gta 6 streamer",
+      "willpower",
+      "food addiction",
+      "funny stream moments",
+      "gta 6 reaction",
+      "gta vi",
+      "gta 6 gameplay",
+      "gta 6 funny moments",
+      "gta 6 shorts",
+      "streamer clips"
+     ],
+     "description": "Agent00 says he has to leave his own house to resist food. Relatable or extreme?\n\n🎮 Streamer: Agent00\n📺 Full stream: https://www.twitch.tv/videos/2945602997\n\nClipped with credit. All rights belong to the streamer.\n\n#gta6 #shorts #Agent00 #podcast #funny #storytime",
+     "drive_id": "19G1fLfq6UG-WTksIAjT2GhrPAhjDe0jR",
+     "review": "pending",
+     "why": "A bold, absurd analogy that opens with a hook and lands on a clear point about willpower and environment.",
+     "hook2": "THEN HE EXPLAINS",
+     "end_text": "NO WAY",
+     "next": false,
+     "created_at": "2026-12-01T10:18:50Z",
+     "source_url": "https://www.twitch.tv/videos/2945602997",
+     "v2": true,
+     "hd": true
+    }
+   ],
    "slots_waiting": [
     "2026-12-01T18:00:00Z",
     "2026-12-01T23:00:00Z",
     "2026-12-02T17:00:00Z",
-    "2026-12-02T23:00:00Z"
+    "2026-12-02T23:00:00Z",
+    "2026-12-03T18:00:00Z",
+    "2026-12-03T23:00:00Z"
    ]
   },
   "meltdown": {
@@ -644,7 +801,7 @@
     "likes": 59
    },
    "today": {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "count": 1,
     "slots": [
      18
@@ -1238,7 +1395,7 @@
      "thumb_sm": "thumbs/sm/30154585c9db.jpg",
      "score": 71.0,
      "seconds": 31.5,
-     "eta": null,
+     "eta": "2026-12-03T23:00:00Z",
      "thumb": "thumbs/30154585c9db.jpg",
      "thumb_text": "WORST VOLUNTEER EVER",
      "tags": [
@@ -1308,7 +1465,8 @@
    "review": [],
    "slots_waiting": [
     "2026-12-01T23:00:00Z",
-    "2026-12-03T00:00:00Z"
+    "2026-12-03T00:00:00Z",
+    "2026-12-03T23:00:00Z"
    ]
   },
   "winchat": {
@@ -1325,12 +1483,12 @@
    },
    "totals": {
     "published": 8,
-    "queued": 1,
+    "queued": 5,
     "views": 30,
     "likes": 8
    },
    "today": {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "count": 1,
     "slots": [
      19
@@ -1678,10 +1836,166 @@
      "hd": true
     }
    ],
-   "review": [],
+   "review": [
+    {
+     "id": "515b61e87deb",
+     "title": "yourragegaming: Nobody Survives a Day in His Shoes GTA 6",
+     "streamer": "yourragegaming",
+     "style": "fullframe",
+     "thumb_sm": "thumbs/sm/515b61e87deb.jpg",
+     "score": 70.0,
+     "seconds": 32.07,
+     "eta": null,
+     "thumb": "thumbs/515b61e87deb.jpg",
+     "thumb_text": "MY SHOES? NO CHANCE",
+     "tags": [
+      "yourragegaming",
+      "gta 6",
+      "gta 6 stream",
+      "walk a day in my shoes",
+      "streamer rant",
+      "funny rant",
+      "squats and lunges",
+      "funny stream moments",
+      "gta 6 funny moments",
+      "gta vi",
+      "gta 6 gameplay",
+      "gta 6 shorts",
+      "streamer clips"
+     ],
+     "description": "He says nobody could walk a day in his shoes. Could you survive one day as him?\n\n🎮 Streamer: yourragegaming\n📺 Full stream: https://www.twitch.tv/videos/2944941080\n\nClipped with credit. All rights belong to the streamer.\n\n#gta6 #shorts #gaming #yourragegaming #bodyswap #funny",
+     "drive_id": "1DS_91eHWsfkE0w8GHOg676Or3LHjwfw3",
+     "review": "pending",
+     "why": "A funny, quotable rant that needs no context. The squat and lunge bit builds to the 'can't walk a day in my shoes' line.",
+     "hook2": "WATCH THE LUNGES",
+     "end_text": "OUTPLAYED",
+     "next": false,
+     "created_at": "2026-12-01T11:00:47Z",
+     "source_url": "https://www.twitch.tv/videos/2944941080",
+     "v2": true,
+     "hd": true
+    },
+    {
+     "id": "1389f7a0945d",
+     "title": "yourragegaming Gets $500M to Quit? GTA 6 Stream 😳",
+     "streamer": "yourragegaming",
+     "style": "fullframe",
+     "thumb_sm": "thumbs/sm/1389f7a0945d.jpg",
+     "score": 70.0,
+     "seconds": 30.12,
+     "eta": null,
+     "thumb": "thumbs/1389f7a0945d.jpg",
+     "thumb_text": "$500M KICK OFFER",
+     "tags": [
+      "yourragegaming",
+      "gta 6",
+      "gta 6 stream",
+      "kick offer",
+      "500 million",
+      "kick streamer",
+      "streamer drama",
+      "20k viewers",
+      "streamer news",
+      "gta 6 funny moments",
+      "gta vi",
+      "gta 6 gameplay",
+      "gta 6 shorts",
+      "streamer clips"
+     ],
+     "description": "Could he really average 20K viewers every day for $500M? Be honest, would he pull it off?\n\n🎮 Streamer: yourragegaming\n📺 Full stream: https://www.twitch.tv/videos/2944941080\n\nClipped with credit. All rights belong to the streamer.\n\n#gta6 #shorts #gaming #yourragegaming #kick #streamer",
+     "drive_id": "1Xy4VbQ3SgH97A07QHF3EjdKF7amgUVAi",
+     "review": "pending",
+     "why": "Relatable hypothetical and a hot take, with a funny panic as he tells chat not to answer. It invites comments.",
+     "hook2": "DON'T ANSWER CHAT",
+     "end_text": "NO WAY",
+     "next": false,
+     "created_at": "2026-12-01T10:57:41Z",
+     "source_url": "https://www.twitch.tv/videos/2944941080",
+     "v2": true,
+     "hd": true
+    },
+    {
+     "id": "10872c9878a6",
+     "title": "yourragegaming's Digimon Foot Story Ends in Detention GTA 6",
+     "streamer": "yourragegaming",
+     "style": "fullframe",
+     "thumb_sm": "thumbs/sm/10872c9878a6.jpg",
+     "score": 80.0,
+     "seconds": 28.92,
+     "eta": null,
+     "thumb": "thumbs/10872c9878a6.jpg",
+     "thumb_text": "HOLE IN HIS FOOT",
+     "tags": [
+      "yourragegaming",
+      "gta 6",
+      "gta 6 stream",
+      "digimon",
+      "school story",
+      "detention",
+      "funny story",
+      "storytime",
+      "streamer storytime",
+      "gta 6 funny moments",
+      "gta vi",
+      "gta 6 gameplay",
+      "gta 6 shorts",
+      "streamer clips"
+     ],
+     "description": "A hole in his foot somehow got him detention. Did a teacher ever punish you for the truth?\n\n🎮 Streamer: yourragegaming\n📺 Full stream: https://www.twitch.tv/videos/2944941080\n\nClipped with credit. All rights belong to the streamer.\n\n#gta6 #shorts #gaming #yourragegaming #storytime #funny",
+     "drive_id": "16vC6A6dcrUr390BHH59NVL10VLBX35dz",
+     "review": "pending",
+     "why": "A short story with setup, twist and payoff (hole in foot, detention). It makes sense with no context and people will share their own school stories.",
+     "hook2": "IT GETS WORSE",
+     "end_text": "PLOT TWIST",
+     "next": false,
+     "created_at": "2026-12-01T10:54:43Z",
+     "source_url": "https://www.twitch.tv/videos/2944941080",
+     "v2": true,
+     "hd": true
+    },
+    {
+     "id": "46d34e77b9a0",
+     "title": "yourragegaming Wants Her in the PHANTOM ZONE? GTA 6 😭",
+     "streamer": "yourragegaming",
+     "style": "fullframe",
+     "thumb_sm": "thumbs/sm/46d34e77b9a0.jpg",
+     "score": 80.0,
+     "seconds": 28.72,
+     "eta": null,
+     "thumb": "thumbs/46d34e77b9a0.jpg",
+     "thumb_text": "ALCATRAZ OR PHANTOM?",
+     "tags": [
+      "yourragegaming",
+      "gta 6",
+      "gta 6 stream",
+      "alcatraz",
+      "phantom zone",
+      "streamer roast",
+      "funny stream moments",
+      "gta 6 funny moments",
+      "streamer rant",
+      "gta vi",
+      "gta 6 gameplay",
+      "gta 6 shorts",
+      "streamer clips"
+     ],
+     "description": "He wants her in Alcatraz, then the phantom zone, and she's only five weeks old. Too far?\n\n🎮 Streamer: yourragegaming\n📺 Full stream: https://www.twitch.tv/videos/2944941080\n\nClipped with credit. All rights belong to the streamer.\n\n#gta6 #shorts #gaming #yourragegaming #reaction #funny",
+     "drive_id": "1hzwK5WYpavZgOkqL5AhTOYeoQjiSa41w",
+     "review": "pending",
+     "why": "Quotable escalating roast ('phantom zone', 'Alcatraz') with a loud rant and a deadpan 'she's only five weeks' punchline.",
+     "hook2": "WAIT FOR THE PUNCHLINE",
+     "end_text": "TOO FAR",
+     "next": false,
+     "created_at": "2026-12-01T10:51:42Z",
+     "source_url": "https://www.twitch.tv/videos/2944941080",
+     "v2": true,
+     "hd": true
+    }
+   ],
    "slots_waiting": [
     "2026-12-02T00:00:00Z",
-    "2026-12-03T00:00:00Z"
+    "2026-12-03T00:00:00Z",
+    "2026-12-04T00:00:00Z"
    ]
   },
   "hindi": {
@@ -2279,6 +2593,12 @@
  },
  "runs": [
   {
+   "job": "produce",
+   "at": "2026-12-01T11:00:47Z",
+   "status": "ok",
+   "message": "8 clip(s) queued from 2 stream(s)"
+  },
+  {
    "job": "review",
    "at": "2026-12-01T02:50:39Z",
    "status": "ok",
@@ -2522,12 +2842,6 @@
    "at": "2026-11-28T16:56:06Z",
    "status": "ok",
    "message": "1 change(s): approve fivestars: Fanum Robs a Store in GTA 6: \"Nobody's Gonna Die\" 😳"
-  },
-  {
-   "job": "review",
-   "at": "2026-11-28T16:55:42Z",
-   "status": "ok",
-   "message": "1 change(s): reject fivestars: Agent00 Rages: Apple's $500M Fine Is a Joke in GTA 6 🤬"
   }
  ]
 }
