@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T02:48:28Z",
+ "generated_at": "2026-12-01T02:48:37Z",
  "stats_updated_at": "2026-12-01T02:15:27Z",
  "budget": {
   "cap": 5,
@@ -34,7 +34,7 @@
    },
    "totals": {
     "published": 13,
-    "queued": 6,
+    "queued": 5,
     "views": 258,
     "likes": 14
    },
@@ -618,44 +618,6 @@
     }
    ],
    "review": [
-    {
-     "id": "a4234a1f949d",
-     "title": "Agent00: 70 Hours In and GTA 6 Is \"Boring\"? 😳",
-     "streamer": "Agent00",
-     "style": "fullframe",
-     "thumb_sm": "thumbs/sm/a4234a1f949d.jpg",
-     "score": 62.0,
-     "seconds": 33.0,
-     "eta": null,
-     "thumb": "thumbs/a4234a1f949d.jpg",
-     "thumb_text": "IS GTA 6 BORING?",
-     "tags": [
-      "agent00",
-      "gta 6",
-      "gta 6 boring",
-      "gta 6 hot take",
-      "gta 6 review",
-      "gta 6 70 hours",
-      "gta 6 opinion",
-      "gta 6 reaction",
-      "gta vi",
-      "gta 6 gameplay",
-      "gta 6 funny moments",
-      "gta 6 shorts",
-      "streamer clips"
-     ],
-     "description": "70 hours into GTA 6 and someone calls it boring. Hot take or fair, which side are you on?\n\n🎮 Streamer: Agent00\n📺 Full stream: https://www.twitch.tv/videos/2943706810\n\nClipped with credit. All rights belong to the streamer.\n\n#gta6 #shorts #Agent00 #GTA6Online #Gaming",
-     "drive_id": "1kZcpoBP4AsQSEvNHCSmJeF3qmjQ24NVq",
-     "review": "pending",
-     "why": "A bold, arguable take on GTA 6 with a quick roast-style rebuttal that resolves inside the clip.",
-     "hook2": "HERE'S THE ROAST",
-     "end_text": "HOT TAKE",
-     "next": false,
-     "created_at": "2026-11-29T14:49:49Z",
-     "source_url": "https://www.twitch.tv/videos/2943706810",
-     "v2": true,
-     "hd": true
-    },
     {
      "id": "77278c5f9a23",
      "title": "Jynxzi Opens A Viewer Clip And It's A GTA 6 Spoiler 😡",
@@ -2463,6 +2425,12 @@
  "runs": [
   {
    "job": "review",
+   "at": "2026-12-01T02:48:37Z",
+   "status": "ok",
+   "message": "1 change(s): reject fivestars: Agent00: 70 Hours In and GTA 6 Is \"Boring\"? 😳"
+  },
+  {
+   "job": "review",
    "at": "2026-12-01T02:48:28Z",
    "status": "ok",
    "message": "1 change(s): reject fivestars: Agent00 Almost Got ARRESTED in the Netherlands 😭 | GTA 6"
@@ -2707,13 +2675,6 @@
    "status": "ok",
    "message": "winchat: Speed's First 5 Minutes of GTA 6 Went Wrong 💀 (via own uploader)",
    "slot": "2026-11-27@19"
-  },
-  {
-   "job": "publish",
-   "at": "2026-11-28T00:17:32Z",
-   "status": "ok",
-   "message": "fivestars: KaiCenat Goes From Broke to SCREAMING in GTA 6 💰 (via own uploader)",
-   "slot": "2026-11-27@18"
   }
  ]
 }
