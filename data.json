@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T02:47:06Z",
+ "generated_at": "2026-12-01T02:47:36Z",
  "stats_updated_at": "2026-12-01T02:15:27Z",
  "budget": {
   "cap": 5,
@@ -1595,7 +1595,7 @@
    },
    "totals": {
     "published": 8,
-    "queued": 2,
+    "queued": 1,
     "views": 27,
     "likes": 7
    },
@@ -1938,46 +1938,7 @@
      "hd": true
     }
    ],
-   "review": [
-    {
-     "id": "4d576b09caf1",
-     "title": "yourragegaming Played Dead in a Pool in GTA 6 😭",
-     "streamer": "yourragegaming",
-     "style": "fullframe",
-     "thumb_sm": "thumbs/sm/4d576b09caf1.jpg",
-     "score": 80.0,
-     "seconds": 32.57,
-     "eta": null,
-     "thumb": "thumbs/4d576b09caf1.jpg",
-     "thumb_text": "NOBODY CARED",
-     "tags": [
-      "yourragegaming",
-      "gta 6",
-      "gta 6 funny moments",
-      "played dead",
-      "pool prank",
-      "chat roast",
-      "stream clips",
-      "funny stream moments",
-      "gta 6 clips",
-      "gta vi",
-      "gta 6 gameplay",
-      "gta 6 shorts",
-      "streamer clips"
-     ],
-     "description": "Have you ever played dead just to see if anyone would actually care?\n\n🎮 Streamer: yourragegaming\n📺 Full stream: https://www.twitch.tv/videos/2943926244\n\nClipped with credit. All rights belong to the streamer.\n\n#gta6 #shorts #gaming #yourragegaming #streamer #funny",
-     "drive_id": "1A2wa8CDEqE9KzTnUdplr9DHmExfd0Zib",
-     "review": "pending",
-     "why": "Relatable story with a setup, the 'nobody gives a fuck' punchline, then a chat roast about his dad as the payoff. It's self-contained and works with zero context.",
-     "hook2": "WAIT FOR IT",
-     "end_text": "NO WAY",
-     "next": false,
-     "created_at": "2026-11-30T03:01:44Z",
-     "source_url": "https://www.twitch.tv/videos/2943926244",
-     "v2": true,
-     "hd": true
-    }
-   ],
+   "review": [],
    "slots_waiting": [
     "2026-12-02T00:00:00Z",
     "2026-12-03T00:00:00Z"
@@ -2579,6 +2540,12 @@
  "runs": [
   {
    "job": "review",
+   "at": "2026-12-01T02:47:36Z",
+   "status": "ok",
+   "message": "1 change(s): reject winchat: yourragegaming Played Dead in a Pool in GTA 6 😭"
+  },
+  {
+   "job": "review",
    "at": "2026-12-01T02:47:06Z",
    "status": "ok",
    "message": "1 change(s): approve fivestars: Agent00 vs COWS on the Road in India: GTA 6 Reaction 🐄"
@@ -2826,12 +2793,6 @@
    "status": "ok",
    "message": "fivestars: Jynxzi Thought He Was on Controller in GTA 6 😭 (via own uploader)",
    "slot": "2026-11-27@13"
-  },
-  {
-   "job": "produce",
-   "at": "2026-11-27T15:53:57Z",
-   "status": "ok",
-   "message": "4 clip(s) queued from 1 stream(s)"
   }
  ]
 }
