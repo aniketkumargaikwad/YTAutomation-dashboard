@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-01T19:15:31Z",
- "stats_updated_at": "2026-12-01T19:15:31Z",
+ "generated_at": "2026-12-01T20:15:41Z",
+ "stats_updated_at": "2026-12-01T20:15:41Z",
  "budget": {
   "cap": 5,
   "left": 5,
@@ -805,14 +805,14 @@
    "stats": {
     "name": "Meltdown On Stream",
     "subscribers": 2,
-    "views": 4416,
+    "views": 4414,
     "videos": 7,
     "source": "rss"
    },
    "totals": {
     "published": 7,
     "queued": 4,
-    "views": 4417,
+    "views": 4415,
     "likes": 59
    },
    "today": {
@@ -898,7 +898,7 @@
      "streamer": "CYR",
      "score": 52.0,
      "url": "https://www.youtube.com/shorts/ApPEW9ZSPgI",
-     "views": 438,
+     "views": 436,
      "likes": 3,
      "comments": 1,
      "history": [
@@ -2575,8 +2575,8 @@
    },
    "CYR": {
     "n": 3,
-    "mean_log_views": 5.192,
-    "median_views": 438,
+    "mean_log_views": 5.191,
+    "median_views": 436,
     "weight": 1.0
    },
    "KaiCenat": {
