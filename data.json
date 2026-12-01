@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T02:48:47Z",
+ "generated_at": "2026-12-01T02:49:29Z",
  "stats_updated_at": "2026-12-01T02:15:27Z",
  "budget": {
   "cap": 5,
@@ -34,7 +34,7 @@
    },
    "totals": {
     "published": 13,
-    "queued": 4,
+    "queued": 3,
     "views": 258,
     "likes": 14
    },
@@ -618,45 +618,6 @@
     }
    ],
    "review": [
-    {
-     "id": "77278c5f9a23",
-     "title": "Jynxzi Opens A Viewer Clip And It's A GTA 6 Spoiler 😡",
-     "streamer": "Jynxzi",
-     "style": "stack",
-     "thumb_sm": "thumbs/sm/77278c5f9a23.jpg",
-     "score": 58.0,
-     "seconds": 31.9,
-     "eta": null,
-     "thumb": "thumbs/77278c5f9a23.jpg",
-     "thumb_text": "FULL SPOILER?!",
-     "tags": [
-      "jynxzi",
-      "gta 6",
-      "gta 6 spoiler",
-      "gta 6 leak",
-      "jynxzi reacts",
-      "jynxzi funny moments",
-      "gta 6 story",
-      "streamer reaction",
-      "viewer clip",
-      "gta vi",
-      "gta 6 gameplay",
-      "gta 6 funny moments",
-      "gta 6 shorts",
-      "streamer clips"
-     ],
-     "description": "Jynxzi opens a viewer clip and it's a full GTA 6 spoiler. Would you have watched it?\n\n🎮 Streamer: Jynxzi\n📺 Full stream: https://www.twitch.tv/videos/2942559633\n\nClipped with credit. All rights belong to the streamer.\n\n#gta6 #shorts #Jynxzi #Gaming #Spoiler #Reaction",
-     "drive_id": "1z4aPMeijOdE-zEOU5lvr4U3vih2SrtBZ",
-     "review": "pending",
-     "why": "He starts out confused, then realizes it's a spoiler and gets visibly upset, and the scene ends on a punchline.",
-     "hook2": "WAIT FOR IT",
-     "end_text": "PLOT TWIST",
-     "next": false,
-     "created_at": "2026-11-29T02:59:37Z",
-     "source_url": "https://www.twitch.tv/videos/2942559633",
-     "v2": true,
-     "hd": true
-    },
     {
      "id": "5fc3a24b8d90",
      "title": "Jynxzi Threatens To Sue Over $5 'Unlimited' Plan 😂 | GTA 6",
@@ -2388,6 +2349,12 @@
  "runs": [
   {
    "job": "review",
+   "at": "2026-12-01T02:49:29Z",
+   "status": "ok",
+   "message": "1 change(s): reject fivestars: Jynxzi Opens A Viewer Clip And It's A GTA 6 Spoiler 😡"
+  },
+  {
+   "job": "review",
    "at": "2026-12-01T02:48:47Z",
    "status": "ok",
    "message": "1 change(s): reject fivestars: Jynxzi Sets Rules For Chat In GTA 6 Story Mode 😭"
@@ -2631,12 +2598,6 @@
    "status": "ok",
    "message": "hindi: Seaplane Escape in Under a Minute | GTA 6 (via own uploader)",
    "slot": "2026-11-28@20"
-  },
-  {
-   "job": "produce",
-   "at": "2026-11-28T04:01:49Z",
-   "status": "ok",
-   "message": "4 clip(s) queued from 1 stream(s)"
   }
  ]
 }
