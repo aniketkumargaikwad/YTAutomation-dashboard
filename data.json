@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T02:46:13Z",
+ "generated_at": "2026-12-01T02:46:24Z",
  "stats_updated_at": "2026-12-01T02:15:27Z",
  "budget": {
   "cap": 5,
@@ -1535,9 +1535,7 @@
      "source_url": "https://www.twitch.tv/videos/2943501971",
      "v2": true,
      "hd": true
-    }
-   ],
-   "review": [
+    },
     {
      "id": "35dec66c0b60",
      "title": "zackrawrr Broke GTA 6 So Hard It Ran Out of Cops 😭",
@@ -1565,7 +1563,7 @@
      ],
      "description": "zackrawrr killed so many cops that GTA 6 stopped sending more. Is this a real render cap?\n\n🎮 Streamer: zackrawrr\n📺 Full stream: https://www.twitch.tv/videos/2943501971\n\nClipped with credit. All rights belong to the streamer.\n\n#gta6 #shorts #streamer #gta #gaming #wantedlevel",
      "drive_id": "1fblUPUW1Uhcr8HYGwUUCe4xWoG9KpR89",
-     "review": "pending",
+     "review": "approved",
      "why": "A clear on-screen absurdity (six stars but no cops spawning) with the streamer reacting and explaining the punchline.",
      "hook2": "WATCH THE STREETS",
      "end_text": "WASTED",
@@ -1576,6 +1574,7 @@
      "hd": true
     }
    ],
+   "review": [],
    "slots_waiting": [
     "2026-12-01T23:00:00Z",
     "2026-12-03T00:00:00Z"
@@ -2617,6 +2616,12 @@
  "runs": [
   {
    "job": "review",
+   "at": "2026-12-01T02:46:24Z",
+   "status": "ok",
+   "message": "1 change(s): approve meltdown: zackrawrr Broke GTA 6 So Hard It Ran Out of Cops 😭"
+  },
+  {
+   "job": "review",
    "at": "2026-12-01T02:46:13Z",
    "status": "ok",
    "message": "1 change(s): approve meltdown: zackrawrr Can't Stop Laughing at This GTA 6 Scene 😭"
@@ -2865,12 +2870,6 @@
    "at": "2026-11-27T04:36:41Z",
    "status": "ok",
    "message": "1 change(s): reject fivestars: Jynxzi's GTA 6 Comeback Ruined by the Clock 😭"
-  },
-  {
-   "job": "review",
-   "at": "2026-11-27T04:36:29Z",
-   "status": "ok",
-   "message": "1 change(s): reject fivestars: Jynxzi Spots One Thing in GTA 6 and Loses It 🤯"
   }
  ]
 }
