@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-01T15:15:42Z",
- "stats_updated_at": "2026-12-01T15:15:42Z",
+ "generated_at": "2026-12-01T16:15:29Z",
+ "stats_updated_at": "2026-12-01T16:15:29Z",
  "budget": {
   "cap": 5,
   "left": 5,
@@ -2067,7 +2067,7 @@
     "name": "Gully wanted",
     "subscribers": 0,
     "views": 24,
-    "videos": 7,
+    "videos": 8,
     "source": "rss"
    },
    "totals": {
@@ -2097,10 +2097,16 @@
      "streamer": "CarryMinati",
      "score": 78,
      "url": "https://www.youtube.com/shorts/c4lsxxwEokY",
-     "views": null,
-     "likes": null,
-     "comments": null,
-     "history": [],
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "history": [
+      [
+       "2026-12-01T16:15:29Z",
+       0,
+       0
+      ]
+     ],
      "seconds": 22.53,
      "source_url": "https://www.youtube.com/live/irNhWMG560k"
     },
