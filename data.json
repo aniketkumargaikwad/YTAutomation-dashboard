@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-01T20:15:41Z",
- "stats_updated_at": "2026-12-01T20:15:41Z",
+ "generated_at": "2026-12-01T21:15:30Z",
+ "stats_updated_at": "2026-12-01T21:15:30Z",
  "budget": {
   "cap": 5,
   "left": 5,
@@ -28,14 +28,14 @@
    "stats": {
     "name": "Five Stars Deep",
     "subscribers": 0,
-    "views": 272,
+    "views": 273,
     "videos": 14,
     "source": "rss"
    },
    "totals": {
     "published": 14,
     "queued": 4,
-    "views": 272,
+    "views": 273,
     "likes": 19
    },
    "today": {
@@ -60,13 +60,18 @@
      "streamer": "Agent00",
      "score": 66.0,
      "url": "https://www.youtube.com/shorts/gGvU2PILXpI",
-     "views": 3,
+     "views": 4,
      "likes": 0,
      "comments": 0,
      "history": [
       [
        "2026-12-01T19:15:31Z",
        3,
+       0
+      ],
+      [
+       "2026-12-01T21:15:30Z",
+       4,
        0
       ]
      ],
@@ -805,14 +810,14 @@
    "stats": {
     "name": "Meltdown On Stream",
     "subscribers": 2,
-    "views": 4414,
+    "views": 4416,
     "videos": 7,
     "source": "rss"
    },
    "totals": {
     "published": 7,
     "queued": 4,
-    "views": 4415,
+    "views": 4417,
     "likes": 59
    },
    "today": {
@@ -898,7 +903,7 @@
      "streamer": "CYR",
      "score": 52.0,
      "url": "https://www.youtube.com/shorts/ApPEW9ZSPgI",
-     "views": 436,
+     "views": 438,
      "likes": 3,
      "comments": 1,
      "history": [
@@ -1514,7 +1519,7 @@
    "totals": {
     "published": 8,
     "queued": 5,
-    "views": 34,
+    "views": 35,
     "likes": 9
    },
    "today": {
@@ -1538,7 +1543,7 @@
      "streamer": "iShowSpeed",
      "score": 62,
      "url": "https://www.youtube.com/shorts/sHFU4_y6yUc",
-     "views": 5,
+     "views": 6,
      "likes": 1,
      "comments": 0,
      "history": [
@@ -2575,8 +2580,8 @@
    },
    "CYR": {
     "n": 3,
-    "mean_log_views": 5.191,
-    "median_views": 436,
+    "mean_log_views": 5.192,
+    "median_views": 438,
     "weight": 1.0
    },
    "KaiCenat": {
