@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-01T23:15:40Z",
- "stats_updated_at": "2026-12-01T23:15:40Z",
+ "generated_at": "2026-12-02T00:15:33Z",
+ "stats_updated_at": "2026-12-02T00:15:33Z",
  "budget": {
   "cap": 5,
   "left": 5,
@@ -811,7 +811,7 @@
     "name": "Meltdown On Stream",
     "subscribers": 2,
     "views": 4416,
-    "videos": 7,
+    "videos": 8,
     "source": "rss"
    },
    "totals": {
@@ -841,10 +841,16 @@
      "streamer": "zackrawrr",
      "score": 80.0,
      "url": "https://www.youtube.com/shorts/wcY8RqnGrPs",
-     "views": null,
-     "likes": null,
-     "comments": null,
-     "history": [],
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "history": [
+      [
+       "2026-12-02T00:15:33Z",
+       0,
+       0
+      ]
+     ],
      "seconds": 30.0,
      "source_url": "https://www.twitch.tv/videos/2943501971"
     },
@@ -2639,6 +2645,12 @@
  "runs": [
   {
    "job": "publish",
+   "at": "2026-12-02T00:15:44Z",
+   "status": "warn",
+   "message": "winchat: slot 2026-12-01@19 skipped: no approved Shorts (4 waiting for your review on the dashboard)"
+  },
+  {
+   "job": "publish",
    "at": "2026-12-01T23:16:36Z",
    "status": "ok",
    "message": "meltdown: zackrawrr Can't Stop Laughing at This GTA 6 Scene 😭 (via own uploader)",
@@ -2884,12 +2896,6 @@
    "at": "2026-11-28T16:57:47Z",
    "status": "ok",
    "message": "1 change(s): reject fivestars: Fanum's Fart Story Ruins a White Rug in GTA 6 💀"
-  },
-  {
-   "job": "review",
-   "at": "2026-11-28T16:57:35Z",
-   "status": "ok",
-   "message": "1 change(s): reject fivestars: Agent00 Roasts the 2AM Group Chat Prank in GTA 6 😂"
   }
  ]
 }
