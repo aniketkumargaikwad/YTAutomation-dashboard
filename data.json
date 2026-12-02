@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-02T16:15:41Z",
- "stats_updated_at": "2026-12-02T16:15:41Z",
+ "generated_at": "2026-12-02T17:15:30Z",
+ "stats_updated_at": "2026-12-02T17:15:30Z",
  "budget": {
   "cap": 5,
   "left": 5,
@@ -13,7 +13,9 @@
     "Five Stars Deep",
     "Meltdown On Stream",
     "W In Chat Clips",
-    "Gully Wanted"
+    "Gully Wanted",
+    "Bean Explains",
+    "Bean Samjhaye"
    ],
    "locked": null
   },
@@ -35,7 +37,7 @@
    "totals": {
     "published": 14,
     "queued": 0,
-    "views": 290,
+    "views": 293,
     "likes": 20
    },
    "today": {
@@ -60,7 +62,7 @@
      "streamer": "Agent00",
      "score": 66.0,
      "url": "https://www.youtube.com/shorts/gGvU2PILXpI",
-     "views": 21,
+     "views": 24,
      "likes": 1,
      "comments": 0,
      "history": [
@@ -107,6 +109,11 @@
       [
        "2026-12-02T16:15:41Z",
        21,
+       1
+      ],
+      [
+       "2026-12-02T17:15:30Z",
+       24,
        1
       ]
      ],
@@ -691,7 +698,7 @@
    "stats": {
     "name": "Meltdown On Stream",
     "subscribers": 2,
-    "views": 4416,
+    "views": 4419,
     "videos": 8,
     "source": "rss"
    },
@@ -1796,14 +1803,14 @@
    "stats": {
     "name": "Gully wanted",
     "subscribers": 0,
-    "views": 30,
+    "views": 34,
     "videos": 9,
     "source": "rss"
    },
    "totals": {
     "published": 9,
     "queued": 3,
-    "views": 33,
+    "views": 34,
     "likes": 7
    },
    "today": {
@@ -1925,7 +1932,7 @@
      "streamer": "CarryMinati",
      "score": 84,
      "url": "https://www.youtube.com/shorts/vtTvxzwlB1Q",
-     "views": 4,
+     "views": 5,
      "likes": 1,
      "comments": 0,
      "history": [
@@ -1942,6 +1949,11 @@
       [
        "2026-12-02T16:15:41Z",
        4,
+       1
+      ],
+      [
+       "2026-12-02T17:15:30Z",
+       5,
        1
       ]
      ],
@@ -2285,23 +2297,90 @@
     "2026-12-03T13:30:00Z",
     "2026-12-04T13:30:00Z"
    ]
+  },
+  "beanexplains": {
+   "label": "Bean Explains",
+   "enabled": true,
+   "channel_id": "UCUbsjNFUQ4xgOu7x9bSfNhQ",
+   "timezone": "America/New_York",
+   "stats": {
+    "name": "Bean Explains",
+    "subscribers": 0,
+    "views": 0,
+    "videos": 0,
+    "source": "rss"
+   },
+   "totals": {
+    "published": 0,
+    "queued": 0,
+    "views": 0,
+    "likes": 0
+   },
+   "today": {
+    "date": "2026-12-02",
+    "count": 1,
+    "slots": [
+     18
+    ]
+   },
+   "published": [],
+   "queue": [],
+   "review": [],
+   "slots_waiting": [
+    "2026-12-02T23:00:00Z",
+    "2026-12-03T21:00:00Z",
+    "2026-12-04T23:00:00Z"
+   ]
+  },
+  "beansamjhaye": {
+   "label": "Bean Samjhaye",
+   "enabled": true,
+   "channel_id": "UC3oI18-1zW9I_o4cPkMizwA",
+   "timezone": "Asia/Kolkata",
+   "stats": {
+    "name": "Bean Samjhaye",
+    "subscribers": 0,
+    "views": 0,
+    "videos": 0,
+    "source": "rss"
+   },
+   "totals": {
+    "published": 0,
+    "queued": 0,
+    "views": 0,
+    "likes": 0
+   },
+   "today": {
+    "date": "2026-12-02",
+    "count": 1,
+    "slots": [
+     18
+    ]
+   },
+   "published": [],
+   "queue": [],
+   "review": [],
+   "slots_waiting": [
+    "2026-12-03T12:30:00Z",
+    "2026-12-04T12:30:00Z"
+   ]
   }
  },
  "learned": {
   "samples": 36,
-  "overall": 2.309,
+  "overall": 2.314,
   "style": {
    "stack": {
     "n": 13,
     "mean_log_views": 1.858,
     "median_views": 4,
-    "weight": 0.637
+    "weight": 0.634
    },
    "fullframe": {
     "n": 13,
-    "mean_log_views": 1.636,
+    "mean_log_views": 1.65,
     "median_views": 4,
-    "weight": 0.51
+    "weight": 0.515
    },
    "hookcard": {
     "n": 10,
@@ -2315,13 +2394,13 @@
     "n": 13,
     "mean_log_views": 1.922,
     "median_views": 5,
-    "weight": 0.679
+    "weight": 0.675
    },
    "CarryMinati": {
     "n": 8,
-    "mean_log_views": 1.619,
+    "mean_log_views": 1.641,
     "median_views": 4,
-    "weight": 0.501
+    "weight": 0.51
    },
    "zackrawrr": {
     "n": 1,
@@ -2389,11 +2468,11 @@
     "n": 8,
     "mean_log_views": 2.957,
     "median_views": 4,
-    "weight": 1.911
+    "weight": 1.901
    },
    "20": {
     "n": 9,
-    "mean_log_views": 1.561,
+    "mean_log_views": 1.581,
     "median_views": 4,
     "weight": 0.5
    },
@@ -2401,7 +2480,7 @@
     "n": 7,
     "mean_log_views": 2.326,
     "median_views": 5,
-    "weight": 1.017
+    "weight": 1.012
    },
    "17": {
     "n": 1,
@@ -2412,6 +2491,12 @@
   }
  },
  "runs": [
+  {
+   "job": "publish",
+   "at": "2026-12-02T17:17:31Z",
+   "status": "warn",
+   "message": "fivestars: slot 2026-12-02@12 due but nothing queued yet"
+  },
   {
    "job": "publish",
    "at": "2026-12-02T14:16:35Z",
@@ -2653,13 +2738,6 @@
    "status": "ok",
    "message": "winchat: Speed Asked Chat If He Could Pee Mid-GTA 6 😭 (via own uploader)",
    "slot": "2026-11-29@19"
-  },
-  {
-   "job": "publish",
-   "at": "2026-11-29T23:16:37Z",
-   "status": "ok",
-   "message": "meltdown: xQc Opens the GTA 6 Heist Bag and Loses It 😭 (via own uploader)",
-   "slot": "2026-11-29@18"
   }
  ]
 }
