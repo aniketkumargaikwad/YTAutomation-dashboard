@@ -1,7 +1,7 @@
 """Live YouTube numbers for the dashboard.
 
-Runs every ~20 minutes in the public dashboard repo (GitHub Actions minutes are free for public
-repos), all day. Reads data.json for our videos and writes live.json, which the page lays over
+Runs on every dashboard update (hourly tick, reviews, produce: tools/push_dashboard.sh), and by
+hand in the dashboard repo. Reads data.json for our videos and writes live.json, which the page lays over
 data.json. Sources, best first:
 
 1. The public Shorts page: the exact view and like counts YouTube shows people. (For Shorts the

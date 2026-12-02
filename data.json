@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-02T04:15:31Z",
- "stats_updated_at": "2026-12-02T04:15:31Z",
+ "generated_at": "2026-12-02T10:46:14Z",
+ "stats_updated_at": "2026-12-02T10:46:14Z",
  "budget": {
   "cap": 5,
   "left": 5,
   "next_free": null,
   "api": {
-   "left": 3,
+   "left": 6,
    "cap": 6,
-   "resets": "2026-12-02T08:00:00Z",
+   "resets": "2026-12-03T08:00:00Z",
    "channels": [
     "Five Stars Deep",
     "Meltdown On Stream",
@@ -28,21 +28,21 @@
    "stats": {
     "name": "Five Stars Deep",
     "subscribers": 0,
-    "views": 276,
+    "views": 281,
     "videos": 14,
     "source": "rss"
    },
    "totals": {
     "published": 14,
     "queued": 4,
-    "views": 276,
+    "views": 284,
     "likes": 19
    },
    "today": {
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "count": 2,
     "slots": [
-     13,
+     12,
      18
     ]
    },
@@ -60,7 +60,7 @@
      "streamer": "Agent00",
      "score": 66.0,
      "url": "https://www.youtube.com/shorts/gGvU2PILXpI",
-     "views": 7,
+     "views": 15,
      "likes": 0,
      "comments": 0,
      "history": [
@@ -77,6 +77,11 @@
       [
        "2026-12-02T04:15:31Z",
        7,
+       0
+      ],
+      [
+       "2026-12-02T10:46:14Z",
+       15,
        0
       ]
      ],
@@ -803,7 +808,9 @@
     "2026-12-02T17:00:00Z",
     "2026-12-02T23:00:00Z",
     "2026-12-03T18:00:00Z",
-    "2026-12-03T23:00:00Z"
+    "2026-12-03T23:00:00Z",
+    "2026-12-04T19:00:00Z",
+    "2026-12-04T23:00:00Z"
    ]
   },
   "meltdown": {
@@ -825,10 +832,10 @@
     "likes": 59
    },
    "today": {
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "count": 1,
     "slots": [
-     18
+     19
     ]
    },
    "published": [
@@ -970,6 +977,11 @@
       [
        "2026-12-01T12:15:44Z",
        436,
+       3
+      ],
+      [
+       "2026-12-02T10:46:14Z",
+       438,
        3
       ]
      ],
@@ -1460,7 +1472,7 @@
      "thumb_sm": "thumbs/sm/35dec66c0b60.jpg",
      "score": 58.0,
      "seconds": 32.5,
-     "eta": null,
+     "eta": "2026-12-04T23:00:00Z",
      "thumb": "thumbs/35dec66c0b60.jpg",
      "thumb_text": "NO MORE COPS",
      "tags": [
@@ -1493,7 +1505,8 @@
    "review": [],
    "slots_waiting": [
     "2026-12-03T00:00:00Z",
-    "2026-12-03T23:00:00Z"
+    "2026-12-03T23:00:00Z",
+    "2026-12-04T23:00:00Z"
    ]
   },
   "winchat": {
@@ -1515,7 +1528,7 @@
     "likes": 9
    },
    "today": {
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "count": 1,
     "slots": [
      20
@@ -1557,6 +1570,11 @@
       [
        "2026-12-01T12:15:44Z",
        4,
+       1
+      ],
+      [
+       "2026-12-02T10:46:14Z",
+       6,
        1
       ]
      ],
@@ -2036,7 +2054,8 @@
    ],
    "slots_waiting": [
     "2026-12-03T01:00:00Z",
-    "2026-12-04T00:00:00Z"
+    "2026-12-04T00:00:00Z",
+    "2026-12-05T01:00:00Z"
    ]
   },
   "hindi": {

@@ -1,11 +1,9 @@
 name: live stats
 
-# Fresh YouTube views / likes for the dashboard every ~20 minutes, all day. This repo is public,
-# so these runs cost no Actions minutes. Source: YTAutomation/dashboard/live.yml (copied here by
-# tools/push_dashboard.sh); the script is live_stats.py.
+# Manual refresh of live.json (views / likes). Normally live_stats.py runs inside every dashboard
+# update (tools/push_dashboard.sh in YTAutomation, i.e. every hourly tick): GitHub throttled this
+# repo's own 20-minute schedule to ~3 runs a day, so it no longer has one.
 on:
-  schedule:
-    - cron: "*/20 * * * *"
   workflow_dispatch:
 
 permissions:
