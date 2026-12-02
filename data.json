@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-02T13:15:30Z",
- "stats_updated_at": "2026-12-02T13:15:30Z",
+ "generated_at": "2026-12-02T14:15:32Z",
+ "stats_updated_at": "2026-12-02T14:15:32Z",
  "budget": {
   "cap": 5,
   "left": 5,
   "next_free": null,
   "api": {
-   "left": 6,
+   "left": 5,
    "cap": 6,
    "resets": "2026-12-03T08:00:00Z",
    "channels": [
@@ -35,7 +35,7 @@
    "totals": {
     "published": 14,
     "queued": 0,
-    "views": 285,
+    "views": 286,
     "likes": 20
    },
    "today": {
@@ -60,7 +60,7 @@
      "streamer": "Agent00",
      "score": 66.0,
      "url": "https://www.youtube.com/shorts/gGvU2PILXpI",
-     "views": 16,
+     "views": 17,
      "likes": 1,
      "comments": 0,
      "history": [
@@ -93,6 +93,11 @@
        "2026-12-02T13:15:30Z",
        16,
        1
+      ],
+      [
+       "2026-12-02T14:15:32Z",
+       16,
+       0
       ]
      ],
      "seconds": 30.7,
@@ -683,7 +688,7 @@
    "totals": {
     "published": 8,
     "queued": 3,
-    "views": 4417,
+    "views": 4419,
     "likes": 60
    },
    "today": {
@@ -707,7 +712,7 @@
      "streamer": "zackrawrr",
      "score": 80.0,
      "url": "https://www.youtube.com/shorts/wcY8RqnGrPs",
-     "views": 0,
+     "views": 2,
      "likes": 1,
      "comments": 0,
      "history": [
@@ -719,6 +724,11 @@
       [
        "2026-12-02T13:15:30Z",
        0,
+       1
+      ],
+      [
+       "2026-12-02T14:15:32Z",
+       2,
        1
       ]
      ],
@@ -1391,7 +1401,7 @@
     "date": "2026-12-02",
     "count": 1,
     "slots": [
-     20
+     19
     ]
    },
    "published": [
@@ -1758,9 +1768,9 @@
    ],
    "review": [],
    "slots_waiting": [
-    "2026-12-03T01:00:00Z",
+    "2026-12-03T00:00:00Z",
     "2026-12-04T00:00:00Z",
-    "2026-12-05T01:00:00Z"
+    "2026-12-05T00:00:00Z"
    ]
   },
   "hindi": {
@@ -1776,19 +1786,39 @@
     "source": "rss"
    },
    "totals": {
-    "published": 8,
-    "queued": 4,
-    "views": 31,
+    "published": 9,
+    "queued": 3,
+    "views": 30,
     "likes": 7
    },
    "today": {
     "date": "2026-12-02",
     "count": 1,
     "slots": [
-     20
+     19
     ]
    },
    "published": [
+    {
+     "title": "CarryMinati's First Time Controlling GTA 6 😳",
+     "published_at": "2026-12-02T14:15:32Z",
+     "slot": "2026-12-02@19",
+     "youtube_id": "oEr8Rgw0Xkg",
+     "thumb": "thumbs/621c0ca3cc43.jpg",
+     "thumb_alt": "https://i.ytimg.com/vi/oEr8Rgw0Xkg/hqdefault.jpg",
+     "thumb_sm": "thumbs/sm/621c0ca3cc43.jpg",
+     "thumb_text": "AM I DREAMING?",
+     "style": "fullframe",
+     "streamer": "CarryMinati",
+     "score": 76,
+     "url": "https://www.youtube.com/shorts/oEr8Rgw0Xkg",
+     "views": null,
+     "likes": null,
+     "comments": null,
+     "history": [],
+     "seconds": 33.4,
+     "source_url": "https://www.youtube.com/live/irNhWMG560k"
+    },
     {
      "title": "GTA 6 Punishes You for Doomscrolling 📱",
      "published_at": "2026-12-01T15:15:42Z",
@@ -1802,7 +1832,7 @@
      "streamer": "CarryMinati",
      "score": 78,
      "url": "https://www.youtube.com/shorts/c4lsxxwEokY",
-     "views": 1,
+     "views": 3,
      "likes": 0,
      "comments": 0,
      "history": [
@@ -1846,6 +1876,11 @@
        "2026-12-01T12:15:44Z",
        2,
        1
+      ],
+      [
+       "2026-12-02T14:15:32Z",
+       4,
+       1
       ]
      ],
      "seconds": 33.4,
@@ -1864,7 +1899,7 @@
      "streamer": "CarryMinati",
      "score": 84,
      "url": "https://www.youtube.com/shorts/vtTvxzwlB1Q",
-     "views": 4,
+     "views": 3,
      "likes": 1,
      "comments": 0,
      "history": [
@@ -1895,7 +1930,7 @@
      "streamer": "CarryMinati",
      "score": 68,
      "url": "https://www.youtube.com/shorts/j1m0Az1z9yo",
-     "views": 3,
+     "views": 1,
      "likes": 1,
      "comments": 0,
      "history": [
@@ -2090,44 +2125,6 @@
    ],
    "queue": [
     {
-     "id": "621c0ca3cc43",
-     "title": "CarryMinati's First Time Controlling GTA 6 😳",
-     "streamer": "CarryMinati",
-     "style": "fullframe",
-     "thumb_sm": "thumbs/sm/621c0ca3cc43.jpg",
-     "score": 76,
-     "seconds": 33.4,
-     "eta": "2026-12-02T14:30:00Z",
-     "thumb": "thumbs/621c0ca3cc43.jpg",
-     "thumb_text": "AM I DREAMING?",
-     "tags": [
-      "carryminati",
-      "carryminati gta 6",
-      "carryislive",
-      "gta 6 hindi gameplay",
-      "gta 6",
-      "gta vi",
-      "gta 6 gameplay",
-      "gta 6 funny moments",
-      "gta 6 shorts",
-      "streamer clips",
-      "gta 6 hindi",
-      "gta 6 india",
-      "indian gaming"
-     ],
-     "description": "\"Bro, I feel like I'm dreaming.\"\n\n🎮 Streamer: CarryMinati\n📺 Full stream: https://www.youtube.com/live/irNhWMG560k\n\nClipped with credit. All rights belong to the streamer.\n\n#gta6 #shorts #indiangaming #carryminati #graphics",
-     "drive_id": "1NFu0lkkMWYRE0OOZL_N-EbQZewRPTG-d",
-     "review": "approved",
-     "why": null,
-     "hook2": "HERE IT COMES",
-     "end_text": "NEW ERA",
-     "next": false,
-     "created_at": "2026-11-19T06:00:00Z",
-     "source_url": "https://www.youtube.com/live/irNhWMG560k",
-     "v2": true,
-     "hd": true
-    },
-    {
      "id": "823a74559558",
      "title": "Someone Said GTA 6 Is Bad… Carry Replied 😤",
      "streamer": "CarryMinati",
@@ -2135,7 +2132,7 @@
      "thumb_sm": "thumbs/sm/823a74559558.jpg",
      "score": 72,
      "seconds": 27.7,
-     "eta": "2026-12-03T14:30:00Z",
+     "eta": "2026-12-03T13:30:00Z",
      "thumb": "thumbs/823a74559558.jpg",
      "thumb_text": "GTA 6 IS BAD?",
      "tags": [
@@ -2173,7 +2170,7 @@
      "thumb_sm": "thumbs/sm/5700a3b84b22.jpg",
      "score": 66,
      "seconds": 20.8,
-     "eta": "2026-12-04T14:30:00Z",
+     "eta": "2026-12-04T13:30:00Z",
      "thumb": "thumbs/5700a3b84b22.jpg",
      "thumb_text": "PURE NOSTALGIA",
      "tags": [
@@ -2244,31 +2241,30 @@
    ],
    "review": [],
    "slots_waiting": [
-    "2026-12-02T14:30:00Z",
-    "2026-12-03T14:30:00Z",
-    "2026-12-04T14:30:00Z"
+    "2026-12-03T13:30:00Z",
+    "2026-12-04T13:30:00Z"
    ]
   }
  },
  "learned": {
   "samples": 35,
-  "overall": 2.331,
+  "overall": 2.304,
   "style": {
    "stack": {
     "n": 13,
     "mean_log_views": 1.858,
     "median_views": 4,
-    "weight": 0.623
+    "weight": 0.64
    },
    "fullframe": {
     "n": 12,
-    "mean_log_views": 1.657,
+    "mean_log_views": 1.638,
     "median_views": 4,
-    "weight": 0.51
+    "weight": 0.514
    },
    "hookcard": {
     "n": 10,
-    "mean_log_views": 3.753,
+    "mean_log_views": 3.684,
     "median_views": 7,
     "weight": 2.0
    }
@@ -2278,13 +2274,13 @@
     "n": 13,
     "mean_log_views": 1.922,
     "median_views": 5,
-    "weight": 0.664
+    "weight": 0.682
    },
    "CarryMinati": {
     "n": 7,
-    "mean_log_views": 1.652,
+    "mean_log_views": 1.521,
     "median_views": 4,
-    "weight": 0.507
+    "weight": 0.5
    },
    "zackrawrr": {
     "n": 1,
@@ -2352,11 +2348,11 @@
     "n": 8,
     "mean_log_views": 2.934,
     "median_views": 4,
-    "weight": 1.829
+    "weight": 1.877
    },
    "20": {
     "n": 8,
-    "mean_log_views": 1.583,
+    "mean_log_views": 1.468,
     "median_views": 4,
     "weight": 0.5
    },
@@ -2364,7 +2360,7 @@
     "n": 7,
     "mean_log_views": 2.326,
     "median_views": 5,
-    "weight": 0.996
+    "weight": 1.022
    },
    "17": {
     "n": 1,
@@ -2375,6 +2371,13 @@
   }
  },
  "runs": [
+  {
+   "job": "publish",
+   "at": "2026-12-02T14:16:35Z",
+   "status": "ok",
+   "message": "hindi: CarryMinati's First Time Controlling GTA 6 😳 (via own uploader)",
+   "slot": "2026-12-02@19"
+  },
   {
    "job": "review",
    "at": "2026-12-02T12:57:38Z",
@@ -2616,12 +2619,6 @@
    "status": "ok",
    "message": "meltdown: xQc Opens the GTA 6 Heist Bag and Loses It 😭 (via own uploader)",
    "slot": "2026-11-29@18"
-  },
-  {
-   "job": "publish",
-   "at": "2026-11-29T23:15:48Z",
-   "status": "warn",
-   "message": "fivestars: slot 2026-11-29@18 skipped: no approved Shorts (8 waiting for your review on the dashboard)"
   }
  ]
 }
