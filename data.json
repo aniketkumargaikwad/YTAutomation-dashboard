@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-02T03:15:43Z",
- "stats_updated_at": "2026-12-02T03:15:43Z",
+ "generated_at": "2026-12-02T04:15:31Z",
+ "stats_updated_at": "2026-12-02T04:15:31Z",
  "budget": {
   "cap": 5,
   "left": 5,
@@ -28,14 +28,14 @@
    "stats": {
     "name": "Five Stars Deep",
     "subscribers": 0,
-    "views": 273,
+    "views": 276,
     "videos": 14,
     "source": "rss"
    },
    "totals": {
     "published": 14,
     "queued": 4,
-    "views": 273,
+    "views": 276,
     "likes": 19
    },
    "today": {
@@ -60,7 +60,7 @@
      "streamer": "Agent00",
      "score": 66.0,
      "url": "https://www.youtube.com/shorts/gGvU2PILXpI",
-     "views": 4,
+     "views": 7,
      "likes": 0,
      "comments": 0,
      "history": [
@@ -72,6 +72,11 @@
       [
        "2026-12-01T21:15:30Z",
        4,
+       0
+      ],
+      [
+       "2026-12-02T04:15:31Z",
+       7,
        0
       ]
      ],
