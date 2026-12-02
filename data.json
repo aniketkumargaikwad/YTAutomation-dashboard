@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T12:54:34Z",
+ "generated_at": "2026-12-02T12:55:35Z",
  "stats_updated_at": "2026-12-02T12:15:48Z",
  "budget": {
   "cap": 5,
@@ -1528,7 +1528,7 @@
    },
    "totals": {
     "published": 8,
-    "queued": 4,
+    "queued": 2,
     "views": 35,
     "likes": 9
    },
@@ -1902,84 +1902,6 @@
     }
    ],
    "review": [
-    {
-     "id": "1389f7a0945d",
-     "title": "yourragegaming Gets $500M to Quit? GTA 6 Stream 😳",
-     "streamer": "yourragegaming",
-     "style": "fullframe",
-     "thumb_sm": "thumbs/sm/1389f7a0945d.jpg",
-     "score": 70.0,
-     "seconds": 30.12,
-     "eta": null,
-     "thumb": "thumbs/1389f7a0945d.jpg",
-     "thumb_text": "$500M KICK OFFER",
-     "tags": [
-      "yourragegaming",
-      "gta 6",
-      "gta 6 stream",
-      "kick offer",
-      "500 million",
-      "kick streamer",
-      "streamer drama",
-      "20k viewers",
-      "streamer news",
-      "gta 6 funny moments",
-      "gta vi",
-      "gta 6 gameplay",
-      "gta 6 shorts",
-      "streamer clips"
-     ],
-     "description": "Could he really average 20K viewers every day for $500M? Be honest, would he pull it off?\n\n🎮 Streamer: yourragegaming\n📺 Full stream: https://www.twitch.tv/videos/2944941080\n\nClipped with credit. All rights belong to the streamer.\n\n#gta6 #shorts #gaming #yourragegaming #kick #streamer",
-     "drive_id": "1Xy4VbQ3SgH97A07QHF3EjdKF7amgUVAi",
-     "review": "pending",
-     "why": "Relatable hypothetical and a hot take, with a funny panic as he tells chat not to answer. It invites comments.",
-     "hook2": "DON'T ANSWER CHAT",
-     "end_text": "NO WAY",
-     "next": false,
-     "created_at": "2026-12-01T10:57:41Z",
-     "source_url": "https://www.twitch.tv/videos/2944941080",
-     "v2": true,
-     "hd": true
-    },
-    {
-     "id": "10872c9878a6",
-     "title": "yourragegaming's Digimon Foot Story Ends in Detention GTA 6",
-     "streamer": "yourragegaming",
-     "style": "fullframe",
-     "thumb_sm": "thumbs/sm/10872c9878a6.jpg",
-     "score": 80.0,
-     "seconds": 28.92,
-     "eta": null,
-     "thumb": "thumbs/10872c9878a6.jpg",
-     "thumb_text": "HOLE IN HIS FOOT",
-     "tags": [
-      "yourragegaming",
-      "gta 6",
-      "gta 6 stream",
-      "digimon",
-      "school story",
-      "detention",
-      "funny story",
-      "storytime",
-      "streamer storytime",
-      "gta 6 funny moments",
-      "gta vi",
-      "gta 6 gameplay",
-      "gta 6 shorts",
-      "streamer clips"
-     ],
-     "description": "A hole in his foot somehow got him detention. Did a teacher ever punish you for the truth?\n\n🎮 Streamer: yourragegaming\n📺 Full stream: https://www.twitch.tv/videos/2944941080\n\nClipped with credit. All rights belong to the streamer.\n\n#gta6 #shorts #gaming #yourragegaming #storytime #funny",
-     "drive_id": "16vC6A6dcrUr390BHH59NVL10VLBX35dz",
-     "review": "pending",
-     "why": "A short story with setup, twist and payoff (hole in foot, detention). It makes sense with no context and people will share their own school stories.",
-     "hook2": "IT GETS WORSE",
-     "end_text": "PLOT TWIST",
-     "next": false,
-     "created_at": "2026-12-01T10:54:43Z",
-     "source_url": "https://www.twitch.tv/videos/2944941080",
-     "v2": true,
-     "hd": true
-    },
     {
      "id": "46d34e77b9a0",
      "title": "yourragegaming Wants Her in the PHANTOM ZONE? GTA 6 😭",
@@ -2639,6 +2561,18 @@
  "runs": [
   {
    "job": "review",
+   "at": "2026-12-02T12:55:35Z",
+   "status": "ok",
+   "message": "1 change(s): reject winchat: yourragegaming's Digimon Foot Story Ends in Detention GTA 6"
+  },
+  {
+   "job": "review",
+   "at": "2026-12-02T12:54:46Z",
+   "status": "ok",
+   "message": "1 change(s): reject winchat: yourragegaming Gets $500M to Quit? GTA 6 Stream 😳"
+  },
+  {
+   "job": "review",
    "at": "2026-12-02T12:54:34Z",
    "status": "ok",
    "message": "1 change(s): reject winchat: yourragegaming: Nobody Survives a Day in His Shoes GTA 6"
@@ -2875,20 +2809,6 @@
    "status": "ok",
    "message": "winchat: Speed's First GTA 6 Flight Ends in a Rainbow 🌈 (via own uploader)",
    "slot": "2026-11-28@20"
-  },
-  {
-   "job": "publish",
-   "at": "2026-11-29T00:15:52Z",
-   "status": "ok",
-   "message": "meltdown: CYR Photographs a GTA 6 NPC and She Says \"I Know You're Real\" 😳 (via own uploader)",
-   "slot": "2026-11-28@19"
-  },
-  {
-   "job": "publish",
-   "at": "2026-11-28T23:16:28Z",
-   "status": "ok",
-   "message": "fivestars: KaiCenat Loses It When Speed Won't Call His Car 😭 | GTA 6 (via own uploader)",
-   "slot": "2026-11-28@18"
   }
  ]
 }
