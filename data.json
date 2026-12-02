@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-02T00:15:33Z",
- "stats_updated_at": "2026-12-02T00:15:33Z",
+ "generated_at": "2026-12-02T01:15:39Z",
+ "stats_updated_at": "2026-12-02T01:15:39Z",
  "budget": {
   "cap": 5,
   "left": 5,
@@ -795,7 +795,6 @@
     }
    ],
    "slots_waiting": [
-    "2026-12-01T23:00:00Z",
     "2026-12-02T17:00:00Z",
     "2026-12-02T23:00:00Z",
     "2026-12-03T18:00:00Z",
@@ -1514,7 +1513,7 @@
     "date": "2026-12-01",
     "count": 1,
     "slots": [
-     19
+     20
     ]
    },
    "published": [
@@ -2031,8 +2030,8 @@
     }
    ],
    "slots_waiting": [
-    "2026-12-02T00:00:00Z",
-    "2026-12-03T00:00:00Z",
+    "2026-12-02T01:00:00Z",
+    "2026-12-03T01:00:00Z",
     "2026-12-04T00:00:00Z"
    ]
   },
@@ -2058,7 +2057,7 @@
     "date": "2026-12-02",
     "count": 1,
     "slots": [
-     19
+     20
     ]
    },
    "published": [
@@ -2365,7 +2364,7 @@
      "thumb_sm": "thumbs/sm/621c0ca3cc43.jpg",
      "score": 76,
      "seconds": 33.4,
-     "eta": "2026-12-02T13:30:00Z",
+     "eta": "2026-12-02T14:30:00Z",
      "thumb": "thumbs/621c0ca3cc43.jpg",
      "thumb_text": "AM I DREAMING?",
      "tags": [
@@ -2403,7 +2402,7 @@
      "thumb_sm": "thumbs/sm/823a74559558.jpg",
      "score": 72,
      "seconds": 27.7,
-     "eta": "2026-12-03T13:30:00Z",
+     "eta": "2026-12-03T14:30:00Z",
      "thumb": "thumbs/823a74559558.jpg",
      "thumb_text": "GTA 6 IS BAD?",
      "tags": [
@@ -2441,7 +2440,7 @@
      "thumb_sm": "thumbs/sm/5700a3b84b22.jpg",
      "score": 66,
      "seconds": 20.8,
-     "eta": "2026-12-04T13:30:00Z",
+     "eta": "2026-12-04T14:30:00Z",
      "thumb": "thumbs/5700a3b84b22.jpg",
      "thumb_text": "PURE NOSTALGIA",
      "tags": [
@@ -2512,25 +2511,25 @@
    ],
    "review": [],
    "slots_waiting": [
-    "2026-12-02T13:30:00Z",
-    "2026-12-03T13:30:00Z",
-    "2026-12-04T13:30:00Z"
+    "2026-12-02T14:30:00Z",
+    "2026-12-03T14:30:00Z",
+    "2026-12-04T14:30:00Z"
    ]
   }
  },
  "learned": {
-  "samples": 34,
-  "overall": 2.293,
+  "samples": 35,
+  "overall": 2.283,
   "style": {
    "stack": {
     "n": 13,
     "mean_log_views": 1.858,
     "median_views": 4,
-    "weight": 0.647
+    "weight": 0.654
    },
    "fullframe": {
-    "n": 11,
-    "mean_log_views": 1.544,
+    "n": 12,
+    "mean_log_views": 1.577,
     "median_views": 3,
     "weight": 0.5
    },
@@ -2543,10 +2542,10 @@
   },
   "streamer": {
    "iShowSpeed": {
-    "n": 12,
-    "mean_log_views": 1.92,
-    "median_views": 4,
-    "weight": 0.688
+    "n": 13,
+    "mean_log_views": 1.922,
+    "median_views": 5,
+    "weight": 0.696
    },
    "CarryMinati": {
     "n": 7,
@@ -2620,7 +2619,7 @@
     "n": 8,
     "mean_log_views": 2.934,
     "median_views": 4,
-    "weight": 1.898
+    "weight": 1.917
    },
    "20": {
     "n": 8,
@@ -2629,10 +2628,10 @@
     "weight": 0.5
    },
    "19": {
-    "n": 6,
-    "mean_log_views": 2.304,
-    "median_views": 4,
-    "weight": 1.011
+    "n": 7,
+    "mean_log_views": 2.253,
+    "median_views": 5,
+    "weight": 0.97
    },
    "17": {
     "n": 1,
@@ -2643,6 +2642,12 @@
   }
  },
  "runs": [
+  {
+   "job": "publish",
+   "at": "2026-12-02T01:15:53Z",
+   "status": "warn",
+   "message": "winchat: slot 2026-12-01@20 skipped: no approved Shorts (4 waiting for your review on the dashboard)"
+  },
   {
    "job": "publish",
    "at": "2026-12-02T00:15:44Z",
@@ -2890,12 +2895,6 @@
    "status": "ok",
    "message": "fivestars: Fanum Gets FRIED at the Tanning Booth, GTA 6 Style 💀 (via own uploader)",
    "slot": "2026-11-28@13"
-  },
-  {
-   "job": "review",
-   "at": "2026-11-28T16:57:47Z",
-   "status": "ok",
-   "message": "1 change(s): reject fivestars: Fanum's Fart Story Ruins a White Rug in GTA 6 💀"
   }
  ]
 }
