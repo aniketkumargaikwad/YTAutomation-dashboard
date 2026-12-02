@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-02T14:15:32Z",
- "stats_updated_at": "2026-12-02T14:15:32Z",
+ "generated_at": "2026-12-02T15:15:49Z",
+ "stats_updated_at": "2026-12-02T15:15:49Z",
  "budget": {
   "cap": 5,
   "left": 5,
@@ -98,6 +98,11 @@
        "2026-12-02T14:15:32Z",
        16,
        0
+      ],
+      [
+       "2026-12-02T15:15:49Z",
+       17,
+       1
       ]
      ],
      "seconds": 30.7,
@@ -688,7 +693,7 @@
    "totals": {
     "published": 8,
     "queued": 3,
-    "views": 4419,
+    "views": 4420,
     "likes": 60
    },
    "today": {
@@ -748,7 +753,7 @@
      "streamer": "xQc",
      "score": 52.0,
      "url": "https://www.youtube.com/shorts/OUviOwrDNjY",
-     "views": 4,
+     "views": 5,
      "likes": 1,
      "comments": 0,
      "history": [
@@ -1781,14 +1786,14 @@
    "stats": {
     "name": "Gully wanted",
     "subscribers": 0,
-    "views": 25,
-    "videos": 8,
+    "views": 30,
+    "videos": 9,
     "source": "rss"
    },
    "totals": {
     "published": 9,
     "queued": 3,
-    "views": 30,
+    "views": 33,
     "likes": 7
    },
    "today": {
@@ -1812,10 +1817,16 @@
      "streamer": "CarryMinati",
      "score": 76,
      "url": "https://www.youtube.com/shorts/oEr8Rgw0Xkg",
-     "views": null,
-     "likes": null,
-     "comments": null,
-     "history": [],
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "history": [
+      [
+       "2026-12-02T15:15:49Z",
+       0,
+       0
+      ]
+     ],
      "seconds": 33.4,
      "source_url": "https://www.youtube.com/live/irNhWMG560k"
     },
@@ -1899,7 +1910,7 @@
      "streamer": "CarryMinati",
      "score": 84,
      "url": "https://www.youtube.com/shorts/vtTvxzwlB1Q",
-     "views": 3,
+     "views": 4,
      "likes": 1,
      "comments": 0,
      "history": [
@@ -1930,7 +1941,7 @@
      "streamer": "CarryMinati",
      "score": 68,
      "url": "https://www.youtube.com/shorts/j1m0Az1z9yo",
-     "views": 1,
+     "views": 3,
      "likes": 1,
      "comments": 0,
      "history": [
@@ -1942,6 +1953,11 @@
       [
        "2026-12-01T12:15:44Z",
        1,
+       1
+      ],
+      [
+       "2026-12-02T15:15:49Z",
+       3,
        1
       ]
      ],
@@ -2065,6 +2081,11 @@
       [
        "2026-11-26T12:15:47Z",
        3,
+       0
+      ],
+      [
+       "2026-12-02T15:15:49Z",
+       4,
        0
       ]
      ],
@@ -2247,24 +2268,24 @@
   }
  },
  "learned": {
-  "samples": 35,
-  "overall": 2.304,
+  "samples": 36,
+  "overall": 2.309,
   "style": {
    "stack": {
     "n": 13,
     "mean_log_views": 1.858,
     "median_views": 4,
-    "weight": 0.64
+    "weight": 0.637
    },
    "fullframe": {
-    "n": 12,
-    "mean_log_views": 1.638,
+    "n": 13,
+    "mean_log_views": 1.636,
     "median_views": 4,
-    "weight": 0.514
+    "weight": 0.51
    },
    "hookcard": {
     "n": 10,
-    "mean_log_views": 3.684,
+    "mean_log_views": 3.771,
     "median_views": 7,
     "weight": 2.0
    }
@@ -2274,13 +2295,13 @@
     "n": 13,
     "mean_log_views": 1.922,
     "median_views": 5,
-    "weight": 0.682
+    "weight": 0.679
    },
    "CarryMinati": {
-    "n": 7,
-    "mean_log_views": 1.521,
+    "n": 8,
+    "mean_log_views": 1.619,
     "median_views": 4,
-    "weight": 0.5
+    "weight": 0.501
    },
    "zackrawrr": {
     "n": 1,
@@ -2314,8 +2335,8 @@
    },
    "xQc": {
     "n": 3,
-    "mean_log_views": 3.329,
-    "median_views": 4,
+    "mean_log_views": 3.39,
+    "median_views": 5,
     "weight": 1.0
    },
    "Fanum": {
@@ -2346,13 +2367,13 @@
    },
    "18": {
     "n": 8,
-    "mean_log_views": 2.934,
+    "mean_log_views": 2.957,
     "median_views": 4,
-    "weight": 1.877
+    "weight": 1.911
    },
    "20": {
-    "n": 8,
-    "mean_log_views": 1.468,
+    "n": 9,
+    "mean_log_views": 1.561,
     "median_views": 4,
     "weight": 0.5
    },
@@ -2360,7 +2381,7 @@
     "n": 7,
     "mean_log_views": 2.326,
     "median_views": 5,
-    "weight": 1.022
+    "weight": 1.017
    },
    "17": {
     "n": 1,
