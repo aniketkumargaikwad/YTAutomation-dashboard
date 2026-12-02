@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-02T12:57:38Z",
- "stats_updated_at": "2026-12-02T12:15:48Z",
+ "generated_at": "2026-12-02T13:15:30Z",
+ "stats_updated_at": "2026-12-02T13:15:30Z",
  "budget": {
   "cap": 5,
   "left": 5,
@@ -28,7 +28,7 @@
    "stats": {
     "name": "Five Stars Deep",
     "subscribers": 0,
-    "views": 285,
+    "views": 286,
     "videos": 14,
     "source": "rss"
    },
@@ -36,7 +36,7 @@
     "published": 14,
     "queued": 0,
     "views": 285,
-    "likes": 19
+    "likes": 20
    },
    "today": {
     "date": "2026-12-02",
@@ -61,7 +61,7 @@
      "score": 66.0,
      "url": "https://www.youtube.com/shorts/gGvU2PILXpI",
      "views": 16,
-     "likes": 0,
+     "likes": 1,
      "comments": 0,
      "history": [
       [
@@ -88,6 +88,11 @@
        "2026-12-02T12:15:48Z",
        16,
        0
+      ],
+      [
+       "2026-12-02T13:15:30Z",
+       16,
+       1
       ]
      ],
      "seconds": 30.7,
@@ -679,7 +684,7 @@
     "published": 8,
     "queued": 3,
     "views": 4417,
-    "likes": 59
+    "likes": 60
    },
    "today": {
     "date": "2026-12-02",
@@ -703,13 +708,18 @@
      "score": 80.0,
      "url": "https://www.youtube.com/shorts/wcY8RqnGrPs",
      "views": 0,
-     "likes": 0,
+     "likes": 1,
      "comments": 0,
      "history": [
       [
        "2026-12-02T00:15:33Z",
        0,
        0
+      ],
+      [
+       "2026-12-02T13:15:30Z",
+       0,
+       1
       ]
      ],
      "seconds": 30.0,
@@ -1768,7 +1778,7 @@
    "totals": {
     "published": 8,
     "queued": 4,
-    "views": 25,
+    "views": 31,
     "likes": 7
    },
    "today": {
@@ -1823,7 +1833,7 @@
      "streamer": "CarryMinati",
      "score": 80,
      "url": "https://www.youtube.com/shorts/ydiLKI3mn9M",
-     "views": 2,
+     "views": 4,
      "likes": 1,
      "comments": 0,
      "history": [
@@ -1854,7 +1864,7 @@
      "streamer": "CarryMinati",
      "score": 84,
      "url": "https://www.youtube.com/shorts/vtTvxzwlB1Q",
-     "views": 3,
+     "views": 4,
      "likes": 1,
      "comments": 0,
      "history": [
@@ -1885,7 +1895,7 @@
      "streamer": "CarryMinati",
      "score": 68,
      "url": "https://www.youtube.com/shorts/j1m0Az1z9yo",
-     "views": 1,
+     "views": 3,
      "likes": 1,
      "comments": 0,
      "history": [
@@ -2008,7 +2018,7 @@
      "streamer": "CarryMinati",
      "score": 86,
      "url": "https://www.youtube.com/shorts/FRxizGm3R2U",
-     "views": 3,
+     "views": 4,
      "likes": 0,
      "comments": 0,
      "history": [
@@ -2242,23 +2252,23 @@
  },
  "learned": {
   "samples": 35,
-  "overall": 2.283,
+  "overall": 2.331,
   "style": {
    "stack": {
     "n": 13,
     "mean_log_views": 1.858,
     "median_views": 4,
-    "weight": 0.654
+    "weight": 0.623
    },
    "fullframe": {
     "n": 12,
-    "mean_log_views": 1.577,
-    "median_views": 3,
-    "weight": 0.5
+    "mean_log_views": 1.657,
+    "median_views": 4,
+    "weight": 0.51
    },
    "hookcard": {
     "n": 10,
-    "mean_log_views": 3.684,
+    "mean_log_views": 3.753,
     "median_views": 7,
     "weight": 2.0
    }
@@ -2268,13 +2278,13 @@
     "n": 13,
     "mean_log_views": 1.922,
     "median_views": 5,
-    "weight": 0.696
+    "weight": 0.664
    },
    "CarryMinati": {
     "n": 7,
-    "mean_log_views": 1.416,
-    "median_views": 3,
-    "weight": 0.5
+    "mean_log_views": 1.652,
+    "median_views": 4,
+    "weight": 0.507
    },
    "zackrawrr": {
     "n": 1,
@@ -2342,19 +2352,19 @@
     "n": 8,
     "mean_log_views": 2.934,
     "median_views": 4,
-    "weight": 1.917
+    "weight": 1.829
    },
    "20": {
     "n": 8,
-    "mean_log_views": 1.44,
-    "median_views": 3,
+    "mean_log_views": 1.583,
+    "median_views": 4,
     "weight": 0.5
    },
    "19": {
     "n": 7,
-    "mean_log_views": 2.253,
+    "mean_log_views": 2.326,
     "median_views": 5,
-    "weight": 0.97
+    "weight": 0.996
    },
    "17": {
     "n": 1,
