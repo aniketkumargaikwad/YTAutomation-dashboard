@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T12:56:35Z",
+ "generated_at": "2026-12-02T12:56:52Z",
  "stats_updated_at": "2026-12-02T12:15:48Z",
  "budget": {
   "cap": 5,
@@ -34,7 +34,7 @@
    },
    "totals": {
     "published": 14,
-    "queued": 3,
+    "queued": 1,
     "views": 285,
     "likes": 19
    },
@@ -655,45 +655,6 @@
    "queue": [],
    "review": [
     {
-     "id": "b15fe7d129d0",
-     "title": "Agent00 LOSES IT Over Age-Restricted GTA 6 Clips 😭",
-     "streamer": "Agent00",
-     "style": "fullframe",
-     "thumb_sm": "thumbs/sm/b15fe7d129d0.jpg",
-     "score": 72.0,
-     "seconds": 33.0,
-     "eta": null,
-     "thumb": "thumbs/b15fe7d129d0.jpg",
-     "thumb_text": "AGE RESTRICTED?!",
-     "tags": [
-      "agent00",
-      "gta 6",
-      "nick 830",
-      "age restricted",
-      "youtube age restriction",
-      "gta 6 clips",
-      "agent00 reaction",
-      "gta 6 news",
-      "funny reaction",
-      "gta vi",
-      "gta 6 gameplay",
-      "gta 6 funny moments",
-      "gta 6 shorts",
-      "streamer clips"
-     ],
-     "description": "Nick 830's GTA 6 clips just got age restricted. Is YouTube going too far?\n\n🎮 Streamer: Agent00\n📺 Full stream: https://www.twitch.tv/videos/2945602997\n\nClipped with credit. All rights belong to the streamer.\n\n#gta6 #shorts #Agent00 #Nick830 #Gaming",
-     "drive_id": "1mTpawiZP0x2PTvjpXRMS2EeFsNcK4pOP",
-     "review": "pending",
-     "why": "Surprising news delivered with a big, loud, funny reaction and a clear punchline.",
-     "hook2": "WAIT FOR IT",
-     "end_text": "PLOT TWIST",
-     "next": false,
-     "created_at": "2026-12-01T10:26:43Z",
-     "source_url": "https://www.twitch.tv/videos/2945602997",
-     "v2": true,
-     "hd": true
-    },
-    {
      "id": "8d99bd4cdd2f",
      "title": "Agent00 Reveals the Airport Trick Racers Used on Cops, GTA 6 🚁",
      "streamer": "Agent00",
@@ -728,44 +689,6 @@
      "end_text": "OUTPLAYED",
      "next": false,
      "created_at": "2026-12-01T10:22:44Z",
-     "source_url": "https://www.twitch.tv/videos/2945602997",
-     "v2": true,
-     "hd": true
-    },
-    {
-     "id": "ebc8eaca440d",
-     "title": "Agent00: Why His Kitchen Is a Heroin Playground in GTA 6 😭",
-     "streamer": "Agent00",
-     "style": "stack",
-     "thumb_sm": "thumbs/sm/ebc8eaca440d.jpg",
-     "score": 66.0,
-     "seconds": 31.5,
-     "eta": null,
-     "thumb": "thumbs/ebc8eaca440d.jpg",
-     "thumb_text": "KITCHEN IS THE PROBLEM",
-     "tags": [
-      "agent00",
-      "gta 6",
-      "agent00 clips",
-      "gta 6 streamer",
-      "willpower",
-      "food addiction",
-      "funny stream moments",
-      "gta 6 reaction",
-      "gta vi",
-      "gta 6 gameplay",
-      "gta 6 funny moments",
-      "gta 6 shorts",
-      "streamer clips"
-     ],
-     "description": "Agent00 says he has to leave his own house to resist food. Relatable or extreme?\n\n🎮 Streamer: Agent00\n📺 Full stream: https://www.twitch.tv/videos/2945602997\n\nClipped with credit. All rights belong to the streamer.\n\n#gta6 #shorts #Agent00 #podcast #funny #storytime",
-     "drive_id": "19G1fLfq6UG-WTksIAjT2GhrPAhjDe0jR",
-     "review": "pending",
-     "why": "A bold, absurd analogy that opens with a hook and lands on a clear point about willpower and environment.",
-     "hook2": "THEN HE EXPLAINS",
-     "end_text": "NO WAY",
-     "next": false,
-     "created_at": "2026-12-01T10:18:50Z",
      "source_url": "https://www.twitch.tv/videos/2945602997",
      "v2": true,
      "hd": true
@@ -2484,6 +2407,18 @@
  "runs": [
   {
    "job": "review",
+   "at": "2026-12-02T12:56:52Z",
+   "status": "ok",
+   "message": "1 change(s): reject fivestars: Agent00 LOSES IT Over Age-Restricted GTA 6 Clips 😭"
+  },
+  {
+   "job": "review",
+   "at": "2026-12-02T12:56:43Z",
+   "status": "ok",
+   "message": "1 change(s): reject fivestars: Agent00: Why His Kitchen Is a Heroin Playground in GTA 6 😭"
+  },
+  {
+   "job": "review",
    "at": "2026-12-02T12:56:35Z",
    "status": "ok",
    "message": "1 change(s): reject winchat: yourragegaming Wants Her in the PHANTOM ZONE? GTA 6 😭"
@@ -2718,19 +2653,6 @@
    "status": "ok",
    "message": "fivestars: Fanum Robs a Store in GTA 6: \"Nobody's Gonna Die\" 😳 (via own uploader)",
    "slot": "2026-11-29@13"
-  },
-  {
-   "job": "produce",
-   "at": "2026-11-29T15:39:43Z",
-   "status": "ok",
-   "message": "8 clip(s) queued from 2 stream(s)"
-  },
-  {
-   "job": "publish",
-   "at": "2026-11-29T15:16:51Z",
-   "status": "ok",
-   "message": "hindi: Carry Tried to Bench 225 in GTA 6… 💀 (via own uploader)",
-   "slot": "2026-11-29@20"
   }
  ]
 }
