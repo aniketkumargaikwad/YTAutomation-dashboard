@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T12:56:52Z",
+ "generated_at": "2026-12-02T12:57:38Z",
  "stats_updated_at": "2026-12-02T12:15:48Z",
  "budget": {
   "cap": 5,
@@ -34,7 +34,7 @@
    },
    "totals": {
     "published": 14,
-    "queued": 1,
+    "queued": 0,
     "views": 285,
     "likes": 19
    },
@@ -653,47 +653,7 @@
     }
    ],
    "queue": [],
-   "review": [
-    {
-     "id": "8d99bd4cdd2f",
-     "title": "Agent00 Reveals the Airport Trick Racers Used on Cops, GTA 6 🚁",
-     "streamer": "Agent00",
-     "style": "stack",
-     "thumb_sm": "thumbs/sm/8d99bd4cdd2f.jpg",
-     "score": 62.0,
-     "seconds": 28.75,
-     "eta": null,
-     "thumb": "thumbs/8d99bd4cdd2f.jpg",
-     "thumb_text": "THE AIRPORT TRICK",
-     "tags": [
-      "agent00",
-      "gta 6",
-      "street racing",
-      "police helicopter",
-      "airport trick",
-      "ex-con story",
-      "gta 6 cops",
-      "agent00 clips",
-      "gta 6 clips",
-      "gta vi",
-      "gta 6 gameplay",
-      "gta 6 funny moments",
-      "gta 6 shorts",
-      "streamer clips"
-     ],
-     "description": "Street racers dodged police helicopters with one simple trick. Would it still work today?\n\n🎮 Streamer: Agent00\n📺 Full stream: https://www.twitch.tv/videos/2945602997\n\nClipped with credit. All rights belong to the streamer.\n\n#gta6 #shorts #Agent00 #excon #storytime #gaming",
-     "drive_id": "1uYK3bg4LFL66RKDDb9DcXGVWSGvOFcSw",
-     "review": "pending",
-     "why": "A first-hand story from someone who has lived it, with a clever punchline about why racers met near airports.",
-     "hook2": "HERE'S THE TRICK",
-     "end_text": "OUTPLAYED",
-     "next": false,
-     "created_at": "2026-12-01T10:22:44Z",
-     "source_url": "https://www.twitch.tv/videos/2945602997",
-     "v2": true,
-     "hd": true
-    }
-   ],
+   "review": [],
    "slots_waiting": [
     "2026-12-02T17:00:00Z",
     "2026-12-02T23:00:00Z",
@@ -2407,6 +2367,12 @@
  "runs": [
   {
    "job": "review",
+   "at": "2026-12-02T12:57:38Z",
+   "status": "ok",
+   "message": "1 change(s): reject fivestars: Agent00 Reveals the Airport Trick Racers Used on Cops, GTA 6"
+  },
+  {
+   "job": "review",
    "at": "2026-12-02T12:56:52Z",
    "status": "ok",
    "message": "1 change(s): reject fivestars: Agent00 LOSES IT Over Age-Restricted GTA 6 Clips 😭"
@@ -2646,13 +2612,6 @@
    "at": "2026-11-29T23:15:48Z",
    "status": "warn",
    "message": "fivestars: slot 2026-11-29@18 skipped: no approved Shorts (8 waiting for your review on the dashboard)"
-  },
-  {
-   "job": "publish",
-   "at": "2026-11-29T18:15:51Z",
-   "status": "ok",
-   "message": "fivestars: Fanum Robs a Store in GTA 6: \"Nobody's Gonna Die\" 😳 (via own uploader)",
-   "slot": "2026-11-29@13"
   }
  ]
 }
