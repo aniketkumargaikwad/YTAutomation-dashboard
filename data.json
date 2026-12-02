@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-02T19:15:33Z",
- "stats_updated_at": "2026-12-02T19:15:33Z",
+ "generated_at": "2026-12-02T20:15:28Z",
+ "stats_updated_at": "2026-12-02T20:15:28Z",
  "budget": {
   "cap": 5,
   "left": 5,
@@ -119,6 +119,11 @@
       [
        "2026-12-02T19:15:33Z",
        26,
+       1
+      ],
+      [
+       "2026-12-02T20:15:28Z",
+       27,
        1
       ]
      ],
@@ -1818,7 +1823,7 @@
     "name": "Gully wanted",
     "subscribers": 0,
     "views": 34,
-    "videos": 8,
+    "videos": 9,
     "source": "rss"
    },
    "totals": {
