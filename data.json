@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-03T12:15:37Z",
- "stats_updated_at": "2026-12-03T12:15:37Z",
+ "generated_at": "2026-12-03T13:15:33Z",
+ "stats_updated_at": "2026-12-03T13:15:33Z",
  "budget": {
   "cap": 5,
   "left": 5,
   "next_free": null,
   "api": {
-   "left": 6,
+   "left": 5,
    "cap": 6,
    "resets": "2026-12-04T08:00:00Z",
    "channels": [
@@ -38,7 +38,7 @@
     "published": 14,
     "queued": 0,
     "views": 300,
-    "likes": 652
+    "likes": 20
    },
    "today": {
     "date": "2026-12-03",
@@ -257,7 +257,7 @@
      "score": 55.0,
      "url": "https://www.youtube.com/shorts/1lCGg2w25y8",
      "views": 3,
-     "likes": 634,
+     "likes": 2,
      "comments": 0,
      "history": [
       [
@@ -279,6 +279,11 @@
        "2026-12-03T12:15:37Z",
        3,
        634
+      ],
+      [
+       "2026-12-03T13:15:33Z",
+       3,
+       2
       ]
      ],
      "seconds": 32.6,
@@ -2953,8 +2958,8 @@
     "source": "rss"
    },
    "totals": {
-    "published": 0,
-    "queued": 11,
+    "published": 1,
+    "queued": 10,
     "views": 0,
     "likes": 0
    },
@@ -2965,50 +2970,29 @@
      18
     ]
    },
-   "published": [],
-   "queue": [
+   "published": [
     {
-     "id": "49e551097e23",
      "title": "ऑस्ट्रेलिया ने पक्षियों से जंग लड़ी… और हार गया 😳",
-     "streamer": null,
-     "style": "studio",
-     "thumb_sm": "thumbs/sm/49e551097e23.jpg",
-     "score": 95,
-     "seconds": 57.3,
-     "eta": "2026-12-03T12:30:00Z",
+     "published_at": "2026-12-03T13:15:33Z",
+     "slot": "2026-12-03@18",
+     "youtube_id": "ySGq1pEFF00",
      "thumb": "thumbs/49e551097e23.jpg",
+     "thumb_alt": "https://i.ytimg.com/vi/ySGq1pEFF00/hqdefault.jpg",
+     "thumb_sm": "thumbs/sm/49e551097e23.jpg",
      "thumb_text": null,
-     "tags": [
-      "history",
-      "emuwar",
-      "हिंदी",
-      "facts",
-      "hindifacts",
-      "hindi facts",
-      "facts in hindi",
-      "kaise kaam karta hai",
-      "science in hindi",
-      "history in hindi",
-      "amazing facts hindi",
-      "engineering in hindi",
-      "rochak tathya",
-      "did you know hindi",
-      "animated facts hindi",
-      "hindi shorts",
-      "bean samjhaye"
-     ],
-     "description": "1932 का Great Emu War सच में हुआ था। 10,000 गोलियां vs 20,000 एमू। जीता कौन? 🪶\n\n🔔 रोज़ एक नया Short: अजीब सच और चीज़ें कैसे काम करती हैं।\n#shorts #hindifacts #factsinhindi #history #emuwar #हिंदी",
-     "drive_id": "1NgpnerQsYaBfuS748DOq9opqJGcaVfq9",
-     "review": "approved",
-     "why": null,
-     "hook2": null,
-     "end_text": null,
-     "next": false,
-     "created_at": "2026-12-03T03:26:40Z",
-     "source_url": null,
-     "v2": false,
-     "hd": false
-    },
+     "style": "studio",
+     "streamer": null,
+     "score": 95,
+     "url": "https://www.youtube.com/shorts/ySGq1pEFF00",
+     "views": null,
+     "likes": null,
+     "comments": null,
+     "history": [],
+     "seconds": 57.3,
+     "source_url": null
+    }
+   ],
+   "queue": [
     {
      "id": "08bf46e9f7e0",
      "title": "लिफ्ट की केबल टूटे, फिर भी तुम नहीं गिरोगे 😳",
@@ -3432,7 +3416,6 @@
    ],
    "review": [],
    "slots_waiting": [
-    "2026-12-03T12:30:00Z",
     "2026-12-04T12:30:00Z",
     "2026-12-05T12:30:00Z"
    ]
@@ -3569,6 +3552,13 @@
   }
  },
  "runs": [
+  {
+   "job": "publish",
+   "at": "2026-12-03T13:18:37Z",
+   "status": "ok",
+   "message": "beansamjhaye: ऑस्ट्रेलिया ने पक्षियों से जंग लड़ी… और हार गया 😳 (via own uploader)",
+   "slot": "2026-12-03@18"
+  },
   {
    "job": "studio",
    "at": "2026-12-03T08:59:43Z",
@@ -3938,12 +3928,6 @@
    "at": "2026-11-28T16:57:35Z",
    "status": "ok",
    "message": "1 change(s): reject fivestars: Agent00 Roasts the 2AM Group Chat Prank in GTA 6 😂"
-  },
-  {
-   "job": "review",
-   "at": "2026-11-28T16:56:49Z",
-   "status": "ok",
-   "message": "1 change(s): reject fivestars: Agent00's Placebo Pills Made Him Smash His Max in GTA 6 💊"
   }
  ],
  "instagram": {
