@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-03T04:15:36Z",
- "stats_updated_at": "2026-12-03T04:15:36Z",
+ "generated_at": "2026-12-03T12:15:37Z",
+ "stats_updated_at": "2026-12-03T12:15:37Z",
  "budget": {
   "cap": 5,
   "left": 5,
   "next_free": null,
   "api": {
-   "left": 4,
+   "left": 6,
    "cap": 6,
-   "resets": "2026-12-03T08:00:00Z",
+   "resets": "2026-12-04T08:00:00Z",
    "channels": [
     "Five Stars Deep",
     "Meltdown On Stream",
@@ -30,21 +30,21 @@
    "stats": {
     "name": "Five Stars Deep",
     "subscribers": 0,
-    "views": 299,
+    "views": 300,
     "videos": 14,
     "source": "rss"
    },
    "totals": {
     "published": 14,
     "queued": 0,
-    "views": 299,
-    "likes": 20
+    "views": 300,
+    "likes": 652
    },
    "today": {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "count": 2,
     "slots": [
-     12,
+     13,
      18
     ]
    },
@@ -62,7 +62,7 @@
      "streamer": "Agent00",
      "score": 66.0,
      "url": "https://www.youtube.com/shorts/gGvU2PILXpI",
-     "views": 30,
+     "views": 31,
      "likes": 1,
      "comments": 0,
      "history": [
@@ -134,6 +134,11 @@
       [
        "2026-12-03T01:15:30Z",
        30,
+       1
+      ],
+      [
+       "2026-12-03T12:15:37Z",
+       31,
        1
       ]
      ],
@@ -252,7 +257,7 @@
      "score": 55.0,
      "url": "https://www.youtube.com/shorts/1lCGg2w25y8",
      "views": 3,
-     "likes": 2,
+     "likes": 634,
      "comments": 0,
      "history": [
       [
@@ -269,6 +274,11 @@
        "2026-12-01T12:15:44Z",
        3,
        2
+      ],
+      [
+       "2026-12-03T12:15:37Z",
+       3,
+       634
       ]
      ],
      "seconds": 32.6,
@@ -725,7 +735,9 @@
     "2026-12-03T18:00:00Z",
     "2026-12-03T23:00:00Z",
     "2026-12-04T19:00:00Z",
-    "2026-12-04T23:00:00Z"
+    "2026-12-04T23:00:00Z",
+    "2026-12-05T18:00:00Z",
+    "2026-12-05T23:00:00Z"
    ]
   },
   "meltdown": {
@@ -736,8 +748,8 @@
    "stats": {
     "name": "Meltdown On Stream",
     "subscribers": 2,
-    "views": 4417,
-    "videos": 8,
+    "views": 4419,
+    "videos": 9,
     "source": "rss"
    },
    "totals": {
@@ -747,10 +759,10 @@
     "likes": 60
    },
    "today": {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "count": 1,
     "slots": [
-     19
+     18
     ]
    },
    "published": [
@@ -1433,7 +1445,8 @@
    "review": [],
    "slots_waiting": [
     "2026-12-03T23:00:00Z",
-    "2026-12-04T23:00:00Z"
+    "2026-12-04T23:00:00Z",
+    "2026-12-05T22:00:00Z"
    ]
   },
   "winchat": {
@@ -1455,7 +1468,7 @@
     "likes": 9
    },
    "today": {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "count": 1,
     "slots": [
      19
@@ -1856,7 +1869,8 @@
    "review": [],
    "slots_waiting": [
     "2026-12-04T00:00:00Z",
-    "2026-12-05T00:00:00Z"
+    "2026-12-05T00:00:00Z",
+    "2026-12-06T00:00:00Z"
    ]
   },
   "hindi": {
@@ -2377,15 +2391,15 @@
    },
    "totals": {
     "published": 0,
-    "queued": 11,
+    "queued": 12,
     "views": 0,
     "likes": 0
    },
    "today": {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "count": 1,
     "slots": [
-     18
+     16
     ]
    },
    "published": [],
@@ -2486,7 +2500,7 @@
      "thumb_sm": "thumbs/sm/054c4602f09e.jpg",
      "score": 93,
      "seconds": 45.9,
-     "eta": null,
+     "eta": "2026-12-05T23:00:00Z",
      "thumb": "thumbs/054c4602f09e.jpg",
      "thumb_text": null,
      "tags": [
@@ -2873,12 +2887,57 @@
      "source_url": null,
      "v2": false,
      "hd": false
+    },
+    {
+     "id": "cc708084bb98",
+     "title": "This con man sold the Eiffel Tower… TWICE",
+     "streamer": null,
+     "style": "story-2d",
+     "thumb_sm": "thumbs/sm/cc708084bb98.jpg",
+     "score": 75,
+     "seconds": 56.4,
+     "eta": null,
+     "thumb": "thumbs/cc708084bb98.jpg",
+     "thumb_text": null,
+     "tags": [
+      "history",
+      "eiffeltower",
+      "conman",
+      "weirdhistory",
+      "didyouknow",
+      "explained",
+      "how it works",
+      "how things work",
+      "weird history",
+      "true stories",
+      "engineering explained",
+      "science facts",
+      "did you know",
+      "fun facts",
+      "history facts",
+      "animated shorts",
+      "3d animation",
+      "educational shorts",
+      "bean explains"
+     ],
+     "description": "In 1925 Victor Lustig faked being a government official and sold the Eiffel Tower for scrap. The buyer was too embarrassed to tell anyone, so he came back and tried again 🗼 Send this to the most gullible person you know.\n\n🔔 New Short every day: weird true stories & how things really work.\n#shorts #explained #didyouknow #history #eiffeltower #conman #weirdhistory",
+     "drive_id": "1feKa0BSl5yAqgUfahDfl1z7dgw4IoYA_",
+     "review": "approved",
+     "why": null,
+     "hook2": null,
+     "end_text": null,
+     "next": false,
+     "created_at": "2026-12-03T08:57:19Z",
+     "source_url": null,
+     "v2": false,
+     "hd": false
     }
    ],
    "review": [],
    "slots_waiting": [
     "2026-12-03T21:00:00Z",
-    "2026-12-04T23:00:00Z"
+    "2026-12-04T23:00:00Z",
+    "2026-12-05T23:00:00Z"
    ]
   },
   "beansamjhaye": {
@@ -2895,7 +2954,7 @@
    },
    "totals": {
     "published": 0,
-    "queued": 10,
+    "queued": 11,
     "views": 0,
     "likes": 0
    },
@@ -3327,6 +3386,48 @@
      "source_url": null,
      "v2": false,
      "hd": false
+    },
+    {
+     "id": "81fca8657000",
+     "title": "इस ठग ने एफ़िल टावर बेच दिया… दो बार 😳",
+     "streamer": null,
+     "style": "story-2d",
+     "thumb_sm": "thumbs/sm/81fca8657000.jpg",
+     "score": 75,
+     "seconds": 68.3,
+     "eta": null,
+     "thumb": "thumbs/81fca8657000.jpg",
+     "thumb_text": null,
+     "tags": [
+      "history",
+      "eiffeltower",
+      "हिंदी",
+      "facts",
+      "hindifacts",
+      "hindi facts",
+      "facts in hindi",
+      "kaise kaam karta hai",
+      "science in hindi",
+      "history in hindi",
+      "amazing facts hindi",
+      "engineering in hindi",
+      "rochak tathya",
+      "did you know hindi",
+      "animated facts hindi",
+      "hindi shorts",
+      "bean samjhaye"
+     ],
+     "description": "1925 में विक्टर लस्टिग ने सरकारी अफ़सर बनकर एफ़िल टावर कबाड़ में बेच दिया। खरीदार इतना शर्मिंदा था कि पुलिस तक नहीं गया, तो लस्टिग फिर लौट आया 🗼\n\n🔔 रोज़ एक नया Short: अजीब सच और चीज़ें कैसे काम करती हैं।\n#shorts #hindifacts #factsinhindi #history #eiffeltower #हिंदी",
+     "drive_id": "1IHommUPyHkC74oS5pYWDgKMmDgh61UFm",
+     "review": "approved",
+     "why": null,
+     "hook2": null,
+     "end_text": null,
+     "next": false,
+     "created_at": "2026-12-03T08:57:56Z",
+     "source_url": null,
+     "v2": false,
+     "hd": false
     }
    ],
    "review": [],
@@ -3339,13 +3440,13 @@
  },
  "learned": {
   "samples": 38,
-  "overall": 2.312,
+  "overall": 2.313,
   "style": {
    "stack": {
     "n": 14,
-    "mean_log_views": 1.971,
+    "mean_log_views": 1.973,
     "median_views": 4,
-    "weight": 0.711
+    "weight": 0.712
    },
    "fullframe": {
     "n": 13,
@@ -3365,7 +3466,7 @@
     "n": 13,
     "mean_log_views": 1.922,
     "median_views": 5,
-    "weight": 0.677
+    "weight": 0.676
    },
    "CarryMinati": {
     "n": 8,
@@ -3417,8 +3518,8 @@
    },
    "Agent00": {
     "n": 1,
-    "mean_log_views": 3.434,
-    "median_views": 30,
+    "mean_log_views": 3.466,
+    "median_views": 31,
     "weight": 1.0
    }
   },
@@ -3437,15 +3538,15 @@
    },
    "13": {
     "n": 8,
-    "mean_log_views": 1.747,
+    "mean_log_views": 1.751,
     "median_views": 4,
-    "weight": 0.568
+    "weight": 0.57
    },
    "18": {
     "n": 9,
     "mean_log_views": 2.75,
     "median_views": 4,
-    "weight": 1.55
+    "weight": 1.549
    },
    "20": {
     "n": 9,
@@ -3468,6 +3569,12 @@
   }
  },
  "runs": [
+  {
+   "job": "studio",
+   "at": "2026-12-03T08:59:43Z",
+   "status": "ok",
+   "message": "queued 2 studio Short(s), 2 Instagram Reel(s): beanexplains:eiffelsold, beansamjhaye:eiffelsold_hi"
+  },
   {
    "job": "studio",
    "at": "2026-12-03T03:47:02Z",
@@ -3837,12 +3944,6 @@
    "at": "2026-11-28T16:56:49Z",
    "status": "ok",
    "message": "1 change(s): reject fivestars: Agent00's Placebo Pills Made Him Smash His Max in GTA 6 💊"
-  },
-  {
-   "job": "review",
-   "at": "2026-11-28T16:56:42Z",
-   "status": "ok",
-   "message": "1 change(s): approve fivestars: Fanum Gets FRIED at the Tanning Booth, GTA 6 Style 💀"
   }
  ],
  "instagram": {
@@ -3862,7 +3963,7 @@
     "followers_history": [],
     "totals": {
      "published": 0,
-     "queued": 11,
+     "queued": 12,
      "views": 0,
      "likes": 0
     },
@@ -4010,6 +4111,19 @@
       "drive_id": null,
       "eta": null,
       "processing": false
+     },
+     {
+      "id": "c66f62069198",
+      "title": "This con man sold the Eiffel Tower… TWICE",
+      "caption": "In 1925 Victor Lustig faked being a government official and sold the Eiffel Tower for scrap. The buyer was too embarrassed to tell anyone, so he came back and tried again 🗼 Send this to the most gullible person you know.\n\nFollow @beanexplains for one weird true story every day.\n\n#reels #didyouknow #explained #learnoninstagram #history #eiffeltower #conman #weirdhistory",
+      "episode": "eiffelsold",
+      "thumb": "thumbs/cc708084bb98.jpg",
+      "thumb_sm": "thumbs/sm/cc708084bb98.jpg",
+      "seconds": 56.4,
+      "score": 75,
+      "drive_id": null,
+      "eta": null,
+      "processing": false
      }
     ],
     "held": [],
@@ -4033,7 +4147,7 @@
     "followers_history": [],
     "totals": {
      "published": 0,
-     "queued": 10,
+     "queued": 11,
      "views": 0,
      "likes": 0
     },
@@ -4165,6 +4279,19 @@
       "thumb_sm": "thumbs/sm/85614214dff5.jpg",
       "seconds": 64.4,
       "score": 86,
+      "drive_id": null,
+      "eta": null,
+      "processing": false
+     },
+     {
+      "id": "bc3e0946e8b3",
+      "title": "इस ठग ने एफ़िल टावर बेच दिया… दो बार 😳",
+      "caption": "1925 में विक्टर लस्टिग ने सरकारी अफ़सर बनकर एफ़िल टावर कबाड़ में बेच दिया। खरीदार इतना शर्मिंदा था कि पुलिस तक नहीं गया, तो लस्टिग फिर लौट आया 🗼\n\nरोज़ एक नया अजीब सच: @beansamjhaye को फ़ॉलो करें।\n\n#reels #hindifacts #factsinhindi #reelsindia #history #eiffeltower #हिंदी #facts",
+      "episode": "eiffelsold_hi",
+      "thumb": "thumbs/81fca8657000.jpg",
+      "thumb_sm": "thumbs/sm/81fca8657000.jpg",
+      "seconds": 68.3,
+      "score": 75,
       "drive_id": null,
       "eta": null,
       "processing": false
