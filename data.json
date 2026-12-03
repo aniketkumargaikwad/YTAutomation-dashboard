@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-03T20:15:39Z",
- "stats_updated_at": "2026-12-03T20:15:39Z",
+ "generated_at": "2026-12-03T21:15:49Z",
+ "stats_updated_at": "2026-12-03T21:15:49Z",
  "budget": {
   "cap": 5,
   "left": 5,
   "next_free": null,
   "api": {
-   "left": 4,
+   "left": 3,
    "cap": 6,
    "resets": "2026-12-04T08:00:00Z",
    "channels": [
@@ -29,7 +29,7 @@
    "timezone": "America/New_York",
    "stats": {
     "name": "Five Stars Deep",
-    "subscribers": null,
+    "subscribers": 0,
     "views": 303,
     "videos": 14,
     "source": "rss"
@@ -781,8 +781,8 @@
    "timezone": "America/New_York",
    "stats": {
     "name": "Meltdown On Stream",
-    "subscribers": null,
-    "views": 4417,
+    "subscribers": 2,
+    "views": 4419,
     "videos": 9,
     "source": "rss"
    },
@@ -790,7 +790,7 @@
     "published": 9,
     "queued": 2,
     "views": 4420,
-    "likes": 873
+    "likes": 60
    },
    "today": {
     "date": "2026-12-03",
@@ -1004,7 +1004,7 @@
      "score": 62.0,
      "url": "https://www.youtube.com/shorts/YdetazbrqW0",
      "views": 1449,
-     "likes": 836,
+     "likes": 23,
      "comments": 0,
      "history": [
       [
@@ -1066,6 +1066,11 @@
        "2026-12-03T20:15:39Z",
        1449,
        836
+      ],
+      [
+       "2026-12-03T21:15:49Z",
+       1449,
+       23
       ]
      ],
      "seconds": 32.0,
@@ -1505,7 +1510,7 @@
    "timezone": "America/New_York",
    "stats": {
     "name": "W In Chat",
-    "subscribers": null,
+    "subscribers": 0,
     "views": 35,
     "videos": 8,
     "source": "rss"
@@ -1514,7 +1519,7 @@
     "published": 8,
     "queued": 1,
     "views": 35,
-    "likes": 935
+    "likes": 9
    },
    "today": {
     "date": "2026-12-03",
@@ -1794,7 +1799,7 @@
      "score": 86,
      "url": "https://www.youtube.com/shorts/Z1BKmibYSos",
      "views": 6,
-     "likes": 928,
+     "likes": 2,
      "comments": 1,
      "history": [
       [
@@ -1826,6 +1831,11 @@
        "2026-12-03T20:15:39Z",
        6,
        928
+      ],
+      [
+       "2026-12-03T21:15:49Z",
+       6,
+       2
       ]
      ],
      "seconds": 33,
@@ -1934,7 +1944,7 @@
    "timezone": "Asia/Kolkata",
    "stats": {
     "name": "Gully wanted",
-    "subscribers": null,
+    "subscribers": 0,
     "views": 34,
     "videos": 10,
     "source": "rss"
@@ -2426,14 +2436,14 @@
    "timezone": "America/New_York",
    "stats": {
     "name": "Bean Explains",
-    "subscribers": null,
+    "subscribers": 0,
     "views": 0,
     "videos": 0,
     "source": "rss"
    },
    "totals": {
-    "published": 0,
-    "queued": 12,
+    "published": 1,
+    "queued": 11,
     "views": 0,
     "likes": 0
    },
@@ -2444,52 +2454,29 @@
      16
     ]
    },
-   "published": [],
-   "queue": [
+   "published": [
     {
-     "id": "336c931644f4",
      "title": "Australia declared war on birds… and LOST",
-     "streamer": null,
-     "style": "story-2d",
-     "thumb_sm": "thumbs/sm/336c931644f4.jpg",
-     "score": 95,
-     "seconds": 48.3,
-     "eta": "2026-12-03T21:00:00Z",
+     "published_at": "2026-12-03T21:15:49Z",
+     "slot": "2026-12-03@16",
+     "youtube_id": "-5x3YvhGChs",
      "thumb": "thumbs/336c931644f4.jpg",
+     "thumb_alt": "https://i.ytimg.com/vi/-5x3YvhGChs/hqdefault.jpg",
+     "thumb_sm": "thumbs/sm/336c931644f4.jpg",
      "thumb_text": null,
-     "tags": [
-      "history",
-      "emuwar",
-      "australia",
-      "weirdhistory",
-      "didyouknow",
-      "explained",
-      "how it works",
-      "how things work",
-      "weird history",
-      "true stories",
-      "engineering explained",
-      "science facts",
-      "did you know",
-      "fun facts",
-      "history facts",
-      "animated shorts",
-      "3d animation",
-      "educational shorts",
-      "bean explains"
-     ],
-     "description": "The Great Emu War of 1932 is real. 10,000 bullets vs 20,000 emus. Guess who won 🪶 Tag someone who'd lose to an emu.\n\n🔔 New Short every day: weird true stories & how things really work.\n#shorts #explained #didyouknow #history #emuwar #australia #weirdhistory",
-     "drive_id": "1kXxmIs7JD-KmXPd12wa9o6N2NEBpgr0n",
-     "review": "approved",
-     "why": null,
-     "hook2": null,
-     "end_text": null,
-     "next": false,
-     "created_at": "2026-12-03T02:51:39Z",
-     "source_url": null,
-     "v2": false,
-     "hd": false
-    },
+     "style": "story-2d",
+     "streamer": null,
+     "score": 95,
+     "url": "https://www.youtube.com/shorts/-5x3YvhGChs",
+     "views": null,
+     "likes": null,
+     "comments": null,
+     "history": [],
+     "seconds": 48.3,
+     "source_url": null
+    }
+   ],
+   "queue": [
     {
      "id": "687914f75379",
      "title": "If your elevator cable snaps, you WON'T fall",
@@ -2977,7 +2964,6 @@
    ],
    "review": [],
    "slots_waiting": [
-    "2026-12-03T21:00:00Z",
     "2026-12-04T23:00:00Z",
     "2026-12-05T23:00:00Z"
    ]
@@ -2989,7 +2975,7 @@
    "timezone": "Asia/Kolkata",
    "stats": {
     "name": "Bean Samjhaye",
-    "subscribers": null,
+    "subscribers": 0,
     "views": 370,
     "videos": 1,
     "source": "rss"
@@ -2997,7 +2983,7 @@
    "totals": {
     "published": 1,
     "queued": 10,
-    "views": 370,
+    "views": 580,
     "likes": 6
    },
    "today": {
@@ -3021,7 +3007,7 @@
      "streamer": null,
      "score": 95,
      "url": "https://www.youtube.com/shorts/ySGq1pEFF00",
-     "views": 370,
+     "views": 580,
      "likes": 6,
      "comments": 0,
      "history": [
@@ -3053,6 +3039,11 @@
       [
        "2026-12-03T18:15:44Z",
        370,
+       6
+      ],
+      [
+       "2026-12-03T21:15:49Z",
+       509,
        6
       ]
      ],
@@ -3623,6 +3614,13 @@
  "runs": [
   {
    "job": "publish",
+   "at": "2026-12-03T21:17:49Z",
+   "status": "ok",
+   "message": "beanexplains: Australia declared war on birds… and LOST (via own uploader)",
+   "slot": "2026-12-03@16"
+  },
+  {
+   "job": "publish",
    "at": "2026-12-03T18:16:35Z",
    "status": "warn",
    "message": "fivestars: slot 2026-12-03@13 due but nothing queued yet"
@@ -3991,13 +3989,6 @@
    "status": "ok",
    "message": "fivestars: KaiCenat Loses It When Speed Won't Call His Car 😭 | GTA 6 (via own uploader)",
    "slot": "2026-11-28@18"
-  },
-  {
-   "job": "publish",
-   "at": "2026-11-28T18:16:33Z",
-   "status": "ok",
-   "message": "fivestars: Fanum Gets FRIED at the Tanning Booth, GTA 6 Style 💀 (via own uploader)",
-   "slot": "2026-11-28@13"
   }
  ],
  "instagram": {
