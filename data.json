@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-03T03:06:42Z",
- "stats_updated_at": "2026-12-03T03:06:42Z",
+ "generated_at": "2026-12-03T03:15:45Z",
+ "stats_updated_at": "2026-12-03T03:15:45Z",
  "budget": {
   "cap": 5,
   "left": 5,
@@ -38,7 +38,7 @@
     "published": 14,
     "queued": 0,
     "views": 299,
-    "likes": 20
+    "likes": 418
    },
    "today": {
     "date": "2026-12-02",
@@ -452,7 +452,7 @@
      "score": 77,
      "url": "https://www.youtube.com/shorts/qAiOnLxNBNY",
      "views": 2,
-     "likes": 0,
+     "likes": 398,
      "comments": 0,
      "history": [
       [
@@ -464,6 +464,11 @@
        "2026-11-26T12:15:47Z",
        2,
        0
+      ],
+      [
+       "2026-12-03T03:15:45Z",
+       2,
+       398
       ]
      ],
      "seconds": 35.0,
@@ -726,7 +731,7 @@
    "stats": {
     "name": "Meltdown On Stream",
     "subscribers": 2,
-    "views": 4417,
+    "views": 4419,
     "videos": 9,
     "source": "rss"
    },
@@ -734,7 +739,7 @@
     "published": 9,
     "queued": 2,
     "views": 4420,
-    "likes": 60
+    "likes": 665
    },
    "today": {
     "date": "2026-12-02",
@@ -1075,7 +1080,7 @@
      "score": 58.0,
      "url": "https://www.youtube.com/shorts/Eta4vEeAMFY",
      "views": 10,
-     "likes": 1,
+     "likes": 606,
      "comments": 0,
      "history": [
       [
@@ -1152,6 +1157,11 @@
        "2026-11-27T12:15:33Z",
        10,
        1
+      ],
+      [
+       "2026-12-03T03:15:45Z",
+       10,
+       606
       ]
      ],
      "seconds": 44.6,
@@ -3273,6 +3283,194 @@
    "at": "2026-11-30T23:15:36Z",
    "status": "warn",
    "message": "fivestars: slot 2026-11-30@18 skipped: no approved Shorts (8 waiting for your review on the dashboard)"
+  },
+  {
+   "job": "publish",
+   "at": "2026-11-30T18:16:44Z",
+   "status": "warn",
+   "message": "fivestars: slot 2026-11-30@13 skipped: no approved Shorts (8 waiting for your review on the dashboard)"
+  },
+  {
+   "job": "publish",
+   "at": "2026-11-30T14:16:43Z",
+   "status": "ok",
+   "message": "hindi: Carry Stole a Porsche in GTA 6 and Couldn't Handle It 🏎️ (via own uploader)",
+   "slot": "2026-11-30@19"
+  },
+  {
+   "job": "produce",
+   "at": "2026-11-30T03:07:41Z",
+   "status": "ok",
+   "message": "4 clip(s) queued from 1 stream(s)"
+  },
+  {
+   "job": "publish",
+   "at": "2026-11-30T00:16:46Z",
+   "status": "ok",
+   "message": "winchat: Speed Asked Chat If He Could Pee Mid-GTA 6 😭 (via own uploader)",
+   "slot": "2026-11-29@19"
+  },
+  {
+   "job": "publish",
+   "at": "2026-11-29T23:16:37Z",
+   "status": "ok",
+   "message": "meltdown: xQc Opens the GTA 6 Heist Bag and Loses It 😭 (via own uploader)",
+   "slot": "2026-11-29@18"
+  },
+  {
+   "job": "publish",
+   "at": "2026-11-29T23:15:48Z",
+   "status": "warn",
+   "message": "fivestars: slot 2026-11-29@18 skipped: no approved Shorts (8 waiting for your review on the dashboard)"
+  },
+  {
+   "job": "publish",
+   "at": "2026-11-29T18:15:51Z",
+   "status": "ok",
+   "message": "fivestars: Fanum Robs a Store in GTA 6: \"Nobody's Gonna Die\" 😳 (via own uploader)",
+   "slot": "2026-11-29@13"
+  },
+  {
+   "job": "produce",
+   "at": "2026-11-29T15:39:43Z",
+   "status": "ok",
+   "message": "8 clip(s) queued from 2 stream(s)"
+  },
+  {
+   "job": "publish",
+   "at": "2026-11-29T15:16:51Z",
+   "status": "ok",
+   "message": "hindi: Carry Tried to Bench 225 in GTA 6… 💀 (via own uploader)",
+   "slot": "2026-11-29@20"
+  },
+  {
+   "job": "produce",
+   "at": "2026-11-29T03:11:45Z",
+   "status": "ok",
+   "message": "4 clip(s) queued from 2 stream(s); meltdown https://www.twitch.tv/videos/2942439925: no clips (exit 0)"
+  },
+  {
+   "job": "publish",
+   "at": "2026-11-29T01:14:33Z",
+   "status": "ok",
+   "message": "winchat: Speed's First GTA 6 Flight Ends in a Rainbow 🌈 (via own uploader)",
+   "slot": "2026-11-28@20"
+  },
+  {
+   "job": "publish",
+   "at": "2026-11-29T00:15:52Z",
+   "status": "ok",
+   "message": "meltdown: CYR Photographs a GTA 6 NPC and She Says \"I Know You're Real\" 😳 (via own uploader)",
+   "slot": "2026-11-28@19"
+  },
+  {
+   "job": "publish",
+   "at": "2026-11-28T23:16:28Z",
+   "status": "ok",
+   "message": "fivestars: KaiCenat Loses It When Speed Won't Call His Car 😭 | GTA 6 (via own uploader)",
+   "slot": "2026-11-28@18"
+  },
+  {
+   "job": "publish",
+   "at": "2026-11-28T18:16:33Z",
+   "status": "ok",
+   "message": "fivestars: Fanum Gets FRIED at the Tanning Booth, GTA 6 Style 💀 (via own uploader)",
+   "slot": "2026-11-28@13"
+  },
+  {
+   "job": "review",
+   "at": "2026-11-28T16:57:47Z",
+   "status": "ok",
+   "message": "1 change(s): reject fivestars: Fanum's Fart Story Ruins a White Rug in GTA 6 💀"
+  },
+  {
+   "job": "review",
+   "at": "2026-11-28T16:57:35Z",
+   "status": "ok",
+   "message": "1 change(s): reject fivestars: Agent00 Roasts the 2AM Group Chat Prank in GTA 6 😂"
+  },
+  {
+   "job": "review",
+   "at": "2026-11-28T16:56:49Z",
+   "status": "ok",
+   "message": "1 change(s): reject fivestars: Agent00's Placebo Pills Made Him Smash His Max in GTA 6 💊"
+  },
+  {
+   "job": "review",
+   "at": "2026-11-28T16:56:42Z",
+   "status": "ok",
+   "message": "1 change(s): approve fivestars: Fanum Gets FRIED at the Tanning Booth, GTA 6 Style 💀"
+  },
+  {
+   "job": "review",
+   "at": "2026-11-28T16:56:33Z",
+   "status": "ok",
+   "message": "1 change(s): reject fivestars: Fanum Calls This the WORST GTA 6 Mission Ever 😤"
+  },
+  {
+   "job": "review",
+   "at": "2026-11-28T16:56:06Z",
+   "status": "ok",
+   "message": "1 change(s): approve fivestars: Fanum Robs a Store in GTA 6: \"Nobody's Gonna Die\" 😳"
   }
- ]
+ ],
+ "instagram": {
+  "accounts": {
+   "beanexplains_ig": {
+    "label": "Bean Explains",
+    "username": "beanexplains",
+    "enabled": false,
+    "connected": false,
+    "timezone": "America/New_York",
+    "source_channel": "beanexplains",
+    "stats": {
+     "followers": null,
+     "media_count": null,
+     "picture": null
+    },
+    "followers_history": [],
+    "totals": {
+     "published": 0,
+     "queued": 0,
+     "views": 0,
+     "likes": 0
+    },
+    "published": [],
+    "queue": [],
+    "held": [],
+    "slots": [
+     12
+    ],
+    "slots_waiting": []
+   },
+   "beansamjhaye_ig": {
+    "label": "Bean Samjhaye",
+    "username": "beansamjhaye",
+    "enabled": false,
+    "connected": false,
+    "timezone": "Asia/Kolkata",
+    "source_channel": "beansamjhaye",
+    "stats": {
+     "followers": null,
+     "media_count": null,
+     "picture": null
+    },
+    "followers_history": [],
+    "totals": {
+     "published": 0,
+     "queued": 0,
+     "views": 0,
+     "likes": 0
+    },
+    "published": [],
+    "queue": [],
+    "held": [],
+    "slots": [
+     19
+    ],
+    "slots_waiting": []
+   }
+  },
+  "stats_updated_at": null
+ }
 }

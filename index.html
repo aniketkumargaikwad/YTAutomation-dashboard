@@ -17,7 +17,7 @@ a{color:var(--accent2);text-decoration:none}
 .top{position:sticky;top:0;z-index:5;background:var(--nav);color:var(--navink)}
 .topin{max-width:1240px;margin:0 auto;display:flex;align-items:center;gap:18px;padding:12px 16px;flex-wrap:wrap}
 .brand{font-weight:800;font-size:18px;white-space:nowrap}.brand span{color:var(--accent)}
-nav{display:flex;gap:4px;flex-wrap:wrap}
+nav{display:flex;gap:4px;flex-wrap:wrap}nav[hidden]{display:none}
 nav a{color:#aab1bd;padding:7px 12px;border-radius:8px;font-weight:500}
 nav a.on,nav a:hover{background:#ffffff14;color:#fff}
 .upd{margin-left:auto;font-size:12px;color:#8a93a3}
@@ -97,12 +97,19 @@ nav a .cnt{display:inline-block;min-width:18px;margin-left:6px;padding:0 6px;bor
 .mbox input{width:100%;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit}
 .mbox .acts2{display:flex;gap:8px;justify-content:flex-end;margin-top:14px}
 .mbox ol{padding-left:20px;margin:6px 0}.mbox li{margin:4px 0}
+.plat{display:flex;gap:4px;background:#ffffff10;border-radius:10px;padding:3px}
+.plat a{color:#aab1bd;padding:6px 12px;border-radius:8px;font-weight:600;font-size:13px}
+.plat a.on{background:#fff;color:#111318}.plat a[data-pl=ig].on{background:linear-gradient(45deg,#f9a825,#e1306c,#833ab4);color:#fff}
+.igbar{display:none}body.ig #filters{display:none}body.ig .igbar{display:flex}
+.cap{font-size:12px;color:var(--muted);white-space:pre-line;max-height:5.6em;overflow:hidden}
+.btn.ig{background:linear-gradient(45deg,#f9a825,#e1306c,#833ab4);border-color:transparent;color:#fff}
 .vbox{width:min(420px,100%)}.vbox iframe{width:100%;aspect-ratio:9/16;border:0;border-radius:12px;background:#000}
 </style>
 </head>
 <body>
 <div class="top"><div class="topin">
   <div class="brand">Shorts <span>Control Room</span></div>
+  <div class="plat" id="plat"><a href="#overview" data-pl="yt">▶ YouTube</a><a href="#ig-overview" data-pl="ig">◎ Instagram</a></div>
   <nav id="nav">
     <a href="#overview" data-p="overview">Overview</a>
     <a href="#review" data-p="review">Not approved<span class="cnt" id="revCnt" hidden></span></a>
@@ -110,9 +117,16 @@ nav a .cnt{display:inline-block;min-width:18px;margin-left:6px;padding:0 6px;bor
     <a href="#published" data-p="published">Published</a>
     <a href="#pipeline" data-p="pipeline">Pipeline</a>
   </nav>
+  <nav id="ignav" hidden>
+    <a href="#ig-overview" data-p="ig-overview">Overview</a>
+    <a href="#ig-queue" data-p="ig-queue">Scheduled</a>
+    <a href="#ig-published" data-p="ig-published">Published</a>
+    <a href="#ig-pipeline" data-p="ig-pipeline">Pipeline</a>
+  </nav>
   <div class="upd"><span id="saveState"></span> <span id="updated">loading…</span></div>
 </div></div>
 <div class="bar" id="filters"></div>
+<div class="bar igbar" id="igfilters"></div>
 <main>
   <section class="page" id="p-overview">
     <div class="kpis" id="kpis"></div>
@@ -139,6 +153,27 @@ nav a .cnt{display:inline-block;min-width:18px;margin-left:6px;padding:0 6px;bor
   </section>
   <section class="page" id="p-pipeline">
     <div class="card"><h2>Pipeline activity</h2><div id="runs"></div></div>
+  </section>
+  <section class="page" id="p-ig-overview">
+    <div id="igNotice"></div>
+    <div class="kpis" id="igkpis"></div>
+    <div class="grid2">
+      <div class="card"><h2>Reel views over time</h2><canvas id="igchart"></canvas><div class="empty" id="igchartEmpty" hidden>Views appear once Reels are live.</div></div>
+      <div class="card"><h2>Posting schedule</h2><div id="igsched"></div></div>
+    </div>
+    <div class="card"><h2>Accounts</h2><div style="overflow-x:auto"><table id="igtable"></table></div></div>
+  </section>
+  <section class="page" id="p-ig-queue">
+    <div class="card"><h2>Scheduled Reels <span class="sub" id="igqCount"></span></h2>
+      <p class="sub" style="margin:-6px 0 14px">Posted automatically, in this order, at each account's next slot. No approval needed.</p>
+      <div id="igHeld"></div><div class="rgrid" id="igqueue"></div></div>
+  </section>
+  <section class="page" id="p-ig-published">
+    <div class="card"><h2>Published on Instagram <span class="sub" id="igpubCount"></span></h2>
+      <div class="pbar" id="igpubFilters"></div><div class="vlist" id="igpub"></div></div>
+  </section>
+  <section class="page" id="p-ig-pipeline">
+    <div class="card"><h2>Instagram activity</h2><div id="igruns"></div></div>
   </section>
 </main>
 <div class="modal" id="modal"><div class="mbox" id="mbox"></div></div>
@@ -173,7 +208,13 @@ async function load(){
   document.querySelectorAll('#filters button').forEach(b=>b.onclick=()=>{CH=b.dataset.c;store.set('ch',CH);render()});
   render();
 }
-function route(){let p=(location.hash||'#overview').slice(1);if(p==='scheduled')p='approved';document.querySelectorAll('.page').forEach(s=>s.classList.toggle('on',s.id==='p-'+p));document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('on',a.dataset.p===p));document.body.classList.toggle('pubpage',p==='published');if(p==='overview'&&DATA)drawChart()}
+function route(){let p=(location.hash||'#overview').slice(1);if(p==='scheduled')p='approved';if(p==='ig')p='ig-overview';
+  const isIG=p.startsWith('ig-');document.body.classList.toggle('ig',isIG);
+  document.getElementById('nav').hidden=isIG;document.getElementById('ignav').hidden=!isIG;
+  document.querySelectorAll('#plat a').forEach(a=>a.classList.toggle('on',a.dataset.pl===(isIG?'ig':'yt')));
+  document.querySelectorAll('.page').forEach(s=>s.classList.toggle('on',s.id==='p-'+p));document.querySelectorAll('#nav a,#ignav a').forEach(a=>a.classList.toggle('on',a.dataset.p===p));document.body.classList.toggle('pubpage',p==='published');
+  store.set('plat',isIG?'ig':'yt');
+  if(p==='overview'&&DATA)drawChart();if(p==='ig-overview'&&DATA)drawIGChart()}
 window.addEventListener('hashchange',route);
 function render(){
   document.querySelectorAll('#filters button').forEach(b=>b.classList.toggle('on',b.dataset.c===CH));
@@ -211,7 +252,8 @@ function render(){
        <a class="btn ${p.youtube_id?'':'dis'}" href="${p.youtube_id?`https://studio.youtube.com/video/${esc(p.youtube_id)}/analytics`:'#'}" target="_blank" rel="noopener">Analytics</a>
        ${p.source_url?`<a class="btn" href="${esc(p.source_url)}" target="_blank" rel="noopener">Source stream</a>`:''}</div></div>`).join(''):'<div class="empty">Nothing published yet.</div>';
   renderQueues();
-  document.getElementById('runs').innerHTML=(DATA.runs||[]).slice(0,40).map(r=>`<div class="run"><span class="dot ${r.status}"></span><div><b>${esc(r.job)}</b> <span class="sub">${ago(r.at)}</span><div class="sub">${esc(r.message)}</div></div></div>`).join('')||'<div class="empty">No runs yet.</div>';
+  renderIG();
+  document.getElementById('runs').innerHTML=(DATA.runs||[]).filter(r=>r.job!=='instagram').slice(0,40).map(r=>`<div class="run"><span class="dot ${r.status}"></span><div><b>${esc(r.job)}</b> <span class="sub">${ago(r.at)}</span><div class="sub">${esc(r.message)}</div></div></div>`).join('')||'<div class="empty">No runs yet.</div>';
   route();
 }
 function drawChart(){
@@ -222,6 +264,57 @@ function drawChart(){
   const last={};const series=keys.map(k=>{Object.assign(last,pts[k]);return Object.values(last).reduce((a,b)=>a+b,0)});
   const css=getComputedStyle(document.documentElement);
   chart=new Chart(document.getElementById('chart'),{type:'line',data:{labels:keys.map(k=>k.replace('T',' ')+'h'),datasets:[{data:series,borderColor:css.getPropertyValue('--accent').trim(),backgroundColor:'transparent',tension:.3,pointRadius:0,borderWidth:2}]},options:{plugins:{legend:{display:false}},scales:{x:{ticks:{maxTicksLimit:6,color:css.getPropertyValue('--muted').trim()},grid:{display:false}},y:{ticks:{color:css.getPropertyValue('--muted').trim()},grid:{color:css.getPropertyValue('--line').trim()}}}}});
+}
+// ---------- Instagram ----------
+let IGCH=store.get('igch')||'all',igchart,IGSORT=store.get('igsort')||'new';
+const runDots=rs=>rs.map(r=>`<div class="run"><span class="dot ${r.status}"></span><div><b>${esc(r.job)}</b> <span class="sub">${ago(r.at)}</span><div class="sub">${esc(r.message)}</div></div></div>`).join('');
+function igAccts(){return Object.entries((DATA.instagram||{}).accounts||{})}
+function igPick(){return IGCH==='all'?igAccts():igAccts().filter(([k])=>k===IGCH)}
+const hh=h=>new Date(2000,0,1,h).toLocaleTimeString([], {hour:'numeric'});
+function renderIG(){
+  const acc=igAccts();if(IGCH!=='all'&&!acc.some(([k])=>k===IGCH))IGCH='all';
+  document.getElementById('igfilters').innerHTML=[['all','All accounts'],...acc.map(([k,a])=>[k,a.label])].map(([k,l])=>`<button data-c="${k}" class="${k===IGCH?'on':''}">${esc(l)}</button>`).join('');
+  document.querySelectorAll('#igfilters button').forEach(b=>b.onclick=()=>{IGCH=b.dataset.c;store.set('igch',IGCH);renderIG();drawIGChart()});
+  const sel=igPick();
+  const pub=sel.flatMap(([k,a])=>a.published.map(p=>({...p,ch:k,label:a.label,username:a.username}))).sort((x,y)=>y.published_at.localeCompare(x.published_at));
+  const q=sel.flatMap(([k,a])=>a.queue.map(x=>({...x,ch:k,label:a.label}))).sort((x,y)=>(x.eta||'9').localeCompare(y.eta||'9'));
+  const sum=f=>pub.reduce((s,p)=>s+(p[f]||0),0);
+  const fol=sel.reduce((s,[k,a])=>s+((a.stats||{}).followers||0),0);
+  const next=q.find(x=>x.eta);
+  const k=[['Followers',fmt(fol),'across accounts'],['Views',fmt(sum('views')),'Reel views'],['Likes',fmt(sum('likes')),''],['Shares + saves',fmt(sum('shares')+sum('saved')),'strongest reach signals'],['Scheduled',q.length,'Reels ready'],['Next post',next?when(next.eta):'–',next?esc(next.label):'']];
+  document.getElementById('igkpis').innerHTML=k.map(([l,v,d])=>`<div class="card kpi"><div class="l">${l}</div><div class="v" style="${l==='Next post'?'font-size:18px;padding-top:6px':''}">${v}</div><div class="d">${d}</div></div>`).join('');
+  const off=acc.filter(([k,a])=>!a.enabled||!a.connected);
+  document.getElementById('igNotice').innerHTML=off.length?`<div class="warnbox">${off.map(([k,a])=>`<div>⚠ <b>${esc(a.label)}</b> ${a.connected?'is connected but switched off':'is not connected yet'}. Its Reels wait in the queue until it is.</div>`).join('')}</div>`:'';
+  document.getElementById('igsched').innerHTML=acc.map(([k,a])=>`<div style="margin-bottom:12px"><b>${esc(a.label)}</b> <span class="sub">@${esc(a.username)}</span><div class="sub">${(a.slots||[]).map(hh).join(' & ')} ${esc((a.timezone||'').split('/').pop().replace('_',' '))} time · ${(a.slots||[]).length} Reel/day</div><div class="sub">${(a.slots_waiting||[]).slice(0,3).map(when).join(' · ')||'no upcoming slot (off)'}</div></div>`).join('')||'<div class="empty">No Instagram accounts configured.</div>';
+  document.getElementById('igtable').innerHTML='<tr><th>Account</th><th>Status</th><th>Followers</th><th>Reels</th><th>Views</th><th>Likes</th><th>Scheduled</th></tr>'+acc.map(([k,a])=>`<tr><td><b>${esc(a.label)}</b> · <a href="https://www.instagram.com/${esc(a.username)}/" target="_blank" rel="noopener">@${esc(a.username)}</a></td><td>${a.enabled&&a.connected?'<span class="status s-live">● live</span>':`<span class="status s-up">${a.connected?'off':'not connected'}</span>`}</td><td>${fmt((a.stats||{}).followers)}</td><td>${a.published.length}</td><td>${fmt(a.totals.views)}</td><td>${fmt(a.totals.likes)}</td><td>${a.queue.length}</td></tr>`).join('');
+  document.getElementById('igqCount').textContent=q.length?`· ${q.length} ready`:'';
+  const held=sel.flatMap(([k,a])=>(a.held||[]).map(x=>({...x,label:a.label})));
+  document.getElementById('igHeld').innerHTML=held.length?`<div class="warnbox" style="margin-bottom:14px">${held.map(x=>`<div>⏸ <b>${esc(x.title)}</b> (${esc(x.label)}) failed ${x.fails} times and is skipped. Details on the Pipeline page.</div>`).join('')}</div>`:'';
+  document.getElementById('igqueue').innerHTML=q.length?q.map(x=>{const im=x.thumb_sm||x.thumb;return `<div class="rcard">
+    <div class="thumb">${im?`<img loading="lazy" src="${esc(im)}" alt="" onerror="this.onerror=null;this.src='${esc(x.thumb||'')}'">`:`<div class="noimg">${esc(x.title)}</div>`}<span class="badge">${x.eta?when(x.eta):'queued'}</span></div>
+    <div class="t">${esc(x.title)}</div><div class="m">${esc(x.label)} · ${x.seconds?Math.round(x.seconds)+'s':'?'}${x.processing?' · <span class="tag y">processing on Instagram</span>':''}</div>
+    <div class="cap">${esc(x.caption)}</div></div>`}).join(''):'<div class="empty">Nothing scheduled. New Reels arrive with each new studio Short.</div>';
+  const lt=(DATA.instagram||{}).stats_updated_at;
+  document.getElementById('igpubCount').textContent=(pub.length?`· ${pub.length} live`:'')+(lt?` · numbers updated ${ago(lt)}`:'');
+  document.getElementById('igpubFilters').innerHTML=`<select id="igsort" aria-label="Sort"><option value="new">Newest first</option><option value="views">Most views</option><option value="likes">Most likes</option><option value="shares">Most shares</option><option value="saved">Most saves</option></select>`;
+  const so=document.getElementById('igsort');so.value=IGSORT;so.onchange=()=>{IGSORT=so.value;store.set('igsort',IGSORT);renderIG()};
+  const pl=IGSORT==='new'?pub:[...pub].sort((a,b)=>(b[IGSORT]||0)-(a[IGSORT]||0));
+  document.getElementById('igpub').innerHTML=pl.length?pl.map(p=>`<div class="vrow">
+     ${p.url?`<a href="${esc(p.url)}" target="_blank" rel="noopener">${img(p.thumb_sm||p.thumb,p.thumb,p.title)}</a>`:img(p.thumb_sm||p.thumb,p.thumb,p.title)}
+     <div><div class="vt">${esc(p.title)}</div>
+       <div><span class="status ${p.url?'s-live':'s-up'}">${p.url?'● LIVE':'publishing…'}</span> <span class="sub">${esc(p.label)} · posted ${when(p.published_at)}</span></div>
+       <div class="stats">${[['views','views'],['reach','reached'],['likes','likes'],['comments','comments'],['shares','shares'],['saved','saves']].map(([f,l])=>`<div class="stat"><b>${fmt(p[f])}</b><span>${l}</span></div>`).join('')}</div></div>
+     <div class="acts"><a class="btn ig ${p.url?'':'dis'}" href="${esc(p.url||'#')}" target="_blank" rel="noopener">▶ Watch</a>
+       <a class="btn" href="https://www.instagram.com/${esc(p.username)}/" target="_blank" rel="noopener">Profile</a></div></div>`).join(''):'<div class="empty">Nothing published on Instagram yet.</div>';
+  document.getElementById('igruns').innerHTML=runDots((DATA.runs||[]).filter(r=>r.job==='instagram'||r.job==='studio').slice(0,40))||'<div class="empty">No Instagram activity yet.</div>';
+}
+function drawIGChart(){
+  const pts={};for(const [k,a] of igPick())for(const p of a.published)for(const [t,v] of p.history||[]){if(v==null)continue;const d=t.slice(0,13);pts[d]=pts[d]||{};pts[d][p.id]=v}
+  const keys=Object.keys(pts).sort();const empty=!keys.length;document.getElementById('igchartEmpty').hidden=!empty;document.getElementById('igchart').hidden=empty;
+  if(igchart)igchart.destroy();if(empty||!window.Chart)return;
+  const last={};const series=keys.map(k=>{Object.assign(last,pts[k]);return Object.values(last).reduce((a,b)=>a+b,0)});
+  const css=getComputedStyle(document.documentElement);
+  igchart=new Chart(document.getElementById('igchart'),{type:'line',data:{labels:keys.map(k=>k.replace('T',' ')+'h'),datasets:[{data:series,borderColor:'#e1306c',backgroundColor:'transparent',tension:.3,pointRadius:0,borderWidth:2}]},options:{plugins:{legend:{display:false}},scales:{x:{ticks:{maxTicksLimit:6,color:css.getPropertyValue('--muted').trim()},grid:{display:false}},y:{ticks:{color:css.getPropertyValue('--muted').trim()},grid:{color:css.getPropertyValue('--line').trim()}}}}});
 }
 // ---------- review: instant decisions, saved in the background via the GitHub "review" workflow ----------
 const REPO='aniketkumargaikwad/YTAutomation';
@@ -334,6 +427,7 @@ function connectDlg(){
     <li>Generate, copy, paste below.</li></ol>
     <label>Token</label><input id="tok" type="password" placeholder="github_pat_…" autocomplete="off">
     <div class="acts2"><button class="sbtn" onclick="closeModal()">Cancel</button><button class="sbtn ok" onclick="const t=document.getElementById('tok').value.trim();if(t){store.set('gh_token',t);closeModal();renderQueues();queueFlush(100)}">Save token</button></div>`)}
+if(!location.hash&&store.get('plat')==='ig')history.replaceState(null,'','#ig-overview');
 load().then(()=>queueFlush(500)).catch(e=>{document.getElementById('updated').textContent='Could not load data: '+e});
 setInterval(()=>{if(!document.querySelector('#modal.on'))load()},5*60*1000);
 // numbers: re-read the small live.json every minute (no full reload)
