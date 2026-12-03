@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-03T14:15:33Z",
- "stats_updated_at": "2026-12-03T14:15:33Z",
+ "generated_at": "2026-12-03T15:00:19Z",
+ "stats_updated_at": "2026-12-03T15:00:19Z",
  "budget": {
   "cap": 5,
   "left": 5,
   "next_free": null,
   "api": {
-   "left": 5,
+   "left": 4,
    "cap": 6,
    "resets": "2026-12-04T08:00:00Z",
    "channels": [
@@ -37,7 +37,7 @@
    "totals": {
     "published": 14,
     "queued": 0,
-    "views": 300,
+    "views": 301,
     "likes": 20
    },
    "today": {
@@ -62,7 +62,7 @@
      "streamer": "Agent00",
      "score": 66.0,
      "url": "https://www.youtube.com/shorts/gGvU2PILXpI",
-     "views": 31,
+     "views": 32,
      "likes": 1,
      "comments": 0,
      "history": [
@@ -139,6 +139,11 @@
       [
        "2026-12-03T12:15:37Z",
        31,
+       1
+      ],
+      [
+       "2026-12-03T15:00:19Z",
+       32,
        1
       ]
      ],
@@ -761,7 +766,7 @@
     "published": 9,
     "queued": 2,
     "views": 4420,
-    "likes": 60
+    "likes": 797
    },
    "today": {
     "date": "2026-12-03",
@@ -975,7 +980,7 @@
      "score": 62.0,
      "url": "https://www.youtube.com/shorts/YdetazbrqW0",
      "views": 1449,
-     "likes": 23,
+     "likes": 760,
      "comments": 0,
      "history": [
       [
@@ -1022,6 +1027,11 @@
        "2026-11-30T12:15:26Z",
        1449,
        23
+      ],
+      [
+       "2026-12-03T15:00:19Z",
+       1449,
+       760
       ]
      ],
      "seconds": 32.0,
@@ -1891,8 +1901,8 @@
     "source": "rss"
    },
    "totals": {
-    "published": 9,
-    "queued": 3,
+    "published": 10,
+    "queued": 2,
     "views": 34,
     "likes": 7
    },
@@ -1904,6 +1914,26 @@
     ]
    },
    "published": [
+    {
+     "title": "Someone Said GTA 6 Is Bad… Carry Replied 😤",
+     "published_at": "2026-12-03T15:00:19Z",
+     "slot": "2026-12-03@20",
+     "youtube_id": "lyYF01ib6kI",
+     "thumb": "thumbs/823a74559558.jpg",
+     "thumb_alt": "https://i.ytimg.com/vi/lyYF01ib6kI/hqdefault.jpg",
+     "thumb_sm": "thumbs/sm/823a74559558.jpg",
+     "thumb_text": "GTA 6 IS BAD?",
+     "style": "fullframe",
+     "streamer": "CarryMinati",
+     "score": 72,
+     "url": "https://www.youtube.com/shorts/lyYF01ib6kI",
+     "views": null,
+     "likes": null,
+     "comments": null,
+     "history": [],
+     "seconds": 27.7,
+     "source_url": "https://www.youtube.com/live/irNhWMG560k"
+    },
     {
      "title": "CarryMinati's First Time Controlling GTA 6 😳",
      "published_at": "2026-12-02T14:15:32Z",
@@ -2261,44 +2291,6 @@
    ],
    "queue": [
     {
-     "id": "823a74559558",
-     "title": "Someone Said GTA 6 Is Bad… Carry Replied 😤",
-     "streamer": "CarryMinati",
-     "style": "fullframe",
-     "thumb_sm": "thumbs/sm/823a74559558.jpg",
-     "score": 72,
-     "seconds": 27.7,
-     "eta": "2026-12-03T14:30:00Z",
-     "thumb": "thumbs/823a74559558.jpg",
-     "thumb_text": "GTA 6 IS BAD?",
-     "tags": [
-      "carryminati",
-      "carryminati gta 6",
-      "carryislive",
-      "gta 6 hindi gameplay",
-      "gta 6",
-      "gta vi",
-      "gta 6 gameplay",
-      "gta 6 funny moments",
-      "gta 6 shorts",
-      "streamer clips",
-      "gta 6 hindi",
-      "gta 6 india",
-      "indian gaming"
-     ],
-     "description": "Chat said GTA 6 is bad. Carry had thoughts.\n\n🎮 Streamer: CarryMinati\n📺 Full stream: https://www.youtube.com/live/irNhWMG560k\n\nClipped with credit. All rights belong to the streamer.\n\n#gta6 #shorts #indiangaming #carryminati",
-     "drive_id": "1FvHomxCaiVyUtXKJIrW6F0STk1kzs7jR",
-     "review": "approved",
-     "why": null,
-     "hook2": "LOOK AT THIS",
-     "end_text": "OOPS",
-     "next": false,
-     "created_at": "2026-11-19T06:00:00Z",
-     "source_url": "https://www.youtube.com/live/irNhWMG560k",
-     "v2": true,
-     "hd": true
-    },
-    {
      "id": "5700a3b84b22",
      "title": "Crouching in GTA 6 Felt Exactly Like GTA 5 🥹",
      "streamer": "CarryMinati",
@@ -2377,7 +2369,6 @@
    ],
    "review": [],
    "slots_waiting": [
-    "2026-12-03T14:30:00Z",
     "2026-12-04T14:30:00Z",
     "2026-12-05T14:30:00Z"
    ]
@@ -2953,15 +2944,15 @@
    "stats": {
     "name": "Bean Samjhaye",
     "subscribers": 0,
-    "views": 0,
+    "views": 204,
     "videos": 1,
     "source": "rss"
    },
    "totals": {
     "published": 1,
     "queued": 10,
-    "views": 0,
-    "likes": 0
+    "views": 204,
+    "likes": 910
    },
    "today": {
     "date": "2026-12-03",
@@ -2984,14 +2975,19 @@
      "streamer": null,
      "score": 95,
      "url": "https://www.youtube.com/shorts/ySGq1pEFF00",
-     "views": 0,
-     "likes": 0,
+     "views": 204,
+     "likes": 910,
      "comments": 0,
      "history": [
       [
        "2026-12-03T14:15:33Z",
        0,
        0
+      ],
+      [
+       "2026-12-03T15:00:19Z",
+       1,
+       910
       ]
      ],
      "seconds": 57.3,
@@ -3429,13 +3425,13 @@
  },
  "learned": {
   "samples": 39,
-  "overall": 2.253,
+  "overall": 2.254,
   "style": {
    "stack": {
     "n": 14,
-    "mean_log_views": 1.973,
+    "mean_log_views": 1.975,
     "median_views": 4,
-    "weight": 0.755
+    "weight": 0.756
    },
    "fullframe": {
     "n": 14,
@@ -3455,7 +3451,7 @@
     "n": 13,
     "mean_log_views": 1.922,
     "median_views": 5,
-    "weight": 0.718
+    "weight": 0.717
    },
    "CarryMinati": {
     "n": 9,
@@ -3507,8 +3503,8 @@
    },
    "Agent00": {
     "n": 1,
-    "mean_log_views": 3.466,
-    "median_views": 31,
+    "mean_log_views": 3.497,
+    "median_views": 32,
     "weight": 1.0
    }
   },
@@ -3527,15 +3523,15 @@
    },
    "13": {
     "n": 8,
-    "mean_log_views": 1.751,
+    "mean_log_views": 1.755,
     "median_views": 4,
-    "weight": 0.605
+    "weight": 0.607
    },
    "18": {
     "n": 9,
     "mean_log_views": 2.75,
     "median_views": 4,
-    "weight": 1.644
+    "weight": 1.642
    },
    "20": {
     "n": 9,
@@ -3547,7 +3543,7 @@
     "n": 8,
     "mean_log_views": 2.035,
     "median_views": 4,
-    "weight": 0.804
+    "weight": 0.803
    },
    "17": {
     "n": 1,
@@ -3558,6 +3554,13 @@
   }
  },
  "runs": [
+  {
+   "job": "publish",
+   "at": "2026-12-03T15:01:40Z",
+   "status": "ok",
+   "message": "hindi: Someone Said GTA 6 Is Bad… Carry Replied 😤 (via own uploader)",
+   "slot": "2026-12-03@20"
+  },
   {
    "job": "publish",
    "at": "2026-12-03T13:18:37Z",
@@ -3928,12 +3931,6 @@
    "at": "2026-11-28T16:57:47Z",
    "status": "ok",
    "message": "1 change(s): reject fivestars: Fanum's Fart Story Ruins a White Rug in GTA 6 💀"
-  },
-  {
-   "job": "review",
-   "at": "2026-11-28T16:57:35Z",
-   "status": "ok",
-   "message": "1 change(s): reject fivestars: Agent00 Roasts the 2AM Group Chat Prank in GTA 6 😂"
   }
  ],
  "instagram": {
