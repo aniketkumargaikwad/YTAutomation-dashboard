@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-03T15:00:19Z",
- "stats_updated_at": "2026-12-03T15:00:19Z",
+ "generated_at": "2026-12-03T15:15:46Z",
+ "stats_updated_at": "2026-12-03T15:15:46Z",
  "budget": {
   "cap": 5,
   "left": 5,
@@ -38,7 +38,7 @@
     "published": 14,
     "queued": 0,
     "views": 301,
-    "likes": 20
+    "likes": 885
    },
    "today": {
     "date": "2026-12-03",
@@ -436,7 +436,7 @@
      "score": 80,
      "url": "https://www.youtube.com/shorts/oautIB5ygd0",
      "views": 5,
-     "likes": 0,
+     "likes": 865,
      "comments": 1,
      "history": [
       [
@@ -453,6 +453,11 @@
        "2026-11-27T12:15:33Z",
        5,
        0
+      ],
+      [
+       "2026-12-03T15:15:46Z",
+       5,
+       865
       ]
      ],
      "seconds": 35.0,
@@ -766,7 +771,7 @@
     "published": 9,
     "queued": 2,
     "views": 4420,
-    "likes": 797
+    "likes": 60
    },
    "today": {
     "date": "2026-12-03",
@@ -980,7 +985,7 @@
      "score": 62.0,
      "url": "https://www.youtube.com/shorts/YdetazbrqW0",
      "views": 1449,
-     "likes": 760,
+     "likes": 23,
      "comments": 0,
      "history": [
       [
@@ -1032,6 +1037,11 @@
        "2026-12-03T15:00:19Z",
        1449,
        760
+      ],
+      [
+       "2026-12-03T15:15:46Z",
+       1449,
+       23
       ]
      ],
      "seconds": 32.0,
@@ -1897,7 +1907,7 @@
     "name": "Gully wanted",
     "subscribers": 0,
     "views": 34,
-    "videos": 9,
+    "videos": 10,
     "source": "rss"
    },
    "totals": {
@@ -1927,10 +1937,16 @@
      "streamer": "CarryMinati",
      "score": 72,
      "url": "https://www.youtube.com/shorts/lyYF01ib6kI",
-     "views": null,
-     "likes": null,
-     "comments": null,
-     "history": [],
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "history": [
+      [
+       "2026-12-03T15:15:46Z",
+       0,
+       0
+      ]
+     ],
      "seconds": 27.7,
      "source_url": "https://www.youtube.com/live/irNhWMG560k"
     },
@@ -2944,15 +2960,15 @@
    "stats": {
     "name": "Bean Samjhaye",
     "subscribers": 0,
-    "views": 204,
+    "views": 271,
     "videos": 1,
     "source": "rss"
    },
    "totals": {
     "published": 1,
     "queued": 10,
-    "views": 204,
-    "likes": 910
+    "views": 271,
+    "likes": 4
    },
    "today": {
     "date": "2026-12-03",
@@ -2975,8 +2991,8 @@
      "streamer": null,
      "score": 95,
      "url": "https://www.youtube.com/shorts/ySGq1pEFF00",
-     "views": 204,
-     "likes": 910,
+     "views": 271,
+     "likes": 4,
      "comments": 0,
      "history": [
       [
@@ -2988,6 +3004,11 @@
        "2026-12-03T15:00:19Z",
        1,
        910
+      ],
+      [
+       "2026-12-03T15:15:46Z",
+       214,
+       3
       ]
      ],
      "seconds": 57.3,
