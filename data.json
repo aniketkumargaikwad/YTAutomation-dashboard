@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-03T22:15:45Z",
- "stats_updated_at": "2026-12-03T22:15:45Z",
+ "generated_at": "2026-12-03T23:15:26Z",
+ "stats_updated_at": "2026-12-03T23:15:26Z",
  "budget": {
   "cap": 5,
   "left": 5,
   "next_free": null,
   "api": {
-   "left": 3,
+   "left": 2,
    "cap": 6,
    "resets": "2026-12-04T08:00:00Z",
    "channels": [
@@ -37,8 +37,8 @@
    "totals": {
     "published": 14,
     "queued": 0,
-    "views": 303,
-    "likes": 350
+    "views": 305,
+    "likes": 20
    },
    "today": {
     "date": "2026-12-03",
@@ -62,7 +62,7 @@
      "streamer": "Agent00",
      "score": 66.0,
      "url": "https://www.youtube.com/shorts/gGvU2PILXpI",
-     "views": 34,
+     "views": 36,
      "likes": 1,
      "comments": 0,
      "history": [
@@ -149,6 +149,11 @@
       [
        "2026-12-03T17:15:44Z",
        34,
+       1
+      ],
+      [
+       "2026-12-03T23:15:26Z",
+       36,
        1
       ]
      ],
@@ -538,7 +543,7 @@
      "score": 68.0,
      "url": "https://www.youtube.com/shorts/kTq3awrINHA",
      "views": 4,
-     "likes": 332,
+     "likes": 2,
      "comments": 0,
      "history": [
       [
@@ -570,6 +575,11 @@
        "2026-12-03T22:15:45Z",
        4,
        332
+      ],
+      [
+       "2026-12-03T23:15:26Z",
+       4,
+       2
       ]
      ],
      "seconds": 46.62,
@@ -792,8 +802,8 @@
     "source": "rss"
    },
    "totals": {
-    "published": 9,
-    "queued": 2,
+    "published": 10,
+    "queued": 1,
     "views": 4420,
     "likes": 60
    },
@@ -805,6 +815,26 @@
     ]
    },
    "published": [
+    {
+     "title": "zackrawrr Cracks Up as GTA 6 Propeller Takes an Arm 😂",
+     "published_at": "2026-12-03T23:15:26Z",
+     "slot": "2026-12-03@18",
+     "youtube_id": "qN9Yoj56UKA",
+     "thumb": "thumbs/30154585c9db.jpg",
+     "thumb_alt": "https://i.ytimg.com/vi/qN9Yoj56UKA/hqdefault.jpg",
+     "thumb_sm": "thumbs/sm/30154585c9db.jpg",
+     "thumb_text": "WORST VOLUNTEER EVER",
+     "style": "hookcard",
+     "streamer": "zackrawrr",
+     "score": 71.0,
+     "url": "https://www.youtube.com/shorts/qN9Yoj56UKA",
+     "views": null,
+     "likes": null,
+     "comments": null,
+     "history": [],
+     "seconds": 31.5,
+     "source_url": "https://www.twitch.tv/videos/2943501971"
+    },
     {
      "title": "zackrawrr Loses It Over the GTA 6 7-Day Download Guy 😂",
      "published_at": "2026-12-03T00:15:32Z",
@@ -1427,43 +1457,6 @@
    ],
    "queue": [
     {
-     "id": "30154585c9db",
-     "title": "zackrawrr Cracks Up as GTA 6 Propeller Takes an Arm 😂",
-     "streamer": "zackrawrr",
-     "style": "hookcard",
-     "thumb_sm": "thumbs/sm/30154585c9db.jpg",
-     "score": 71.0,
-     "seconds": 31.5,
-     "eta": "2026-12-03T23:00:00Z",
-     "thumb": "thumbs/30154585c9db.jpg",
-     "thumb_text": "WORST VOLUNTEER EVER",
-     "tags": [
-      "zackrawrr",
-      "gta 6",
-      "gta 6 plane",
-      "gta 6 propeller",
-      "gta 6 funny moments",
-      "gta 6 fails",
-      "streamer reaction",
-      "gta 6 clips",
-      "gta vi",
-      "gta 6 gameplay",
-      "gta 6 shorts",
-      "streamer clips"
-     ],
-     "description": "He asked for one volunteer and the propeller took an arm. Would you have stepped up?\n\n🎮 Streamer: zackrawrr\n📺 Full stream: https://www.twitch.tv/videos/2943501971\n\nClipped with credit. All rights belong to the streamer.\n\n#gta6 #shorts #streamer #gaming #fyp #zackrawrr",
-     "drive_id": "11_7RhcjI62S3v_jgG27ralxOJ3UCyH0G",
-     "review": "approved",
-     "why": "loudest moment around 53:26 (no AI used)",
-     "hook2": "HE ASKED FOR IT",
-     "end_text": "WASTED",
-     "next": false,
-     "created_at": "2026-11-29T15:39:42Z",
-     "source_url": "https://www.twitch.tv/videos/2943501971",
-     "v2": true,
-     "hd": true
-    },
-    {
      "id": "35dec66c0b60",
      "title": "zackrawrr Broke GTA 6 So Hard It Ran Out of Cops 😭",
      "streamer": "zackrawrr",
@@ -1503,7 +1496,6 @@
    ],
    "review": [],
    "slots_waiting": [
-    "2026-12-03T23:00:00Z",
     "2026-12-04T23:00:00Z",
     "2026-12-05T22:00:00Z"
    ]
@@ -2994,7 +2986,7 @@
    "totals": {
     "published": 1,
     "queued": 10,
-    "views": 592,
+    "views": 663,
     "likes": 6
    },
    "today": {
@@ -3018,7 +3010,7 @@
      "streamer": null,
      "score": 95,
      "url": "https://www.youtube.com/shorts/ySGq1pEFF00",
-     "views": 592,
+     "views": 663,
      "likes": 6,
      "comments": 0,
      "history": [
@@ -3060,6 +3052,11 @@
       [
        "2026-12-03T22:15:45Z",
        592,
+       6
+      ],
+      [
+       "2026-12-03T23:15:26Z",
+       663,
        6
       ]
      ],
@@ -3499,13 +3496,13 @@
  },
  "learned": {
   "samples": 39,
-  "overall": 2.256,
+  "overall": 2.257,
   "style": {
    "stack": {
     "n": 14,
-    "mean_log_views": 1.979,
+    "mean_log_views": 1.983,
     "median_views": 4,
-    "weight": 0.758
+    "weight": 0.76
    },
    "fullframe": {
     "n": 14,
@@ -3525,7 +3522,7 @@
     "n": 13,
     "mean_log_views": 1.922,
     "median_views": 5,
-    "weight": 0.716
+    "weight": 0.715
    },
    "CarryMinati": {
     "n": 9,
@@ -3577,8 +3574,8 @@
    },
    "Agent00": {
     "n": 1,
-    "mean_log_views": 3.555,
-    "median_views": 34,
+    "mean_log_views": 3.611,
+    "median_views": 36,
     "weight": 1.0
    }
   },
@@ -3597,15 +3594,15 @@
    },
    "13": {
     "n": 8,
-    "mean_log_views": 1.762,
+    "mean_log_views": 1.769,
     "median_views": 4,
-    "weight": 0.61
+    "weight": 0.614
    },
    "18": {
     "n": 9,
     "mean_log_views": 2.75,
     "median_views": 4,
-    "weight": 1.64
+    "weight": 1.638
    },
    "20": {
     "n": 9,
@@ -3617,7 +3614,7 @@
     "n": 8,
     "mean_log_views": 2.035,
     "median_views": 4,
-    "weight": 0.802
+    "weight": 0.801
    },
    "17": {
     "n": 1,
@@ -3628,6 +3625,19 @@
   }
  },
  "runs": [
+  {
+   "job": "publish",
+   "at": "2026-12-03T23:16:31Z",
+   "status": "ok",
+   "message": "meltdown: zackrawrr Cracks Up as GTA 6 Propeller Takes an Arm 😂 (via own uploader)",
+   "slot": "2026-12-03@18"
+  },
+  {
+   "job": "publish",
+   "at": "2026-12-03T23:15:42Z",
+   "status": "warn",
+   "message": "fivestars: slot 2026-12-03@18 due but nothing queued yet"
+  },
   {
    "job": "publish",
    "at": "2026-12-03T21:17:49Z",
@@ -3991,20 +4001,6 @@
    "status": "ok",
    "message": "winchat: Speed's First GTA 6 Flight Ends in a Rainbow 🌈 (via own uploader)",
    "slot": "2026-11-28@20"
-  },
-  {
-   "job": "publish",
-   "at": "2026-11-29T00:15:52Z",
-   "status": "ok",
-   "message": "meltdown: CYR Photographs a GTA 6 NPC and She Says \"I Know You're Real\" 😳 (via own uploader)",
-   "slot": "2026-11-28@19"
-  },
-  {
-   "job": "publish",
-   "at": "2026-11-28T23:16:28Z",
-   "status": "ok",
-   "message": "fivestars: KaiCenat Loses It When Speed Won't Call His Car 😭 | GTA 6 (via own uploader)",
-   "slot": "2026-11-28@18"
   }
  ],
  "instagram": {
