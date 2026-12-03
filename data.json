@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-03T17:15:44Z",
- "stats_updated_at": "2026-12-03T17:15:44Z",
+ "generated_at": "2026-12-03T18:15:44Z",
+ "stats_updated_at": "2026-12-03T18:15:44Z",
  "budget": {
   "cap": 5,
   "left": 5,
@@ -30,7 +30,7 @@
    "stats": {
     "name": "Five Stars Deep",
     "subscribers": 0,
-    "views": 301,
+    "views": 303,
     "videos": 14,
     "source": "rss"
    },
@@ -38,7 +38,7 @@
     "published": 14,
     "queued": 0,
     "views": 303,
-    "likes": 20
+    "likes": 606
    },
    "today": {
     "date": "2026-12-03",
@@ -487,7 +487,7 @@
      "score": 77,
      "url": "https://www.youtube.com/shorts/qAiOnLxNBNY",
      "views": 2,
-     "likes": 0,
+     "likes": 586,
      "comments": 0,
      "history": [
       [
@@ -509,6 +509,11 @@
        "2026-12-03T03:44:36Z",
        2,
        0
+      ],
+      [
+       "2026-12-03T18:15:44Z",
+       2,
+       586
       ]
      ],
      "seconds": 35.0,
@@ -2970,15 +2975,15 @@
    "stats": {
     "name": "Bean Samjhaye",
     "subscribers": 0,
-    "views": 361,
+    "views": 370,
     "videos": 1,
     "source": "rss"
    },
    "totals": {
     "published": 1,
     "queued": 10,
-    "views": 360,
-    "likes": 4
+    "views": 370,
+    "likes": 6
    },
    "today": {
     "date": "2026-12-03",
@@ -3001,8 +3006,8 @@
      "streamer": null,
      "score": 95,
      "url": "https://www.youtube.com/shorts/ySGq1pEFF00",
-     "views": 360,
-     "likes": 4,
+     "views": 370,
+     "likes": 6,
      "comments": 0,
      "history": [
       [
@@ -3029,6 +3034,11 @@
        "2026-12-03T17:15:44Z",
        360,
        4
+      ],
+      [
+       "2026-12-03T18:15:44Z",
+       370,
+       6
       ]
      ],
      "seconds": 57.3,
@@ -3597,6 +3607,12 @@
  "runs": [
   {
    "job": "publish",
+   "at": "2026-12-03T18:16:35Z",
+   "status": "warn",
+   "message": "fivestars: slot 2026-12-03@13 due but nothing queued yet"
+  },
+  {
+   "job": "publish",
    "at": "2026-12-03T15:01:40Z",
    "status": "ok",
    "message": "hindi: Someone Said GTA 6 Is Bad… Carry Replied 😤 (via own uploader)",
@@ -3966,12 +3982,6 @@
    "status": "ok",
    "message": "fivestars: Fanum Gets FRIED at the Tanning Booth, GTA 6 Style 💀 (via own uploader)",
    "slot": "2026-11-28@13"
-  },
-  {
-   "job": "review",
-   "at": "2026-11-28T16:57:47Z",
-   "status": "ok",
-   "message": "1 change(s): reject fivestars: Fanum's Fart Story Ruins a White Rug in GTA 6 💀"
   }
  ],
  "instagram": {
