@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-03T21:15:49Z",
- "stats_updated_at": "2026-12-03T21:15:49Z",
+ "generated_at": "2026-12-03T22:15:45Z",
+ "stats_updated_at": "2026-12-03T22:15:45Z",
  "budget": {
   "cap": 5,
   "left": 5,
@@ -38,7 +38,7 @@
     "published": 14,
     "queued": 0,
     "views": 303,
-    "likes": 20
+    "likes": 350
    },
    "today": {
     "date": "2026-12-03",
@@ -538,7 +538,7 @@
      "score": 68.0,
      "url": "https://www.youtube.com/shorts/kTq3awrINHA",
      "views": 4,
-     "likes": 2,
+     "likes": 332,
      "comments": 0,
      "history": [
       [
@@ -565,6 +565,11 @@
        "2026-11-25T12:16:50Z",
        4,
        2
+      ],
+      [
+       "2026-12-03T22:15:45Z",
+       4,
+       332
       ]
      ],
      "seconds": 46.62,
@@ -782,7 +787,7 @@
    "stats": {
     "name": "Meltdown On Stream",
     "subscribers": 2,
-    "views": 4419,
+    "views": 4417,
     "videos": 9,
     "source": "rss"
    },
@@ -2438,7 +2443,7 @@
     "name": "Bean Explains",
     "subscribers": 0,
     "views": 0,
-    "videos": 0,
+    "videos": 1,
     "source": "rss"
    },
    "totals": {
@@ -2468,10 +2473,16 @@
      "streamer": null,
      "score": 95,
      "url": "https://www.youtube.com/shorts/-5x3YvhGChs",
-     "views": null,
-     "likes": null,
-     "comments": null,
-     "history": [],
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "history": [
+      [
+       "2026-12-03T22:15:45Z",
+       0,
+       0
+      ]
+     ],
      "seconds": 48.3,
      "source_url": null
     }
@@ -2976,14 +2987,14 @@
    "stats": {
     "name": "Bean Samjhaye",
     "subscribers": 0,
-    "views": 370,
+    "views": 580,
     "videos": 1,
     "source": "rss"
    },
    "totals": {
     "published": 1,
     "queued": 10,
-    "views": 580,
+    "views": 592,
     "likes": 6
    },
    "today": {
@@ -3007,7 +3018,7 @@
      "streamer": null,
      "score": 95,
      "url": "https://www.youtube.com/shorts/ySGq1pEFF00",
-     "views": 580,
+     "views": 592,
      "likes": 6,
      "comments": 0,
      "history": [
@@ -3044,6 +3055,11 @@
       [
        "2026-12-03T21:15:49Z",
        509,
+       6
+      ],
+      [
+       "2026-12-03T22:15:45Z",
+       592,
        6
       ]
      ],
