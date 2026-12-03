@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-03T13:15:33Z",
- "stats_updated_at": "2026-12-03T13:15:33Z",
+ "generated_at": "2026-12-03T14:15:33Z",
+ "stats_updated_at": "2026-12-03T14:15:33Z",
  "budget": {
   "cap": 5,
   "left": 5,
@@ -30,7 +30,7 @@
    "stats": {
     "name": "Five Stars Deep",
     "subscribers": 0,
-    "views": 300,
+    "views": 301,
     "videos": 14,
     "source": "rss"
    },
@@ -1874,8 +1874,8 @@
    "review": [],
    "slots_waiting": [
     "2026-12-04T00:00:00Z",
-    "2026-12-05T00:00:00Z",
-    "2026-12-06T00:00:00Z"
+    "2026-12-05T01:00:00Z",
+    "2026-12-06T01:00:00Z"
    ]
   },
   "hindi": {
@@ -1900,7 +1900,7 @@
     "date": "2026-12-03",
     "count": 1,
     "slots": [
-     19
+     20
     ]
    },
    "published": [
@@ -2268,7 +2268,7 @@
      "thumb_sm": "thumbs/sm/823a74559558.jpg",
      "score": 72,
      "seconds": 27.7,
-     "eta": "2026-12-03T13:30:00Z",
+     "eta": "2026-12-03T14:30:00Z",
      "thumb": "thumbs/823a74559558.jpg",
      "thumb_text": "GTA 6 IS BAD?",
      "tags": [
@@ -2306,7 +2306,7 @@
      "thumb_sm": "thumbs/sm/5700a3b84b22.jpg",
      "score": 66,
      "seconds": 20.8,
-     "eta": "2026-12-04T13:30:00Z",
+     "eta": "2026-12-04T14:30:00Z",
      "thumb": "thumbs/5700a3b84b22.jpg",
      "thumb_text": "PURE NOSTALGIA",
      "tags": [
@@ -2344,7 +2344,7 @@
      "thumb_sm": "thumbs/sm/6d4ae3dfbc98.jpg",
      "score": 64,
      "seconds": 25.5,
-     "eta": "2026-12-05T13:30:00Z",
+     "eta": "2026-12-05T14:30:00Z",
      "thumb": "thumbs/6d4ae3dfbc98.jpg",
      "thumb_text": "HIS FIRST DRIVE?!",
      "tags": [
@@ -2377,9 +2377,9 @@
    ],
    "review": [],
    "slots_waiting": [
-    "2026-12-03T13:30:00Z",
-    "2026-12-04T13:30:00Z",
-    "2026-12-05T13:30:00Z"
+    "2026-12-03T14:30:00Z",
+    "2026-12-04T14:30:00Z",
+    "2026-12-05T14:30:00Z"
    ]
   },
   "beanexplains": {
@@ -2954,7 +2954,7 @@
     "name": "Bean Samjhaye",
     "subscribers": 0,
     "views": 0,
-    "videos": 0,
+    "videos": 1,
     "source": "rss"
    },
    "totals": {
@@ -2984,10 +2984,16 @@
      "streamer": null,
      "score": 95,
      "url": "https://www.youtube.com/shorts/ySGq1pEFF00",
-     "views": null,
-     "likes": null,
-     "comments": null,
-     "history": [],
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "history": [
+      [
+       "2026-12-03T14:15:33Z",
+       0,
+       0
+      ]
+     ],
      "seconds": 57.3,
      "source_url": null
     }
@@ -3422,20 +3428,20 @@
   }
  },
  "learned": {
-  "samples": 38,
-  "overall": 2.313,
+  "samples": 39,
+  "overall": 2.253,
   "style": {
    "stack": {
     "n": 14,
     "mean_log_views": 1.973,
     "median_views": 4,
-    "weight": 0.712
+    "weight": 0.755
    },
    "fullframe": {
-    "n": 13,
-    "mean_log_views": 1.65,
+    "n": 14,
+    "mean_log_views": 1.532,
     "median_views": 4,
-    "weight": 0.516
+    "weight": 0.5
    },
    "hookcard": {
     "n": 11,
@@ -3449,13 +3455,13 @@
     "n": 13,
     "mean_log_views": 1.922,
     "median_views": 5,
-    "weight": 0.676
+    "weight": 0.718
    },
    "CarryMinati": {
-    "n": 8,
-    "mean_log_views": 1.641,
+    "n": 9,
+    "mean_log_views": 1.459,
     "median_views": 4,
-    "weight": 0.511
+    "weight": 0.5
    },
    "zackrawrr": {
     "n": 2,
@@ -3523,25 +3529,25 @@
     "n": 8,
     "mean_log_views": 1.751,
     "median_views": 4,
-    "weight": 0.57
+    "weight": 0.605
    },
    "18": {
     "n": 9,
     "mean_log_views": 2.75,
     "median_views": 4,
-    "weight": 1.549
+    "weight": 1.644
    },
    "20": {
     "n": 9,
     "mean_log_views": 1.581,
     "median_views": 4,
-    "weight": 0.5
+    "weight": 0.51
    },
    "19": {
-    "n": 7,
-    "mean_log_views": 2.326,
-    "median_views": 5,
-    "weight": 1.014
+    "n": 8,
+    "mean_log_views": 2.035,
+    "median_views": 4,
+    "weight": 0.804
    },
    "17": {
     "n": 1,
