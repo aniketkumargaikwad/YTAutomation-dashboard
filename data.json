@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-03T03:44:36Z",
- "stats_updated_at": "2026-12-03T03:44:36Z",
+ "generated_at": "2026-12-03T04:15:36Z",
+ "stats_updated_at": "2026-12-03T04:15:36Z",
  "budget": {
   "cap": 5,
   "left": 5,
@@ -736,8 +736,8 @@
    "stats": {
     "name": "Meltdown On Stream",
     "subscribers": 2,
-    "views": 4419,
-    "videos": 9,
+    "views": 4417,
+    "videos": 8,
     "source": "rss"
    },
    "totals": {
@@ -3470,6 +3470,12 @@
  "runs": [
   {
    "job": "studio",
+   "at": "2026-12-03T03:47:02Z",
+   "status": "ok",
+   "message": "queued 0 studio Short(s), 21 Instagram Reel(s): "
+  },
+  {
+   "job": "studio",
    "at": "2026-12-03T03:44:03Z",
    "status": "ok",
    "message": "queued 21 studio Short(s): beanexplains:ballast, beanexplains:dancingplague, beanexplains:elevator, beanexplains:emuwar, beanexplains:japantrain, beanexplains:panama, beanexplains:pilotmeals, beanexplains:pinlock, beanexplains:planewindows, beanexplains:taipei101, beanexplains:yamaguchi, beansamjhaye:ballast_hi, beansamjhaye:"
@@ -3837,12 +3843,6 @@
    "at": "2026-11-28T16:56:42Z",
    "status": "ok",
    "message": "1 change(s): approve fivestars: Fanum Gets FRIED at the Tanning Booth, GTA 6 Style 💀"
-  },
-  {
-   "job": "review",
-   "at": "2026-11-28T16:56:33Z",
-   "status": "ok",
-   "message": "1 change(s): reject fivestars: Fanum Calls This the WORST GTA 6 Mission Ever 😤"
   }
  ],
  "instagram": {
@@ -3862,12 +3862,156 @@
     "followers_history": [],
     "totals": {
      "published": 0,
-     "queued": 0,
+     "queued": 11,
      "views": 0,
      "likes": 0
     },
     "published": [],
-    "queue": [],
+    "queue": [
+     {
+      "id": "0df3b4a6e44c",
+      "title": "Australia declared war on birds… and LOST",
+      "caption": "The Great Emu War of 1932 is real. 10,000 bullets vs 20,000 emus. Guess who won 🪶 Tag someone who'd lose to an emu.\n\nFollow @beanexplains for one weird true story every day.\n\n#reels #didyouknow #explained #learnoninstagram #history #emuwar #australia #weirdhistory",
+      "episode": "emuwar",
+      "thumb": "thumbs/336c931644f4.jpg",
+      "thumb_sm": "thumbs/sm/336c931644f4.jpg",
+      "seconds": 48.3,
+      "score": 95,
+      "drive_id": null,
+      "eta": null,
+      "processing": false
+     },
+     {
+      "id": "a81db1a52418",
+      "title": "If your elevator cable snaps, you WON'T fall",
+      "caption": "Elisha Otis proved it in 1854 by cutting his own rope in front of a crowd 😳 Tag someone who takes the stairs.\n\nFollow @beanexplains for one weird true story every day.\n\n#reels #didyouknow #explained #learnoninstagram #engineering #elevator #howitworks #3danimation #science",
+      "episode": "elevator",
+      "thumb": "thumbs/687914f75379.jpg",
+      "thumb_sm": "thumbs/sm/687914f75379.jpg",
+      "seconds": 50.0,
+      "score": 94,
+      "drive_id": null,
+      "eta": null,
+      "processing": false
+     },
+     {
+      "id": "862a8a61311f",
+      "title": "Pilots are never supposed to eat the same meal. Here's why",
+      "caption": "One omelette in 1975 changed airline rules forever ✈️🍳 Send this to someone who always orders the chicken.\n\nFollow @beanexplains for one weird true story every day.\n\n#reels #didyouknow #explained #learnoninstagram #aviation #pilot #history #travel",
+      "episode": "pilotmeals",
+      "thumb": "thumbs/054c4602f09e.jpg",
+      "thumb_sm": "thumbs/sm/054c4602f09e.jpg",
+      "seconds": 45.9,
+      "score": 93,
+      "drive_id": null,
+      "eta": null,
+      "processing": false
+     },
+     {
+      "id": "7e610d807d07",
+      "title": "Plane windows were square… until planes fell out of the sky",
+      "caption": "The de Havilland Comet disasters of 1954 are why every plane window is round ✈️ Never looking at that tiny hole the same way.\n\nFollow @beanexplains for one weird true story every day.\n\n#reels #didyouknow #explained #learnoninstagram #aviation #engineering #planes #howitworks #3danimation",
+      "episode": "planewindows",
+      "thumb": "thumbs/ab6fecc983db.jpg",
+      "thumb_sm": "thumbs/sm/ab6fecc983db.jpg",
+      "seconds": 52.0,
+      "score": 92,
+      "drive_id": null,
+      "eta": null,
+      "processing": false
+     },
+     {
+      "id": "2bf0d7f4f66b",
+      "title": "Japan apologized because a train left 20 SECONDS early",
+      "caption": "Tsukuba Express, Nov 2017 🚄 20 seconds early = national apology. Meanwhile my train... Send this to your late friend.\n\nFollow @beanexplains for one weird true story every day.\n\n#reels #didyouknow #explained #learnoninstagram #japan #japantravel #train #culture",
+      "episode": "japantrain",
+      "thumb": "thumbs/84edb2dfa7bb.jpg",
+      "thumb_sm": "thumbs/sm/84edb2dfa7bb.jpg",
+      "seconds": 45.0,
+      "score": 91,
+      "drive_id": null,
+      "eta": null,
+      "processing": false
+     },
+     {
+      "id": "31c700482cad",
+      "title": "Ships climb a 26 m mountain of water to cross Panama",
+      "caption": "The Panama Canal lifts ships 26 metres using only gravity 🚢 No pumps. Just a lake and a staircase of water.\n\nFollow @beanexplains for one weird true story every day.\n\n#reels #didyouknow #explained #learnoninstagram #engineering #panamacanal #ships #howitworks #3danimation",
+      "episode": "panama",
+      "thumb": "thumbs/dc724dbcfadd.jpg",
+      "thumb_sm": "thumbs/sm/dc724dbcfadd.jpg",
+      "seconds": 56.1,
+      "score": 90,
+      "drive_id": null,
+      "eta": null,
+      "processing": false
+     },
+     {
+      "id": "acd6194c9c0f",
+      "title": "In 1518, hundreds of people couldn't stop dancing",
+      "caption": "The Dancing Plague of 1518 is real history 💃 The doctors' cure? More dancing. Tag the friend who'd be first on the street.\n\nFollow @beanexplains for one weird true story every day.\n\n#reels #didyouknow #explained #learnoninstagram #history #weirdhistory #dancingplague #mystery",
+      "episode": "dancingplague",
+      "thumb": "thumbs/dc308ae2705b.jpg",
+      "thumb_sm": "thumbs/sm/dc308ae2705b.jpg",
+      "seconds": 43.9,
+      "score": 89,
+      "drive_id": null,
+      "eta": null,
+      "processing": false
+     },
+     {
+      "id": "df2910f67855",
+      "title": "Your key is a password made of metal",
+      "caption": "How a pin tumbler lock actually works 🔑 Less than a millimetre is the difference between open and locked.\n\nFollow @beanexplains for one weird true story every day.\n\n#reels #didyouknow #explained #learnoninstagram #howitworks #engineering #lock #3danimation #science",
+      "episode": "pinlock",
+      "thumb": "thumbs/f9f698a66e6d.jpg",
+      "thumb_sm": "thumbs/sm/f9f698a66e6d.jpg",
+      "seconds": 48.6,
+      "score": 88,
+      "drive_id": null,
+      "eta": null,
+      "processing": false
+     },
+     {
+      "id": "4ebefce227d3",
+      "title": "He survived Hiroshima… then took a train to Nagasaki",
+      "caption": "Tsutomu Yamaguchi, the only officially recognized survivor of both atomic bombings. He lived to 93. 🕊️\n\nFollow @beanexplains for one weird true story every day.\n\n#reels #didyouknow #explained #learnoninstagram #history #ww2 #japan #survivor #truestory",
+      "episode": "yamaguchi",
+      "thumb": "thumbs/61d26bfa8f58.jpg",
+      "thumb_sm": "thumbs/sm/61d26bfa8f58.jpg",
+      "seconds": 53.7,
+      "score": 87,
+      "drive_id": null,
+      "eta": null,
+      "processing": false
+     },
+     {
+      "id": "6707d1606e63",
+      "title": "The stones under train tracks stop derailments",
+      "caption": "Ballast: the most underrated engineering on Earth 🚆 Sharp stones lock together, pebbles roll like marbles.\n\nFollow @beanexplains for one weird true story every day.\n\n#reels #didyouknow #explained #learnoninstagram #engineering #trains #railway #howitworks #3danimation",
+      "episode": "ballast",
+      "thumb": "thumbs/ef0f87e609e1.jpg",
+      "thumb_sm": "thumbs/sm/ef0f87e609e1.jpg",
+      "seconds": 51.5,
+      "score": 86,
+      "drive_id": null,
+      "eta": null,
+      "processing": false
+     },
+     {
+      "id": "35510261f80b",
+      "title": "This 660-ton ball saves a skyscraper",
+      "caption": "Taipei 101 hangs a 660-ton steel ball near its top to fight typhoons 🌪️ Would you stand next to it?\n\nFollow @beanexplains for one weird true story every day.\n\n#reels #didyouknow #explained #learnoninstagram #engineering #taipei101 #howitsmade #architecture #3danimation",
+      "episode": "taipei101",
+      "thumb": "thumbs/c5836733aa35.jpg",
+      "thumb_sm": "thumbs/sm/c5836733aa35.jpg",
+      "seconds": 54.9,
+      "score": 85,
+      "drive_id": null,
+      "eta": null,
+      "processing": false
+     }
+    ],
     "held": [],
     "slots": [
      12
@@ -3889,12 +4033,143 @@
     "followers_history": [],
     "totals": {
      "published": 0,
-     "queued": 0,
+     "queued": 10,
      "views": 0,
      "likes": 0
     },
     "published": [],
-    "queue": [],
+    "queue": [
+     {
+      "id": "bdf387449150",
+      "title": "ऑस्ट्रेलिया ने पक्षियों से जंग लड़ी… और हार गया 😳",
+      "caption": "1932 का Great Emu War सच में हुआ था। 10,000 गोलियां vs 20,000 एमू। जीता कौन? 🪶\n\nरोज़ एक नया अजीब सच: @beansamjhaye को फ़ॉलो करें।\n\n#reels #hindifacts #factsinhindi #reelsindia #history #emuwar #हिंदी #facts",
+      "episode": "emuwar_hi",
+      "thumb": "thumbs/49e551097e23.jpg",
+      "thumb_sm": "thumbs/sm/49e551097e23.jpg",
+      "seconds": 57.3,
+      "score": 95,
+      "drive_id": null,
+      "eta": null,
+      "processing": false
+     },
+     {
+      "id": "06464cea27ef",
+      "title": "लिफ्ट की केबल टूटे, फिर भी तुम नहीं गिरोगे 😳",
+      "caption": "1854 में ओटिस ने भीड़ के सामने अपनी ही रस्सी कटवा दी थी।\n\nरोज़ एक नया अजीब सच: @beansamjhaye को फ़ॉलो करें।\n\n#reels #hindifacts #factsinhindi #reelsindia #engineering #howitworks #हिंदी #facts",
+      "episode": "elevator_hi",
+      "thumb": "thumbs/08bf46e9f7e0.jpg",
+      "thumb_sm": "thumbs/sm/08bf46e9f7e0.jpg",
+      "seconds": 62.6,
+      "score": 94,
+      "drive_id": null,
+      "eta": null,
+      "processing": false
+     },
+     {
+      "id": "140000c37493",
+      "title": "पायलट कभी एक जैसा खाना नहीं खाते। वजह जानकर हैरान हो जाओगे ✈️",
+      "caption": "1975 के एक ऑमलेट ने एयरलाइंस का नियम बदल दिया 🍳\n\nरोज़ एक नया अजीब सच: @beansamjhaye को फ़ॉलो करें।\n\n#reels #hindifacts #factsinhindi #reelsindia #aviation #pilot #हिंदी #facts",
+      "episode": "pilotmeals_hi",
+      "thumb": "thumbs/c597fda183e4.jpg",
+      "thumb_sm": "thumbs/sm/c597fda183e4.jpg",
+      "seconds": 56.9,
+      "score": 93,
+      "drive_id": null,
+      "eta": null,
+      "processing": false
+     },
+     {
+      "id": "1deabe2a7ea1",
+      "title": "प्लेन की खिड़कियां पहले चौकोर थीं… फिर प्लेन टूटने लगे ✈️",
+      "caption": "1954 के कॉमेट हादसों की वजह से आज हर खिड़की गोल है।\n\nरोज़ एक नया अजीब सच: @beansamjhaye को फ़ॉलो करें।\n\n#reels #hindifacts #factsinhindi #reelsindia #aviation #engineering #हिंदी #facts",
+      "episode": "planewindows_hi",
+      "thumb": "thumbs/ed5ce3084bcf.jpg",
+      "thumb_sm": "thumbs/sm/ed5ce3084bcf.jpg",
+      "seconds": 57.2,
+      "score": 92,
+      "drive_id": null,
+      "eta": null,
+      "processing": false
+     },
+     {
+      "id": "39e00fbb311b",
+      "title": "जापान में ट्रेन सिर्फ़ 20 सेकंड पहले निकली… और कंपनी ने माफ़ी मांगी 🚄",
+      "caption": "और हमारी ट्रेन? 😅 इस दोस्त को भेजो जो हमेशा लेट होता है।\n\nरोज़ एक नया अजीब सच: @beansamjhaye को फ़ॉलो करें।\n\n#reels #hindifacts #factsinhindi #reelsindia #japan #train #हिंदी #facts",
+      "episode": "japantrain_hi",
+      "thumb": "thumbs/ee3da7b6aa99.jpg",
+      "thumb_sm": "thumbs/sm/ee3da7b6aa99.jpg",
+      "seconds": 53.3,
+      "score": 91,
+      "drive_id": null,
+      "eta": null,
+      "processing": false
+     },
+     {
+      "id": "32849373f750",
+      "title": "पनामा में जहाज़ 26 मीटर ऊंचा पानी का पहाड़ चढ़ते हैं 🚢",
+      "caption": "कोई पंप नहीं, सिर्फ़ गुरुत्वाकर्षण।\n\nरोज़ एक नया अजीब सच: @beansamjhaye को फ़ॉलो करें।\n\n#reels #hindifacts #factsinhindi #reelsindia #engineering #panamacanal #हिंदी #facts",
+      "episode": "panama_hi",
+      "thumb": "thumbs/dcafb19319ca.jpg",
+      "thumb_sm": "thumbs/sm/dcafb19319ca.jpg",
+      "seconds": 68.0,
+      "score": 90,
+      "drive_id": null,
+      "eta": null,
+      "processing": false
+     },
+     {
+      "id": "b6d886f0501a",
+      "title": "1518 में सैकड़ों लोग नाचना बंद नहीं कर पाए 💃",
+      "caption": "डॉक्टरों का इलाज? और नाचो! इतिहास की सबसे अजीब घटना।\n\nरोज़ एक नया अजीब सच: @beansamjhaye को फ़ॉलो करें।\n\n#reels #hindifacts #factsinhindi #reelsindia #history #mystery #हिंदी #facts",
+      "episode": "dancingplague_hi",
+      "thumb": "thumbs/63915d5134dd.jpg",
+      "thumb_sm": "thumbs/sm/63915d5134dd.jpg",
+      "seconds": 52.9,
+      "score": 89,
+      "drive_id": null,
+      "eta": null,
+      "processing": false
+     },
+     {
+      "id": "04584abe52de",
+      "title": "तुम्हारी चाबी असल में धातु का पासवर्ड है 🔑",
+      "caption": "पिन टंबलर लॉक कैसे काम करता है, 1 मिलीमीटर का खेल।\n\nरोज़ एक नया अजीब सच: @beansamjhaye को फ़ॉलो करें।\n\n#reels #hindifacts #factsinhindi #reelsindia #howitworks #engineering #हिंदी #facts",
+      "episode": "pinlock_hi",
+      "thumb": "thumbs/810d3f2e4366.jpg",
+      "thumb_sm": "thumbs/sm/810d3f2e4366.jpg",
+      "seconds": 61.3,
+      "score": 88,
+      "drive_id": null,
+      "eta": null,
+      "processing": false
+     },
+     {
+      "id": "bd0a0a39409f",
+      "title": "हिरोशिमा से बचे… फिर ट्रेन पकड़कर नागासाकी गए",
+      "caption": "त्सुतोमु यामागुची, दोनों परमाणु हमलों से बचने वाले इकलौते आधिकारिक इंसान। 93 साल जिए। 🕊️\n\nरोज़ एक नया अजीब सच: @beansamjhaye को फ़ॉलो करें।\n\n#reels #hindifacts #factsinhindi #reelsindia #history #ww2 #हिंदी #facts",
+      "episode": "yamaguchi_hi",
+      "thumb": "thumbs/01f0bc5bac07.jpg",
+      "thumb_sm": "thumbs/sm/01f0bc5bac07.jpg",
+      "seconds": 63.9,
+      "score": 87,
+      "drive_id": null,
+      "eta": null,
+      "processing": false
+     },
+     {
+      "id": "bb686b5b3c1f",
+      "title": "रेल की पटरी के नीचे ये पत्थर ट्रेन को उतरने से बचाते हैं 🚆",
+      "caption": "बैलास्ट: सबसे कम आंकी गई इंजीनियरिंग।\n\nरोज़ एक नया अजीब सच: @beansamjhaye को फ़ॉलो करें।\n\n#reels #hindifacts #factsinhindi #reelsindia #engineering #indianrailways #हिंदी #facts",
+      "episode": "ballast_hi",
+      "thumb": "thumbs/85614214dff5.jpg",
+      "thumb_sm": "thumbs/sm/85614214dff5.jpg",
+      "seconds": 64.4,
+      "score": 86,
+      "drive_id": null,
+      "eta": null,
+      "processing": false
+     }
+    ],
     "held": [],
     "slots": [
      19
