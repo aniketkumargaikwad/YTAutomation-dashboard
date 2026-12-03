@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-02T23:15:51Z",
- "stats_updated_at": "2026-12-02T23:15:51Z",
+ "generated_at": "2026-12-03T00:15:32Z",
+ "stats_updated_at": "2026-12-03T00:15:32Z",
  "budget": {
   "cap": 5,
   "left": 5,
   "next_free": null,
   "api": {
-   "left": 5,
+   "left": 4,
    "cap": 6,
    "resets": "2026-12-03T08:00:00Z",
    "channels": [
@@ -37,8 +37,8 @@
    "totals": {
     "published": 14,
     "queued": 0,
-    "views": 296,
-    "likes": 818
+    "views": 297,
+    "likes": 20
    },
    "today": {
     "date": "2026-12-02",
@@ -62,7 +62,7 @@
      "streamer": "Agent00",
      "score": 66.0,
      "url": "https://www.youtube.com/shorts/gGvU2PILXpI",
-     "views": 27,
+     "views": 28,
      "likes": 1,
      "comments": 0,
      "history": [
@@ -124,6 +124,11 @@
       [
        "2026-12-02T20:15:28Z",
        27,
+       1
+      ],
+      [
+       "2026-12-03T00:15:32Z",
+       28,
        1
       ]
      ],
@@ -360,7 +365,7 @@
      "score": 66.0,
      "url": "https://www.youtube.com/shorts/tDI-ZrDlpJA",
      "views": 4,
-     "likes": 798,
+     "likes": 0,
      "comments": 0,
      "history": [
       [
@@ -382,6 +387,11 @@
        "2026-12-02T23:15:51Z",
        4,
        798
+      ],
+      [
+       "2026-12-03T00:15:32Z",
+       4,
+       0
       ]
      ],
      "seconds": 32.5,
@@ -717,8 +727,8 @@
     "source": "rss"
    },
    "totals": {
-    "published": 8,
-    "queued": 3,
+    "published": 9,
+    "queued": 2,
     "views": 4420,
     "likes": 60
    },
@@ -730,6 +740,26 @@
     ]
    },
    "published": [
+    {
+     "title": "zackrawrr Loses It Over the GTA 6 7-Day Download Guy 😂",
+     "published_at": "2026-12-03T00:15:32Z",
+     "slot": "2026-12-02@19",
+     "youtube_id": "T7mdf719MzA",
+     "thumb": "thumbs/c7ce49491e31.jpg",
+     "thumb_alt": "https://i.ytimg.com/vi/T7mdf719MzA/hqdefault.jpg",
+     "thumb_sm": "thumbs/sm/c7ce49491e31.jpg",
+     "thumb_text": "SEVEN DAYS?!",
+     "style": "hookcard",
+     "streamer": "zackrawrr",
+     "score": 75.0,
+     "url": "https://www.youtube.com/shorts/T7mdf719MzA",
+     "views": null,
+     "likes": null,
+     "comments": null,
+     "history": [],
+     "seconds": 32.0,
+     "source_url": "https://www.twitch.tv/videos/2943501971"
+    },
     {
      "title": "zackrawrr Can't Stop Laughing at This GTA 6 Scene 😭",
      "published_at": "2026-12-01T23:15:40Z",
@@ -1296,44 +1326,6 @@
    ],
    "queue": [
     {
-     "id": "c7ce49491e31",
-     "title": "zackrawrr Loses It Over the GTA 6 7-Day Download Guy 😂",
-     "streamer": "zackrawrr",
-     "style": "hookcard",
-     "thumb_sm": "thumbs/sm/c7ce49491e31.jpg",
-     "score": 75.0,
-     "seconds": 32.0,
-     "eta": "2026-12-03T00:00:00Z",
-     "thumb": "thumbs/c7ce49491e31.jpg",
-     "thumb_text": "SEVEN DAYS?!",
-     "tags": [
-      "zackrawrr",
-      "gta 6",
-      "gta 6 download",
-      "gta 6 download time",
-      "gta 6 funny",
-      "streamer reaction",
-      "gta 6 memes",
-      "gta 6 clips",
-      "gta vi",
-      "gta 6 gameplay",
-      "gta 6 funny moments",
-      "gta 6 shorts",
-      "streamer clips"
-     ],
-     "description": "Someone waited a full week for GTA 6 to download and zackrawrr can't handle it. Would you?\n\n🎮 Streamer: zackrawrr\n📺 Full stream: https://www.twitch.tv/videos/2943501971\n\nClipped with credit. All rights belong to the streamer.\n\n#gta6 #shorts #streamer #gaming #fyp #zackrawrr",
-     "drive_id": "1lNlWhteQ0cvU3QRzVroNBOuGbt0mDN4X",
-     "review": "approved",
-     "why": "loudest moment around 57:15 (no AI used)",
-     "hook2": "IT GETS WORSE",
-     "end_text": "NO WAY",
-     "next": false,
-     "created_at": "2026-11-29T15:34:50Z",
-     "source_url": "https://www.twitch.tv/videos/2943501971",
-     "v2": true,
-     "hd": true
-    },
-    {
      "id": "30154585c9db",
      "title": "zackrawrr Cracks Up as GTA 6 Propeller Takes an Arm 😂",
      "streamer": "zackrawrr",
@@ -1410,7 +1402,6 @@
    ],
    "review": [],
    "slots_waiting": [
-    "2026-12-03T00:00:00Z",
     "2026-12-03T23:00:00Z",
     "2026-12-04T23:00:00Z"
    ]
@@ -1431,7 +1422,7 @@
     "published": 8,
     "queued": 1,
     "views": 35,
-    "likes": 9
+    "likes": 589
    },
    "today": {
     "date": "2026-12-02",
@@ -1573,7 +1564,7 @@
      "score": 76,
      "url": "https://www.youtube.com/shorts/pwlp6sEIePQ",
      "views": 3,
-     "likes": 1,
+     "likes": 581,
      "comments": 0,
      "history": [
       [
@@ -1600,6 +1591,11 @@
        "2026-12-02T19:15:33Z",
        3,
        1
+      ],
+      [
+       "2026-12-03T00:15:32Z",
+       3,
+       581
       ]
      ],
      "seconds": 33.4,
@@ -2394,13 +2390,13 @@
  },
  "learned": {
   "samples": 38,
-  "overall": 2.309,
+  "overall": 2.31,
   "style": {
    "stack": {
     "n": 14,
-    "mean_log_views": 1.963,
+    "mean_log_views": 1.966,
     "median_views": 4,
-    "weight": 0.708
+    "weight": 0.709
    },
    "fullframe": {
     "n": 13,
@@ -2420,13 +2416,13 @@
     "n": 13,
     "mean_log_views": 1.922,
     "median_views": 5,
-    "weight": 0.679
+    "weight": 0.678
    },
    "CarryMinati": {
     "n": 8,
     "mean_log_views": 1.641,
     "median_views": 4,
-    "weight": 0.513
+    "weight": 0.512
    },
    "zackrawrr": {
     "n": 2,
@@ -2472,8 +2468,8 @@
    },
    "Agent00": {
     "n": 1,
-    "mean_log_views": 3.332,
-    "median_views": 27,
+    "mean_log_views": 3.367,
+    "median_views": 28,
     "weight": 1.0
    }
   },
@@ -2492,15 +2488,15 @@
    },
    "13": {
     "n": 8,
-    "mean_log_views": 1.734,
+    "mean_log_views": 1.738,
     "median_views": 4,
-    "weight": 0.563
+    "weight": 0.565
    },
    "18": {
     "n": 9,
     "mean_log_views": 2.75,
     "median_views": 4,
-    "weight": 1.555
+    "weight": 1.553
    },
    "20": {
     "n": 9,
@@ -2512,7 +2508,7 @@
     "n": 7,
     "mean_log_views": 2.326,
     "median_views": 5,
-    "weight": 1.017
+    "weight": 1.016
    },
    "17": {
     "n": 1,
@@ -2523,6 +2519,19 @@
   }
  },
  "runs": [
+  {
+   "job": "publish",
+   "at": "2026-12-03T00:16:37Z",
+   "status": "warn",
+   "message": "winchat: slot 2026-12-02@19 due but nothing queued yet"
+  },
+  {
+   "job": "publish",
+   "at": "2026-12-03T00:16:37Z",
+   "status": "ok",
+   "message": "meltdown: zackrawrr Loses It Over the GTA 6 7-Day Download Guy 😂 (via own uploader)",
+   "slot": "2026-12-02@19"
+  },
   {
    "job": "publish",
    "at": "2026-12-02T23:16:44Z",
@@ -2756,19 +2765,6 @@
    "at": "2026-11-30T23:15:36Z",
    "status": "warn",
    "message": "fivestars: slot 2026-11-30@18 skipped: no approved Shorts (8 waiting for your review on the dashboard)"
-  },
-  {
-   "job": "publish",
-   "at": "2026-11-30T18:16:44Z",
-   "status": "warn",
-   "message": "fivestars: slot 2026-11-30@13 skipped: no approved Shorts (8 waiting for your review on the dashboard)"
-  },
-  {
-   "job": "publish",
-   "at": "2026-11-30T14:16:43Z",
-   "status": "ok",
-   "message": "hindi: Carry Stole a Porsche in GTA 6 and Couldn't Handle It 🏎️ (via own uploader)",
-   "slot": "2026-11-30@19"
   }
  ]
 }
