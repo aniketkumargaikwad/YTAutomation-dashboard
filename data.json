@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-03T19:15:40Z",
- "stats_updated_at": "2026-12-03T19:15:40Z",
+ "generated_at": "2026-12-03T20:15:39Z",
+ "stats_updated_at": "2026-12-03T20:15:39Z",
  "budget": {
   "cap": 5,
   "left": 5,
@@ -29,7 +29,7 @@
    "timezone": "America/New_York",
    "stats": {
     "name": "Five Stars Deep",
-    "subscribers": 0,
+    "subscribers": null,
     "views": 303,
     "videos": 14,
     "source": "rss"
@@ -767,7 +767,6 @@
    "queue": [],
    "review": [],
    "slots_waiting": [
-    "2026-12-03T18:00:00Z",
     "2026-12-03T23:00:00Z",
     "2026-12-04T19:00:00Z",
     "2026-12-04T23:00:00Z",
@@ -782,8 +781,8 @@
    "timezone": "America/New_York",
    "stats": {
     "name": "Meltdown On Stream",
-    "subscribers": 2,
-    "views": 4419,
+    "subscribers": null,
+    "views": 4417,
     "videos": 9,
     "source": "rss"
    },
@@ -791,7 +790,7 @@
     "published": 9,
     "queued": 2,
     "views": 4420,
-    "likes": 60
+    "likes": 873
    },
    "today": {
     "date": "2026-12-03",
@@ -1005,7 +1004,7 @@
      "score": 62.0,
      "url": "https://www.youtube.com/shorts/YdetazbrqW0",
      "views": 1449,
-     "likes": 23,
+     "likes": 836,
      "comments": 0,
      "history": [
       [
@@ -1062,6 +1061,11 @@
        "2026-12-03T15:15:46Z",
        1449,
        23
+      ],
+      [
+       "2026-12-03T20:15:39Z",
+       1449,
+       836
       ]
      ],
      "seconds": 32.0,
@@ -1501,7 +1505,7 @@
    "timezone": "America/New_York",
    "stats": {
     "name": "W In Chat",
-    "subscribers": 0,
+    "subscribers": null,
     "views": 35,
     "videos": 8,
     "source": "rss"
@@ -1510,7 +1514,7 @@
     "published": 8,
     "queued": 1,
     "views": 35,
-    "likes": 9
+    "likes": 935
    },
    "today": {
     "date": "2026-12-03",
@@ -1790,7 +1794,7 @@
      "score": 86,
      "url": "https://www.youtube.com/shorts/Z1BKmibYSos",
      "views": 6,
-     "likes": 2,
+     "likes": 928,
      "comments": 1,
      "history": [
       [
@@ -1817,6 +1821,11 @@
        "2026-11-27T12:15:33Z",
        6,
        2
+      ],
+      [
+       "2026-12-03T20:15:39Z",
+       6,
+       928
       ]
      ],
      "seconds": 33,
@@ -1925,7 +1934,7 @@
    "timezone": "Asia/Kolkata",
    "stats": {
     "name": "Gully wanted",
-    "subscribers": 0,
+    "subscribers": null,
     "views": 34,
     "videos": 10,
     "source": "rss"
@@ -2417,7 +2426,7 @@
    "timezone": "America/New_York",
    "stats": {
     "name": "Bean Explains",
-    "subscribers": 0,
+    "subscribers": null,
     "views": 0,
     "videos": 0,
     "source": "rss"
@@ -2980,7 +2989,7 @@
    "timezone": "Asia/Kolkata",
    "stats": {
     "name": "Bean Samjhaye",
-    "subscribers": 0,
+    "subscribers": null,
     "views": 370,
     "videos": 1,
     "source": "rss"
