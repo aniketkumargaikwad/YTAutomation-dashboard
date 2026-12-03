@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-03T00:15:32Z",
- "stats_updated_at": "2026-12-03T00:15:32Z",
+ "generated_at": "2026-12-03T01:15:30Z",
+ "stats_updated_at": "2026-12-03T01:15:30Z",
  "budget": {
   "cap": 5,
   "left": 5,
@@ -37,7 +37,7 @@
    "totals": {
     "published": 14,
     "queued": 0,
-    "views": 297,
+    "views": 299,
     "likes": 20
    },
    "today": {
@@ -62,7 +62,7 @@
      "streamer": "Agent00",
      "score": 66.0,
      "url": "https://www.youtube.com/shorts/gGvU2PILXpI",
-     "views": 28,
+     "views": 30,
      "likes": 1,
      "comments": 0,
      "history": [
@@ -129,6 +129,11 @@
       [
        "2026-12-03T00:15:32Z",
        28,
+       1
+      ],
+      [
+       "2026-12-03T01:15:30Z",
+       30,
        1
       ]
      ],
@@ -707,7 +712,6 @@
    "queue": [],
    "review": [],
    "slots_waiting": [
-    "2026-12-02T23:00:00Z",
     "2026-12-03T18:00:00Z",
     "2026-12-03T23:00:00Z",
     "2026-12-04T19:00:00Z",
@@ -723,7 +727,7 @@
     "name": "Meltdown On Stream",
     "subscribers": 2,
     "views": 4419,
-    "videos": 8,
+    "videos": 9,
     "source": "rss"
    },
    "totals": {
@@ -753,10 +757,16 @@
      "streamer": "zackrawrr",
      "score": 75.0,
      "url": "https://www.youtube.com/shorts/T7mdf719MzA",
-     "views": null,
-     "likes": null,
-     "comments": null,
-     "history": [],
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "history": [
+      [
+       "2026-12-03T01:15:30Z",
+       0,
+       0
+      ]
+     ],
      "seconds": 32.0,
      "source_url": "https://www.twitch.tv/videos/2943501971"
     },
@@ -1422,7 +1432,7 @@
     "published": 8,
     "queued": 1,
     "views": 35,
-    "likes": 589
+    "likes": 9
    },
    "today": {
     "date": "2026-12-02",
@@ -1564,7 +1574,7 @@
      "score": 76,
      "url": "https://www.youtube.com/shorts/pwlp6sEIePQ",
      "views": 3,
-     "likes": 581,
+     "likes": 1,
      "comments": 0,
      "history": [
       [
@@ -1596,6 +1606,11 @@
        "2026-12-03T00:15:32Z",
        3,
        581
+      ],
+      [
+       "2026-12-03T01:15:30Z",
+       3,
+       1
       ]
      ],
      "seconds": 33.4,
@@ -2348,7 +2363,6 @@
    "queue": [],
    "review": [],
    "slots_waiting": [
-    "2026-12-02T23:00:00Z",
     "2026-12-03T21:00:00Z",
     "2026-12-04T23:00:00Z"
    ]
@@ -2390,19 +2404,19 @@
  },
  "learned": {
   "samples": 38,
-  "overall": 2.31,
+  "overall": 2.312,
   "style": {
    "stack": {
     "n": 14,
-    "mean_log_views": 1.966,
+    "mean_log_views": 1.971,
     "median_views": 4,
-    "weight": 0.709
+    "weight": 0.711
    },
    "fullframe": {
     "n": 13,
     "mean_log_views": 1.65,
     "median_views": 4,
-    "weight": 0.517
+    "weight": 0.516
    },
    "hookcard": {
     "n": 11,
@@ -2416,13 +2430,13 @@
     "n": 13,
     "mean_log_views": 1.922,
     "median_views": 5,
-    "weight": 0.678
+    "weight": 0.677
    },
    "CarryMinati": {
     "n": 8,
     "mean_log_views": 1.641,
     "median_views": 4,
-    "weight": 0.512
+    "weight": 0.511
    },
    "zackrawrr": {
     "n": 2,
@@ -2468,8 +2482,8 @@
    },
    "Agent00": {
     "n": 1,
-    "mean_log_views": 3.367,
-    "median_views": 28,
+    "mean_log_views": 3.434,
+    "median_views": 30,
     "weight": 1.0
    }
   },
@@ -2488,15 +2502,15 @@
    },
    "13": {
     "n": 8,
-    "mean_log_views": 1.738,
+    "mean_log_views": 1.747,
     "median_views": 4,
-    "weight": 0.565
+    "weight": 0.568
    },
    "18": {
     "n": 9,
     "mean_log_views": 2.75,
     "median_views": 4,
-    "weight": 1.553
+    "weight": 1.55
    },
    "20": {
     "n": 9,
@@ -2508,7 +2522,7 @@
     "n": 7,
     "mean_log_views": 2.326,
     "median_views": 5,
-    "weight": 1.016
+    "weight": 1.014
    },
    "17": {
     "n": 1,
