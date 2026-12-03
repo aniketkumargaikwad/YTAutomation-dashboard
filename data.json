@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-03T18:15:44Z",
- "stats_updated_at": "2026-12-03T18:15:44Z",
+ "generated_at": "2026-12-03T19:15:40Z",
+ "stats_updated_at": "2026-12-03T19:15:40Z",
  "budget": {
   "cap": 5,
   "left": 5,
@@ -38,7 +38,7 @@
     "published": 14,
     "queued": 0,
     "views": 303,
-    "likes": 606
+    "likes": 20
    },
    "today": {
     "date": "2026-12-03",
@@ -487,7 +487,7 @@
      "score": 77,
      "url": "https://www.youtube.com/shorts/qAiOnLxNBNY",
      "views": 2,
-     "likes": 586,
+     "likes": 0,
      "comments": 0,
      "history": [
       [
@@ -514,6 +514,11 @@
        "2026-12-03T18:15:44Z",
        2,
        586
+      ],
+      [
+       "2026-12-03T19:15:40Z",
+       2,
+       0
       ]
      ],
      "seconds": 35.0,
@@ -1932,7 +1937,7 @@
     "likes": 7
    },
    "today": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "count": 1,
     "slots": [
      20
@@ -2401,7 +2406,8 @@
    "review": [],
    "slots_waiting": [
     "2026-12-04T14:30:00Z",
-    "2026-12-05T14:30:00Z"
+    "2026-12-05T14:30:00Z",
+    "2026-12-06T14:30:00Z"
    ]
   },
   "beanexplains": {
@@ -2986,7 +2992,7 @@
     "likes": 6
    },
    "today": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "count": 1,
     "slots": [
      18
@@ -3138,7 +3144,7 @@
      "thumb_sm": "thumbs/sm/ed5ce3084bcf.jpg",
      "score": 92,
      "seconds": 57.2,
-     "eta": null,
+     "eta": "2026-12-06T12:30:00Z",
      "thumb": "thumbs/ed5ce3084bcf.jpg",
      "thumb_text": null,
      "tags": [
@@ -3470,7 +3476,8 @@
    "review": [],
    "slots_waiting": [
     "2026-12-04T12:30:00Z",
-    "2026-12-05T12:30:00Z"
+    "2026-12-05T12:30:00Z",
+    "2026-12-06T12:30:00Z"
    ]
   }
  },
