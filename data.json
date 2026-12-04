@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-04T01:16:47Z",
- "stats_updated_at": "2026-12-04T01:16:47Z",
+ "generated_at": "2026-12-04T01:57:26Z",
+ "stats_updated_at": "2026-12-04T01:57:26Z",
  "budget": {
   "cap": 5,
   "left": 5,
@@ -802,7 +802,7 @@
     "name": "Meltdown On Stream",
     "subscribers": 2,
     "views": 4417,
-    "videos": 10,
+    "videos": 9,
     "source": "rss"
    },
    "totals": {
@@ -2440,7 +2440,7 @@
    "label": "Bean Explains",
    "enabled": true,
    "channel_id": "UCUbsjNFUQ4xgOu7x9bSfNhQ",
-   "timezone": "America/New_York",
+   "timezone": "Asia/Kolkata",
    "stats": {
     "name": "Bean Explains",
     "subscribers": 0,
@@ -2455,10 +2455,10 @@
     "likes": 1
    },
    "today": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "count": 1,
     "slots": [
-     16
+     20
     ]
    },
    "published": [
@@ -2483,6 +2483,11 @@
        "2026-12-03T22:15:45Z",
        0,
        0
+      ],
+      [
+       "2026-12-04T01:57:26Z",
+       3,
+       1
       ]
      ],
      "seconds": 48.3,
@@ -2498,7 +2503,7 @@
      "thumb_sm": "thumbs/sm/687914f75379.jpg",
      "score": 94,
      "seconds": 50.0,
-     "eta": "2026-12-04T23:00:00Z",
+     "eta": "2026-12-04T14:30:00Z",
      "thumb": "thumbs/687914f75379.jpg",
      "thumb_text": null,
      "tags": [
@@ -2542,7 +2547,7 @@
      "thumb_sm": "thumbs/sm/054c4602f09e.jpg",
      "score": 93,
      "seconds": 45.9,
-     "eta": "2026-12-05T23:00:00Z",
+     "eta": "2026-12-05T15:30:00Z",
      "thumb": "thumbs/054c4602f09e.jpg",
      "thumb_text": null,
      "tags": [
@@ -2586,7 +2591,7 @@
      "thumb_sm": "thumbs/sm/ab6fecc983db.jpg",
      "score": 92,
      "seconds": 52.0,
-     "eta": null,
+     "eta": "2026-12-06T14:30:00Z",
      "thumb": "thumbs/ab6fecc983db.jpg",
      "thumb_text": null,
      "tags": [
@@ -2977,8 +2982,9 @@
    ],
    "review": [],
    "slots_waiting": [
-    "2026-12-04T23:00:00Z",
-    "2026-12-05T23:00:00Z"
+    "2026-12-04T14:30:00Z",
+    "2026-12-05T15:30:00Z",
+    "2026-12-06T14:30:00Z"
    ]
   },
   "beansamjhaye": {
@@ -4029,7 +4035,7 @@
     "username": "beanexplains",
     "enabled": false,
     "connected": false,
-    "timezone": "America/New_York",
+    "timezone": "Asia/Kolkata",
     "source_channel": "beanexplains",
     "stats": {
      "followers": null,
@@ -4204,7 +4210,7 @@
     ],
     "held": [],
     "slots": [
-     12
+     21
     ],
     "slots_waiting": []
    },
