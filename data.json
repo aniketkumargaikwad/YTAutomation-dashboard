@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-04T19:15:58Z",
- "stats_updated_at": "2026-12-04T19:15:58Z",
+ "generated_at": "2026-12-04T20:15:46Z",
+ "stats_updated_at": "2026-12-04T20:15:46Z",
  "budget": {
   "cap": 5,
   "left": 5,
@@ -2957,7 +2957,7 @@
     "name": "Bean Explains",
     "subscribers": 1,
     "views": 7,
-    "videos": 3,
+    "videos": 2,
     "source": "rss"
    },
    "totals": {
@@ -3495,15 +3495,15 @@
    "stats": {
     "name": "Bean Samjhaye",
     "subscribers": 1,
-    "views": 1812,
-    "videos": 3,
+    "views": 2401,
+    "videos": 2,
     "source": "rss"
    },
    "totals": {
     "published": 3,
     "queued": 8,
-    "views": 1846,
-    "likes": 37
+    "views": 2435,
+    "likes": 47
    },
    "today": {
     "date": "2026-12-05",
@@ -3527,8 +3527,8 @@
      "streamer": null,
      "score": 93,
      "url": "https://www.youtube.com/shorts/-5S3Osa1uME",
-     "views": 576,
-     "likes": 23,
+     "views": 825,
+     "likes": 33,
      "comments": 0,
      "history": [
       [
@@ -3545,6 +3545,11 @@
        "2026-12-04T19:15:58Z",
        416,
        12
+      ],
+      [
+       "2026-12-04T20:15:46Z",
+       589,
+       24
       ]
      ],
      "seconds": 56.9,
@@ -3563,7 +3568,7 @@
      "streamer": null,
      "score": 94,
      "url": "https://www.youtube.com/shorts/TKIaWaZnyf4",
-     "views": 596,
+     "views": 936,
      "likes": 9,
      "comments": 0,
      "history": [
@@ -3595,6 +3600,11 @@
       [
        "2026-12-04T19:15:58Z",
        596,
+       9
+      ],
+      [
+       "2026-12-04T20:15:46Z",
+       631,
        9
       ]
      ],
