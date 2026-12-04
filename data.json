@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-04T15:15:52Z",
- "stats_updated_at": "2026-12-04T15:15:52Z",
+ "generated_at": "2026-12-04T16:15:49Z",
+ "stats_updated_at": "2026-12-04T16:15:49Z",
  "budget": {
   "cap": 5,
   "left": 5,
   "next_free": null,
   "api": {
-   "left": 3,
+   "left": 2,
    "cap": 6,
    "resets": "2026-12-05T08:00:00Z",
    "channels": [
@@ -164,6 +164,11 @@
       [
        "2026-12-04T12:15:47Z",
        39,
+       2
+      ],
+      [
+       "2026-12-04T16:15:49Z",
+       41,
        2
       ]
      ],
@@ -2467,7 +2472,7 @@
     "name": "Gully wanted",
     "subscribers": 0,
     "views": 36,
-    "videos": 10,
+    "videos": 11,
     "source": "rss"
    },
    "totals": {
@@ -2497,10 +2502,16 @@
      "streamer": "CarryMinati",
      "score": 66,
      "url": "https://www.youtube.com/shorts/HWZxBilo16Y",
-     "views": null,
-     "likes": null,
-     "comments": null,
-     "history": [],
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "history": [
+      [
+       "2026-12-04T16:15:49Z",
+       0,
+       0
+      ]
+     ],
      "seconds": 20.8,
      "source_url": "https://www.youtube.com/live/irNhWMG560k"
     },
@@ -2951,8 +2962,8 @@
    "totals": {
     "published": 2,
     "queued": 10,
-    "views": 6,
-    "likes": 3
+    "views": 7,
+    "likes": 4
    },
    "today": {
     "date": "2026-12-04",
@@ -2976,14 +2987,19 @@
      "streamer": null,
      "score": 94,
      "url": "https://www.youtube.com/shorts/L3-BHq_yY84",
-     "views": 0,
-     "likes": 0,
+     "views": 1,
+     "likes": 1,
      "comments": 0,
      "history": [
       [
        "2026-12-04T14:15:46Z",
        0,
        0
+      ],
+      [
+       "2026-12-04T16:15:49Z",
+       1,
+       1
       ]
      ],
      "seconds": 50.0,
@@ -3024,6 +3040,11 @@
       [
        "2026-12-04T12:15:47Z",
        5,
+       3
+      ],
+      [
+       "2026-12-04T16:15:49Z",
+       6,
        3
       ]
      ],
@@ -3490,15 +3511,15 @@
    "stats": {
     "name": "Bean Samjhaye",
     "subscribers": 1,
-    "views": 1004,
+    "views": 1148,
     "videos": 2,
     "source": "rss"
    },
    "totals": {
-    "published": 2,
-    "queued": 9,
-    "views": 1004,
-    "likes": 541
+    "published": 3,
+    "queued": 8,
+    "views": 1120,
+    "likes": 11
    },
    "today": {
     "date": "2026-12-04",
@@ -3509,6 +3530,26 @@
     ]
    },
    "published": [
+    {
+     "title": "पायलट कभी एक जैसा खाना नहीं खाते। वजह जानकर हैरान हो जाओगे ✈️",
+     "published_at": "2026-12-04T16:15:49Z",
+     "slot": "2026-12-04@21",
+     "youtube_id": "-5S3Osa1uME",
+     "thumb": "thumbs/c597fda183e4.jpg",
+     "thumb_alt": "https://i.ytimg.com/vi/-5S3Osa1uME/hqdefault.jpg",
+     "thumb_sm": "thumbs/sm/c597fda183e4.jpg",
+     "thumb_text": null,
+     "style": "studio",
+     "streamer": null,
+     "score": 93,
+     "url": "https://www.youtube.com/shorts/-5S3Osa1uME",
+     "views": null,
+     "likes": null,
+     "comments": null,
+     "history": [],
+     "seconds": 56.9,
+     "source_url": null
+    },
     {
      "title": "लिफ्ट की केबल टूटे, फिर भी तुम नहीं गिरोगे 😳",
      "published_at": "2026-12-04T13:15:49Z",
@@ -3522,8 +3563,8 @@
      "streamer": null,
      "score": 94,
      "url": "https://www.youtube.com/shorts/TKIaWaZnyf4",
-     "views": 330,
-     "likes": 536,
+     "views": 446,
+     "likes": 6,
      "comments": 0,
      "history": [
       [
@@ -3535,6 +3576,11 @@
        "2026-12-04T15:15:52Z",
        24,
        536
+      ],
+      [
+       "2026-12-04T16:15:49Z",
+       330,
+       4
       ]
      ],
      "seconds": 62.6,
@@ -3633,48 +3679,6 @@
     }
    ],
    "queue": [
-    {
-     "id": "c597fda183e4",
-     "title": "पायलट कभी एक जैसा खाना नहीं खाते। वजह जानकर हैरान हो जाओगे ✈️",
-     "streamer": null,
-     "style": "studio",
-     "thumb_sm": "thumbs/sm/c597fda183e4.jpg",
-     "score": 93,
-     "seconds": 56.9,
-     "eta": "2026-12-04T15:30:00Z",
-     "thumb": "thumbs/c597fda183e4.jpg",
-     "thumb_text": null,
-     "tags": [
-      "aviation",
-      "pilot",
-      "हिंदी",
-      "facts",
-      "hindifacts",
-      "hindi facts",
-      "facts in hindi",
-      "kaise kaam karta hai",
-      "science in hindi",
-      "history in hindi",
-      "amazing facts hindi",
-      "engineering in hindi",
-      "rochak tathya",
-      "did you know hindi",
-      "animated facts hindi",
-      "hindi shorts",
-      "bean samjhaye"
-     ],
-     "description": "1975 के एक ऑमलेट ने एयरलाइंस का नियम बदल दिया 🍳\n\n🔔 रोज़ एक नया Short: अजीब सच और चीज़ें कैसे काम करती हैं।\n#shorts #hindifacts #factsinhindi #aviation #pilot #हिंदी",
-     "drive_id": "1wNZPfk_jfFVmL_DEPcbAc1RYqSBX6spw",
-     "review": "approved",
-     "why": null,
-     "hook2": null,
-     "end_text": null,
-     "next": false,
-     "created_at": "2026-12-03T03:39:37Z",
-     "source_url": null,
-     "v2": false,
-     "hd": false
-    },
     {
      "id": "ed5ce3084bcf",
      "title": "प्लेन की खिड़कियां पहले चौकोर थीं… फिर प्लेन टूटने लगे ✈️",
@@ -4014,7 +4018,6 @@
    ],
    "review": [],
    "slots_waiting": [
-    "2026-12-04T15:30:00Z",
     "2026-12-05T12:30:00Z",
     "2026-12-05T15:30:00Z",
     "2026-12-06T12:30:00Z",
@@ -4159,6 +4162,13 @@
   }
  },
  "runs": [
+  {
+   "job": "publish",
+   "at": "2026-12-04T16:17:37Z",
+   "status": "ok",
+   "message": "beansamjhaye: पायलट कभी एक जैसा खाना नहीं खाते। वजह जानकर हैरान हो जाओगे ✈️ (via own uploader)",
+   "slot": "2026-12-04@21"
+  },
   {
    "job": "publish",
    "at": "2026-12-04T15:17:49Z",
@@ -4529,12 +4539,6 @@
    "status": "ok",
    "message": "meltdown: xQc Opens the GTA 6 Heist Bag and Loses It 😭 (via own uploader)",
    "slot": "2026-11-29@18"
-  },
-  {
-   "job": "publish",
-   "at": "2026-11-29T23:15:48Z",
-   "status": "warn",
-   "message": "fivestars: slot 2026-11-29@18 skipped: no approved Shorts (8 waiting for your review on the dashboard)"
   }
  ],
  "instagram": {
