@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-04T14:15:46Z",
- "stats_updated_at": "2026-12-04T14:15:46Z",
+ "generated_at": "2026-12-04T15:15:52Z",
+ "stats_updated_at": "2026-12-04T15:15:52Z",
  "budget": {
   "cap": 5,
   "left": 5,
   "next_free": null,
   "api": {
-   "left": 4,
+   "left": 3,
    "cap": 6,
    "resets": "2026-12-05T08:00:00Z",
    "channels": [
@@ -30,14 +30,14 @@
    "stats": {
     "name": "Five Stars Deep",
     "subscribers": 0,
-    "views": 307,
+    "views": 310,
     "videos": 14,
     "source": "rss"
    },
    "totals": {
     "published": 14,
     "queued": 4,
-    "views": 308,
+    "views": 310,
     "likes": 21
    },
    "today": {
@@ -62,7 +62,7 @@
      "streamer": "Agent00",
      "score": 66.0,
      "url": "https://www.youtube.com/shorts/gGvU2PILXpI",
-     "views": 39,
+     "views": 41,
      "likes": 2,
      "comments": 0,
      "history": [
@@ -2471,8 +2471,8 @@
     "source": "rss"
    },
    "totals": {
-    "published": 10,
-    "queued": 2,
+    "published": 11,
+    "queued": 1,
     "views": 36,
     "likes": 7
    },
@@ -2484,6 +2484,26 @@
     ]
    },
    "published": [
+    {
+     "title": "Crouching in GTA 6 Felt Exactly Like GTA 5 🥹",
+     "published_at": "2026-12-04T15:15:52Z",
+     "slot": "2026-12-04@20",
+     "youtube_id": "HWZxBilo16Y",
+     "thumb": "thumbs/5700a3b84b22.jpg",
+     "thumb_alt": "https://i.ytimg.com/vi/HWZxBilo16Y/hqdefault.jpg",
+     "thumb_sm": "thumbs/sm/5700a3b84b22.jpg",
+     "thumb_text": "PURE NOSTALGIA",
+     "style": "fullframe",
+     "streamer": "CarryMinati",
+     "score": 66,
+     "url": "https://www.youtube.com/shorts/HWZxBilo16Y",
+     "views": null,
+     "likes": null,
+     "comments": null,
+     "history": [],
+     "seconds": 20.8,
+     "source_url": "https://www.youtube.com/live/irNhWMG560k"
+    },
     {
      "title": "Someone Said GTA 6 Is Bad… Carry Replied 😤",
      "published_at": "2026-12-03T15:00:19Z",
@@ -2872,44 +2892,6 @@
    ],
    "queue": [
     {
-     "id": "5700a3b84b22",
-     "title": "Crouching in GTA 6 Felt Exactly Like GTA 5 🥹",
-     "streamer": "CarryMinati",
-     "style": "fullframe",
-     "thumb_sm": "thumbs/sm/5700a3b84b22.jpg",
-     "score": 66,
-     "seconds": 20.8,
-     "eta": "2026-12-04T14:30:00Z",
-     "thumb": "thumbs/5700a3b84b22.jpg",
-     "thumb_text": "PURE NOSTALGIA",
-     "tags": [
-      "carryminati",
-      "carryminati gta 6",
-      "carryislive",
-      "gta 6 hindi gameplay",
-      "gta 6",
-      "gta vi",
-      "gta 6 gameplay",
-      "gta 6 funny moments",
-      "gta 6 shorts",
-      "streamer clips",
-      "gta 6 hindi",
-      "gta 6 india",
-      "indian gaming"
-     ],
-     "description": "Franklin, Lamar, crouching to steal cars: the same feeling.\n\n🎮 Streamer: CarryMinati\n📺 Full stream: https://www.youtube.com/live/irNhWMG560k\n\nClipped with credit. All rights belong to the streamer.\n\n#gta6 #shorts #indiangaming #carryminati #gta5",
-     "drive_id": "1CX445CcSZfA1MUQXPi88KRRt0OPZ6UPl",
-     "review": "approved",
-     "why": null,
-     "hook2": "IT GETS WORSE",
-     "end_text": "NOSTALGIA",
-     "next": false,
-     "created_at": "2026-11-19T06:00:00Z",
-     "source_url": "https://www.youtube.com/live/irNhWMG560k",
-     "v2": true,
-     "hd": true
-    },
-    {
      "id": "6d4ae3dfbc98",
      "title": "Carry's First Drive in GTA 6 Was a Boat 🚤",
      "streamer": "CarryMinati",
@@ -2950,7 +2932,6 @@
    ],
    "review": [],
    "slots_waiting": [
-    "2026-12-04T14:30:00Z",
     "2026-12-05T14:30:00Z",
     "2026-12-06T14:30:00Z"
    ]
@@ -2963,14 +2944,14 @@
    "stats": {
     "name": "Bean Explains",
     "subscribers": 1,
-    "views": 5,
+    "views": 6,
     "videos": 2,
     "source": "rss"
    },
    "totals": {
     "published": 2,
     "queued": 10,
-    "views": 5,
+    "views": 6,
     "likes": 3
    },
    "today": {
@@ -3021,7 +3002,7 @@
      "streamer": null,
      "score": 95,
      "url": "https://www.youtube.com/shorts/-5x3YvhGChs",
-     "views": 5,
+     "views": 6,
      "likes": 3,
      "comments": 0,
      "history": [
@@ -3508,16 +3489,16 @@
    "timezone": "Asia/Kolkata",
    "stats": {
     "name": "Bean Samjhaye",
-    "subscribers": 0,
-    "views": 697,
+    "subscribers": 1,
+    "views": 1004,
     "videos": 2,
     "source": "rss"
    },
    "totals": {
     "published": 2,
     "queued": 9,
-    "views": 697,
-    "likes": 5
+    "views": 1004,
+    "likes": 541
    },
    "today": {
     "date": "2026-12-04",
@@ -3541,14 +3522,19 @@
      "streamer": null,
      "score": 94,
      "url": "https://www.youtube.com/shorts/TKIaWaZnyf4",
-     "views": 23,
-     "likes": 0,
+     "views": 330,
+     "likes": 536,
      "comments": 0,
      "history": [
       [
        "2026-12-04T14:15:46Z",
        0,
        0
+      ],
+      [
+       "2026-12-04T15:15:52Z",
+       24,
+       536
       ]
      ],
      "seconds": 62.6,
@@ -4037,18 +4023,18 @@
   }
  },
  "learned": {
-  "samples": 41,
-  "overall": 2.345,
+  "samples": 42,
+  "overall": 2.316,
   "style": {
    "stack": {
     "n": 14,
-    "mean_log_views": 1.989,
+    "mean_log_views": 1.992,
     "median_views": 4,
-    "weight": 0.701
+    "weight": 0.723
    },
    "fullframe": {
-    "n": 14,
-    "mean_log_views": 1.532,
+    "n": 15,
+    "mean_log_views": 1.503,
     "median_views": 4,
     "weight": 0.5
    },
@@ -4070,11 +4056,11 @@
     "n": 13,
     "mean_log_views": 1.922,
     "median_views": 5,
-    "weight": 0.655
+    "weight": 0.674
    },
    "CarryMinati": {
-    "n": 9,
-    "mean_log_views": 1.459,
+    "n": 10,
+    "mean_log_views": 1.423,
     "median_views": 4,
     "weight": 0.5
    },
@@ -4122,8 +4108,8 @@
    },
    "Agent00": {
     "n": 1,
-    "mean_log_views": 3.689,
-    "median_views": 39,
+    "mean_log_views": 3.738,
+    "median_views": 41,
     "weight": 1.0
    }
   },
@@ -4142,9 +4128,9 @@
    },
    "13": {
     "n": 8,
-    "mean_log_views": 1.779,
+    "mean_log_views": 1.785,
     "median_views": 4,
-    "weight": 0.568
+    "weight": 0.588
    },
    "18": {
     "n": 10,
@@ -4153,8 +4139,8 @@
     "weight": 2.0
    },
    "20": {
-    "n": 9,
-    "mean_log_views": 1.581,
+    "n": 10,
+    "mean_log_views": 1.533,
     "median_views": 4,
     "weight": 0.5
    },
@@ -4162,7 +4148,7 @@
     "n": 9,
     "mean_log_views": 1.931,
     "median_views": 4,
-    "weight": 0.662
+    "weight": 0.681
    },
    "17": {
     "n": 1,
@@ -4173,6 +4159,13 @@
   }
  },
  "runs": [
+  {
+   "job": "publish",
+   "at": "2026-12-04T15:17:49Z",
+   "status": "ok",
+   "message": "hindi: Crouching in GTA 6 Felt Exactly Like GTA 5 🥹 (via own uploader)",
+   "slot": "2026-12-04@20"
+  },
   {
    "job": "publish",
    "at": "2026-12-04T13:19:41Z",
@@ -4542,13 +4535,6 @@
    "at": "2026-11-29T23:15:48Z",
    "status": "warn",
    "message": "fivestars: slot 2026-11-29@18 skipped: no approved Shorts (8 waiting for your review on the dashboard)"
-  },
-  {
-   "job": "publish",
-   "at": "2026-11-29T18:15:51Z",
-   "status": "ok",
-   "message": "fivestars: Fanum Robs a Store in GTA 6: \"Nobody's Gonna Die\" 😳 (via own uploader)",
-   "slot": "2026-11-29@13"
   }
  ],
  "instagram": {
