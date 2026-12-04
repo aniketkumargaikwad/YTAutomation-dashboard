@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-04T16:15:49Z",
- "stats_updated_at": "2026-12-04T16:15:49Z",
+ "generated_at": "2026-12-04T17:15:48Z",
+ "stats_updated_at": "2026-12-04T17:15:48Z",
  "budget": {
   "cap": 5,
   "left": 5,
   "next_free": null,
   "api": {
-   "left": 2,
+   "left": 1,
    "cap": 6,
    "resets": "2026-12-05T08:00:00Z",
    "channels": [
@@ -30,7 +30,7 @@
    "stats": {
     "name": "Five Stars Deep",
     "subscribers": 0,
-    "views": 310,
+    "views": 308,
     "videos": 14,
     "source": "rss"
    },
@@ -2960,8 +2960,8 @@
     "source": "rss"
    },
    "totals": {
-    "published": 2,
-    "queued": 10,
+    "published": 3,
+    "queued": 9,
     "views": 7,
     "likes": 4
    },
@@ -2974,6 +2974,26 @@
     ]
    },
    "published": [
+    {
+     "title": "Pilots are never supposed to eat the same meal. Here's why",
+     "published_at": "2026-12-04T17:15:48Z",
+     "slot": "2026-12-04@22",
+     "youtube_id": "uhCOydEyrQU",
+     "thumb": "thumbs/054c4602f09e.jpg",
+     "thumb_alt": "https://i.ytimg.com/vi/uhCOydEyrQU/hqdefault.jpg",
+     "thumb_sm": "thumbs/sm/054c4602f09e.jpg",
+     "thumb_text": null,
+     "style": "story-2d",
+     "streamer": null,
+     "score": 93,
+     "url": "https://www.youtube.com/shorts/uhCOydEyrQU",
+     "views": null,
+     "likes": null,
+     "comments": null,
+     "history": [],
+     "seconds": 45.9,
+     "source_url": null
+    },
     {
      "title": "If your elevator cable snaps, you WON'T fall",
      "published_at": "2026-12-04T13:15:49Z",
@@ -3053,50 +3073,6 @@
     }
    ],
    "queue": [
-    {
-     "id": "054c4602f09e",
-     "title": "Pilots are never supposed to eat the same meal. Here's why",
-     "streamer": null,
-     "style": "story-2d",
-     "thumb_sm": "thumbs/sm/054c4602f09e.jpg",
-     "score": 93,
-     "seconds": 45.9,
-     "eta": "2026-12-04T16:30:00Z",
-     "thumb": "thumbs/054c4602f09e.jpg",
-     "thumb_text": null,
-     "tags": [
-      "aviation",
-      "pilot",
-      "didyouknow",
-      "history",
-      "travel",
-      "explained",
-      "how it works",
-      "how things work",
-      "weird history",
-      "true stories",
-      "engineering explained",
-      "science facts",
-      "did you know",
-      "fun facts",
-      "history facts",
-      "animated shorts",
-      "3d animation",
-      "educational shorts",
-      "bean explains"
-     ],
-     "description": "One omelette in 1975 changed airline rules forever ✈️🍳 Send this to someone who always orders the chicken.\n\n🔔 New Short every day: weird true stories & how things really work.\n#shorts #explained #didyouknow #aviation #pilot #history #travel",
-     "drive_id": "1S_OmR7spUMbar93CXx-EPjG0KYsZq6du",
-     "review": "approved",
-     "why": null,
-     "hook2": null,
-     "end_text": null,
-     "next": false,
-     "created_at": "2026-12-03T02:53:37Z",
-     "source_url": null,
-     "v2": false,
-     "hd": false
-    },
     {
      "id": "ab6fecc983db",
      "title": "Plane windows were square… until planes fell out of the sky",
@@ -3496,7 +3472,6 @@
    ],
    "review": [],
    "slots_waiting": [
-    "2026-12-04T16:30:00Z",
     "2026-12-05T14:30:00Z",
     "2026-12-05T16:30:00Z",
     "2026-12-06T12:30:00Z",
@@ -3511,15 +3486,15 @@
    "stats": {
     "name": "Bean Samjhaye",
     "subscribers": 1,
-    "views": 1148,
-    "videos": 2,
+    "views": 1267,
+    "videos": 3,
     "source": "rss"
    },
    "totals": {
     "published": 3,
     "queued": 8,
-    "views": 1120,
-    "likes": 11
+    "views": 1267,
+    "likes": 14
    },
    "today": {
     "date": "2026-12-04",
@@ -3543,10 +3518,16 @@
      "streamer": null,
      "score": 93,
      "url": "https://www.youtube.com/shorts/-5S3Osa1uME",
-     "views": null,
-     "likes": null,
-     "comments": null,
-     "history": [],
+     "views": 12,
+     "likes": 1,
+     "comments": 0,
+     "history": [
+      [
+       "2026-12-04T17:15:48Z",
+       0,
+       0
+      ]
+     ],
      "seconds": 56.9,
      "source_url": null
     },
@@ -3563,8 +3544,8 @@
      "streamer": null,
      "score": 94,
      "url": "https://www.youtube.com/shorts/TKIaWaZnyf4",
-     "views": 446,
-     "likes": 6,
+     "views": 581,
+     "likes": 8,
      "comments": 0,
      "history": [
       [
@@ -3581,6 +3562,11 @@
        "2026-12-04T16:15:49Z",
        330,
        4
+      ],
+      [
+       "2026-12-04T17:15:48Z",
+       489,
+       7
       ]
      ],
      "seconds": 62.6,
@@ -4164,6 +4150,13 @@
  "runs": [
   {
    "job": "publish",
+   "at": "2026-12-04T17:17:36Z",
+   "status": "ok",
+   "message": "beanexplains: Pilots are never supposed to eat the same meal. Here's why (via own uploader)",
+   "slot": "2026-12-04@22"
+  },
+  {
+   "job": "publish",
    "at": "2026-12-04T16:17:37Z",
    "status": "ok",
    "message": "beansamjhaye: पायलट कभी एक जैसा खाना नहीं खाते। वजह जानकर हैरान हो जाओगे ✈️ (via own uploader)",
@@ -4532,13 +4525,6 @@
    "status": "ok",
    "message": "winchat: Speed Asked Chat If He Could Pee Mid-GTA 6 😭 (via own uploader)",
    "slot": "2026-11-29@19"
-  },
-  {
-   "job": "publish",
-   "at": "2026-11-29T23:16:37Z",
-   "status": "ok",
-   "message": "meltdown: xQc Opens the GTA 6 Heist Bag and Loses It 😭 (via own uploader)",
-   "slot": "2026-11-29@18"
   }
  ],
  "instagram": {
