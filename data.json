@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-04T01:57:26Z",
- "stats_updated_at": "2026-12-04T01:57:26Z",
+ "generated_at": "2026-12-04T02:15:33Z",
+ "stats_updated_at": "2026-12-04T02:15:33Z",
  "budget": {
   "cap": 5,
   "left": 5,
@@ -802,7 +802,7 @@
     "name": "Meltdown On Stream",
     "subscribers": 2,
     "views": 4417,
-    "videos": 9,
+    "videos": 10,
     "source": "rss"
    },
    "totals": {
@@ -1939,7 +1939,6 @@
    ],
    "review": [],
    "slots_waiting": [
-    "2026-12-04T00:00:00Z",
     "2026-12-05T01:00:00Z",
     "2026-12-06T01:00:00Z"
    ]
@@ -2445,7 +2444,7 @@
     "name": "Bean Explains",
     "subscribers": 0,
     "views": 3,
-    "videos": 1,
+    "videos": 0,
     "source": "rss"
    },
    "totals": {
@@ -3003,7 +3002,7 @@
     "published": 1,
     "queued": 10,
     "views": 674,
-    "likes": 6
+    "likes": 5
    },
    "today": {
     "date": "2026-12-04",
@@ -3027,7 +3026,7 @@
      "score": 95,
      "url": "https://www.youtube.com/shorts/ySGq1pEFF00",
      "views": 674,
-     "likes": 6,
+     "likes": 5,
      "comments": 0,
      "history": [
       [
@@ -3084,6 +3083,11 @@
        "2026-12-04T01:16:47Z",
        674,
        6
+      ],
+      [
+       "2026-12-04T02:15:33Z",
+       674,
+       5
       ]
      ],
      "seconds": 57.3,
