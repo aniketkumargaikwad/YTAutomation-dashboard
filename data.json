@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-04T02:15:33Z",
- "stats_updated_at": "2026-12-04T02:15:33Z",
+ "generated_at": "2026-12-04T03:15:41Z",
+ "stats_updated_at": "2026-12-04T03:15:41Z",
  "budget": {
   "cap": 5,
   "left": 5,
@@ -2444,7 +2444,7 @@
     "name": "Bean Explains",
     "subscribers": 0,
     "views": 3,
-    "videos": 0,
+    "videos": 1,
     "source": "rss"
    },
    "totals": {
