@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-03T23:15:26Z",
- "stats_updated_at": "2026-12-03T23:15:26Z",
+ "generated_at": "2026-12-04T00:15:30Z",
+ "stats_updated_at": "2026-12-04T00:15:30Z",
  "budget": {
   "cap": 5,
   "left": 5,
@@ -798,7 +798,7 @@
     "name": "Meltdown On Stream",
     "subscribers": 2,
     "views": 4417,
-    "videos": 9,
+    "videos": 10,
     "source": "rss"
    },
    "totals": {
@@ -828,10 +828,16 @@
      "streamer": "zackrawrr",
      "score": 71.0,
      "url": "https://www.youtube.com/shorts/qN9Yoj56UKA",
-     "views": null,
-     "likes": null,
-     "comments": null,
-     "history": [],
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "history": [
+      [
+       "2026-12-04T00:15:30Z",
+       0,
+       0
+      ]
+     ],
      "seconds": 31.5,
      "source_url": "https://www.twitch.tv/videos/2943501971"
     },
@@ -2435,7 +2441,7 @@
     "name": "Bean Explains",
     "subscribers": 0,
     "views": 0,
-    "videos": 1,
+    "videos": 0,
     "source": "rss"
    },
    "totals": {
@@ -2979,14 +2985,14 @@
    "stats": {
     "name": "Bean Samjhaye",
     "subscribers": 0,
-    "views": 580,
+    "views": 674,
     "videos": 1,
     "source": "rss"
    },
    "totals": {
     "published": 1,
     "queued": 10,
-    "views": 663,
+    "views": 674,
     "likes": 6
    },
    "today": {
@@ -3010,7 +3016,7 @@
      "streamer": null,
      "score": 95,
      "url": "https://www.youtube.com/shorts/ySGq1pEFF00",
-     "views": 663,
+     "views": 674,
      "likes": 6,
      "comments": 0,
      "history": [
@@ -3057,6 +3063,11 @@
       [
        "2026-12-03T23:15:26Z",
        663,
+       6
+      ],
+      [
+       "2026-12-04T00:15:30Z",
+       673,
        6
       ]
      ],
@@ -3627,6 +3638,12 @@
  "runs": [
   {
    "job": "publish",
+   "at": "2026-12-04T00:16:15Z",
+   "status": "warn",
+   "message": "winchat: slot 2026-12-03@19 due but nothing queued yet"
+  },
+  {
+   "job": "publish",
    "at": "2026-12-03T23:16:31Z",
    "status": "ok",
    "message": "meltdown: zackrawrr Cracks Up as GTA 6 Propeller Takes an Arm 😂 (via own uploader)",
@@ -3994,13 +4011,6 @@
    "at": "2026-11-29T03:11:45Z",
    "status": "ok",
    "message": "4 clip(s) queued from 2 stream(s); meltdown https://www.twitch.tv/videos/2942439925: no clips (exit 0)"
-  },
-  {
-   "job": "publish",
-   "at": "2026-11-29T01:14:33Z",
-   "status": "ok",
-   "message": "winchat: Speed's First GTA 6 Flight Ends in a Rainbow 🌈 (via own uploader)",
-   "slot": "2026-11-28@20"
   }
  ],
  "instagram": {
