@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-04T03:15:41Z",
- "stats_updated_at": "2026-12-04T03:15:41Z",
+ "generated_at": "2026-12-04T03:39:33Z",
+ "stats_updated_at": "2026-12-04T03:39:33Z",
  "budget": {
   "cap": 5,
   "left": 5,
@@ -802,13 +802,13 @@
     "name": "Meltdown On Stream",
     "subscribers": 2,
     "views": 4417,
-    "videos": 10,
+    "videos": 9,
     "source": "rss"
    },
    "totals": {
     "published": 10,
     "queued": 1,
-    "views": 4420,
+    "views": 4421,
     "likes": 60
    },
    "today": {
@@ -858,13 +858,18 @@
      "streamer": "zackrawrr",
      "score": 75.0,
      "url": "https://www.youtube.com/shorts/T7mdf719MzA",
-     "views": 0,
+     "views": 1,
      "likes": 0,
      "comments": 0,
      "history": [
       [
        "2026-12-03T01:15:30Z",
        0,
+       0
+      ],
+      [
+       "2026-12-04T03:39:33Z",
+       1,
        0
       ]
      ],
@@ -2455,9 +2460,10 @@
    },
    "today": {
     "date": "2026-12-04",
-    "count": 1,
+    "count": 2,
     "slots": [
-     20
+     18,
+     22
     ]
    },
    "published": [
@@ -2502,7 +2508,7 @@
      "thumb_sm": "thumbs/sm/687914f75379.jpg",
      "score": 94,
      "seconds": 50.0,
-     "eta": "2026-12-04T14:30:00Z",
+     "eta": "2026-12-04T12:30:00Z",
      "thumb": "thumbs/687914f75379.jpg",
      "thumb_text": null,
      "tags": [
@@ -2546,7 +2552,7 @@
      "thumb_sm": "thumbs/sm/054c4602f09e.jpg",
      "score": 93,
      "seconds": 45.9,
-     "eta": "2026-12-05T15:30:00Z",
+     "eta": "2026-12-04T16:30:00Z",
      "thumb": "thumbs/054c4602f09e.jpg",
      "thumb_text": null,
      "tags": [
@@ -2590,7 +2596,7 @@
      "thumb_sm": "thumbs/sm/ab6fecc983db.jpg",
      "score": 92,
      "seconds": 52.0,
-     "eta": "2026-12-06T14:30:00Z",
+     "eta": "2026-12-05T14:30:00Z",
      "thumb": "thumbs/ab6fecc983db.jpg",
      "thumb_text": null,
      "tags": [
@@ -2634,7 +2640,7 @@
      "thumb_sm": "thumbs/sm/84edb2dfa7bb.jpg",
      "score": 91,
      "seconds": 45.0,
-     "eta": null,
+     "eta": "2026-12-05T16:30:00Z",
      "thumb": "thumbs/84edb2dfa7bb.jpg",
      "thumb_text": null,
      "tags": [
@@ -2678,7 +2684,7 @@
      "thumb_sm": "thumbs/sm/dc724dbcfadd.jpg",
      "score": 90,
      "seconds": 56.1,
-     "eta": null,
+     "eta": "2026-12-06T12:30:00Z",
      "thumb": "thumbs/dc724dbcfadd.jpg",
      "thumb_text": null,
      "tags": [
@@ -2722,7 +2728,7 @@
      "thumb_sm": "thumbs/sm/dc308ae2705b.jpg",
      "score": 89,
      "seconds": 43.9,
-     "eta": null,
+     "eta": "2026-12-06T16:30:00Z",
      "thumb": "thumbs/dc308ae2705b.jpg",
      "thumb_text": null,
      "tags": [
@@ -2981,9 +2987,12 @@
    ],
    "review": [],
    "slots_waiting": [
-    "2026-12-04T14:30:00Z",
-    "2026-12-05T15:30:00Z",
-    "2026-12-06T14:30:00Z"
+    "2026-12-04T12:30:00Z",
+    "2026-12-04T16:30:00Z",
+    "2026-12-05T14:30:00Z",
+    "2026-12-05T16:30:00Z",
+    "2026-12-06T12:30:00Z",
+    "2026-12-06T16:30:00Z"
    ]
   },
   "beansamjhaye": {
@@ -3006,9 +3015,10 @@
    },
    "today": {
     "date": "2026-12-04",
-    "count": 1,
+    "count": 2,
     "slots": [
-     18
+     18,
+     21
     ]
    },
    "published": [
@@ -3145,7 +3155,7 @@
      "thumb_sm": "thumbs/sm/c597fda183e4.jpg",
      "score": 93,
      "seconds": 56.9,
-     "eta": "2026-12-05T12:30:00Z",
+     "eta": "2026-12-04T15:30:00Z",
      "thumb": "thumbs/c597fda183e4.jpg",
      "thumb_text": null,
      "tags": [
@@ -3187,7 +3197,7 @@
      "thumb_sm": "thumbs/sm/ed5ce3084bcf.jpg",
      "score": 92,
      "seconds": 57.2,
-     "eta": "2026-12-06T12:30:00Z",
+     "eta": "2026-12-05T12:30:00Z",
      "thumb": "thumbs/ed5ce3084bcf.jpg",
      "thumb_text": null,
      "tags": [
@@ -3229,7 +3239,7 @@
      "thumb_sm": "thumbs/sm/ee3da7b6aa99.jpg",
      "score": 91,
      "seconds": 53.3,
-     "eta": null,
+     "eta": "2026-12-05T15:30:00Z",
      "thumb": "thumbs/ee3da7b6aa99.jpg",
      "thumb_text": null,
      "tags": [
@@ -3271,7 +3281,7 @@
      "thumb_sm": "thumbs/sm/dcafb19319ca.jpg",
      "score": 90,
      "seconds": 68.0,
-     "eta": null,
+     "eta": "2026-12-06T12:30:00Z",
      "thumb": "thumbs/dcafb19319ca.jpg",
      "thumb_text": null,
      "tags": [
@@ -3313,7 +3323,7 @@
      "thumb_sm": "thumbs/sm/63915d5134dd.jpg",
      "score": 89,
      "seconds": 52.9,
-     "eta": null,
+     "eta": "2026-12-06T16:30:00Z",
      "thumb": "thumbs/63915d5134dd.jpg",
      "thumb_text": null,
      "tags": [
@@ -3519,30 +3529,33 @@
    "review": [],
    "slots_waiting": [
     "2026-12-04T12:30:00Z",
+    "2026-12-04T15:30:00Z",
     "2026-12-05T12:30:00Z",
-    "2026-12-06T12:30:00Z"
+    "2026-12-05T15:30:00Z",
+    "2026-12-06T12:30:00Z",
+    "2026-12-06T16:30:00Z"
    ]
   }
  },
  "learned": {
   "samples": 40,
-  "overall": 2.201,
+  "overall": 2.219,
   "style": {
    "stack": {
     "n": 14,
     "mean_log_views": 1.985,
     "median_views": 4,
-    "weight": 0.806
+    "weight": 0.792
    },
    "fullframe": {
     "n": 14,
     "mean_log_views": 1.532,
     "median_views": 4,
-    "weight": 0.512
+    "weight": 0.503
    },
    "hookcard": {
     "n": 12,
-    "mean_log_views": 3.234,
+    "mean_log_views": 3.292,
     "median_views": 5,
     "weight": 2.0
    }
@@ -3552,7 +3565,7 @@
     "n": 13,
     "mean_log_views": 1.922,
     "median_views": 5,
-    "weight": 0.756
+    "weight": 0.743
    },
    "CarryMinati": {
     "n": 9,
@@ -3562,7 +3575,7 @@
    },
    "zackrawrr": {
     "n": 3,
-    "mean_log_views": 2.759,
+    "mean_log_views": 2.99,
     "median_views": 2,
     "weight": 1.0
    },
@@ -3626,25 +3639,25 @@
     "n": 8,
     "mean_log_views": 1.772,
     "median_views": 4,
-    "weight": 0.651
+    "weight": 0.64
    },
    "18": {
     "n": 9,
     "mean_log_views": 2.75,
     "median_views": 4,
-    "weight": 1.732
+    "weight": 1.702
    },
    "20": {
     "n": 9,
     "mean_log_views": 1.581,
     "median_views": 4,
-    "weight": 0.538
+    "weight": 0.528
    },
    "19": {
     "n": 9,
-    "mean_log_views": 1.809,
+    "mean_log_views": 1.886,
     "median_views": 4,
-    "weight": 0.676
+    "weight": 0.717
    },
    "17": {
     "n": 1,
@@ -4214,7 +4227,8 @@
     ],
     "held": [],
     "slots": [
-     21
+     20,
+     23
     ],
     "slots_waiting": []
    },
@@ -4385,7 +4399,8 @@
     ],
     "held": [],
     "slots": [
-     19
+     19,
+     22
     ],
     "slots_waiting": []
    }
