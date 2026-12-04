@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-04T20:43:12Z",
- "stats_updated_at": "2026-12-04T20:43:12Z",
+ "generated_at": "2026-12-04T21:16:00Z",
+ "stats_updated_at": "2026-12-04T21:16:00Z",
  "budget": {
   "cap": 5,
   "left": 5,
@@ -30,7 +30,7 @@
    "stats": {
     "name": "Five Stars Deep",
     "subscribers": 0,
-    "views": 310,
+    "views": 312,
     "videos": 14,
     "source": "rss"
    },
@@ -169,6 +169,11 @@
       [
        "2026-12-04T16:15:49Z",
        41,
+       2
+      ],
+      [
+       "2026-12-04T21:16:00Z",
+       43,
        2
       ]
      ],
@@ -950,7 +955,6 @@
     }
    ],
    "slots_waiting": [
-    "2026-12-04T19:00:00Z",
     "2026-12-04T23:00:00Z",
     "2026-12-05T18:00:00Z",
     "2026-12-05T23:00:00Z",
@@ -1040,6 +1044,11 @@
       [
        "2026-12-04T12:15:47Z",
        2,
+       0
+      ],
+      [
+       "2026-12-04T21:16:00Z",
+       3,
        0
       ]
      ],
@@ -3495,14 +3504,14 @@
    "stats": {
     "name": "Bean Samjhaye",
     "subscribers": 1,
-    "views": 2518,
+    "views": 2795,
     "videos": 3,
     "source": "rss"
    },
    "totals": {
     "published": 3,
     "queued": 8,
-    "views": 2552,
+    "views": 2829,
     "likes": 50
    },
    "today": {
@@ -3527,7 +3536,7 @@
      "streamer": null,
      "score": 93,
      "url": "https://www.youtube.com/shorts/-5S3Osa1uME",
-     "views": 865,
+     "views": 943,
      "likes": 36,
      "comments": 0,
      "history": [
@@ -3555,6 +3564,11 @@
        "2026-12-04T20:43:12Z",
        831,
        34
+      ],
+      [
+       "2026-12-04T21:16:00Z",
+       865,
+       36
       ]
      ],
      "seconds": 56.9,
@@ -3573,7 +3587,7 @@
      "streamer": null,
      "score": 94,
      "url": "https://www.youtube.com/shorts/TKIaWaZnyf4",
-     "views": 1013,
+     "views": 1212,
      "likes": 9,
      "comments": 0,
      "history": [
@@ -3615,6 +3629,11 @@
       [
        "2026-12-04T20:43:12Z",
        936,
+       9
+      ],
+      [
+       "2026-12-04T21:16:00Z",
+       1013,
        9
       ]
      ],
@@ -4063,14 +4082,14 @@
   }
  },
  "learned": {
-  "samples": 42,
-  "overall": 2.324,
+  "samples": 43,
+  "overall": 2.315,
   "style": {
    "stack": {
     "n": 14,
     "mean_log_views": 1.996,
     "median_views": 4,
-    "weight": 0.72
+    "weight": 0.726
    },
    "fullframe": {
     "n": 15,
@@ -4089,6 +4108,12 @@
     "mean_log_views": 6.515,
     "median_views": 674,
     "weight": 1.0
+   },
+   "story-2d": {
+    "n": 1,
+    "mean_log_views": 1.946,
+    "median_views": 6,
+    "weight": 1.0
    }
   },
   "streamer": {
@@ -4096,7 +4121,7 @@
     "n": 13,
     "mean_log_views": 1.922,
     "median_views": 5,
-    "weight": 0.669
+    "weight": 0.675
    },
    "CarryMinati": {
     "n": 10,
@@ -4170,7 +4195,7 @@
     "n": 8,
     "mean_log_views": 1.791,
     "median_views": 4,
-    "weight": 0.587
+    "weight": 0.592
    },
    "18": {
     "n": 10,
@@ -4188,12 +4213,18 @@
     "n": 9,
     "mean_log_views": 1.963,
     "median_views": 4,
-    "weight": 0.697
+    "weight": 0.703
    },
    "17": {
     "n": 1,
     "mean_log_views": 7.279,
     "median_views": 1449,
+    "weight": 1.0
+   },
+   "16": {
+    "n": 1,
+    "mean_log_views": 1.946,
+    "median_views": 6,
     "weight": 1.0
    }
   }
