@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-04T22:15:53Z",
- "stats_updated_at": "2026-12-04T22:15:53Z",
+ "generated_at": "2026-12-04T23:15:39Z",
+ "stats_updated_at": "2026-12-04T23:15:39Z",
  "budget": {
   "cap": 5,
   "left": 5,
   "next_free": null,
   "api": {
-   "left": 1,
+   "left": 0,
    "cap": 6,
    "resets": "2026-12-05T08:00:00Z",
    "channels": [
@@ -975,8 +975,8 @@
     "source": "rss"
    },
    "totals": {
-    "published": 10,
-    "queued": 5,
+    "published": 11,
+    "queued": 4,
     "views": 4426,
     "likes": 60
    },
@@ -988,6 +988,26 @@
     ]
    },
    "published": [
+    {
+     "title": "zackrawrr Broke GTA 6 So Hard It Ran Out of Cops 😭",
+     "published_at": "2026-12-04T23:15:39Z",
+     "slot": "2026-12-04@18",
+     "youtube_id": "-9o0ehDRbVc",
+     "thumb": "thumbs/35dec66c0b60.jpg",
+     "thumb_alt": "https://i.ytimg.com/vi/-9o0ehDRbVc/hqdefault.jpg",
+     "thumb_sm": "thumbs/sm/35dec66c0b60.jpg",
+     "thumb_text": "NO MORE COPS",
+     "style": "hookcard",
+     "streamer": "zackrawrr",
+     "score": 58.0,
+     "url": "https://www.youtube.com/shorts/-9o0ehDRbVc",
+     "views": null,
+     "likes": null,
+     "comments": null,
+     "history": [],
+     "seconds": 32.5,
+     "source_url": "https://www.twitch.tv/videos/2943501971"
+    },
     {
      "title": "zackrawrr Cracks Up as GTA 6 Propeller Takes an Arm 😂",
      "published_at": "2026-12-03T23:15:26Z",
@@ -1669,45 +1689,7 @@
      "source_url": "https://www.twitch.tv/videos/2936386266"
     }
    ],
-   "queue": [
-    {
-     "id": "35dec66c0b60",
-     "title": "zackrawrr Broke GTA 6 So Hard It Ran Out of Cops 😭",
-     "streamer": "zackrawrr",
-     "style": "hookcard",
-     "thumb_sm": "thumbs/sm/35dec66c0b60.jpg",
-     "score": 58.0,
-     "seconds": 32.5,
-     "eta": "2026-12-04T23:00:00Z",
-     "thumb": "thumbs/35dec66c0b60.jpg",
-     "thumb_text": "NO MORE COPS",
-     "tags": [
-      "zackrawrr",
-      "gta 6",
-      "gta 6 cops",
-      "six stars",
-      "gta 6 police",
-      "gta 6 wanted level",
-      "gta 6 funny moments",
-      "gta 6 glitch",
-      "gta vi",
-      "gta 6 gameplay",
-      "gta 6 shorts",
-      "streamer clips"
-     ],
-     "description": "zackrawrr killed so many cops that GTA 6 stopped sending more. Is this a real render cap?\n\n🎮 Streamer: zackrawrr\n📺 Full stream: https://www.twitch.tv/videos/2943501971\n\nClipped with credit. All rights belong to the streamer.\n\n#gta6 #shorts #streamer #gta #gaming #wantedlevel",
-     "drive_id": "1fblUPUW1Uhcr8HYGwUUCe4xWoG9KpR89",
-     "review": "approved",
-     "why": "A clear on-screen absurdity (six stars but no cops spawning) with the streamer reacting and explaining the punchline.",
-     "hook2": "WATCH THE STREETS",
-     "end_text": "WASTED",
-     "next": false,
-     "created_at": "2026-11-29T15:24:46Z",
-     "source_url": "https://www.twitch.tv/videos/2943501971",
-     "v2": true,
-     "hd": true
-    }
-   ],
+   "queue": [],
    "review": [
     {
      "id": "c671402f4e75",
@@ -1867,7 +1849,6 @@
     }
    ],
    "slots_waiting": [
-    "2026-12-04T23:00:00Z",
     "2026-12-05T22:00:00Z",
     "2026-12-06T22:00:00Z"
    ]
@@ -3574,6 +3555,11 @@
        "2026-12-04T22:15:53Z",
        962,
        36
+      ],
+      [
+       "2026-12-04T23:15:39Z",
+       1221,
+       36
       ]
      ],
      "seconds": 56.9,
@@ -4092,14 +4078,14 @@
   }
  },
  "learned": {
-  "samples": 43,
-  "overall": 2.315,
+  "samples": 44,
+  "overall": 2.263,
   "style": {
    "stack": {
     "n": 14,
     "mean_log_views": 1.996,
     "median_views": 4,
-    "weight": 0.726
+    "weight": 0.766
    },
    "fullframe": {
     "n": 15,
@@ -4108,9 +4094,9 @@
     "weight": 0.5
    },
    "hookcard": {
-    "n": 12,
-    "mean_log_views": 3.384,
-    "median_views": 6,
+    "n": 13,
+    "mean_log_views": 3.123,
+    "median_views": 5,
     "weight": 2.0
    },
    "studio": {
@@ -4131,7 +4117,7 @@
     "n": 13,
     "mean_log_views": 1.922,
     "median_views": 5,
-    "weight": 0.675
+    "weight": 0.711
    },
    "CarryMinati": {
     "n": 10,
@@ -4140,10 +4126,10 @@
     "weight": 0.5
    },
    "zackrawrr": {
-    "n": 3,
-    "mean_log_views": 3.221,
-    "median_views": 3,
-    "weight": 1.0
+    "n": 4,
+    "mean_log_views": 2.416,
+    "median_views": 2,
+    "weight": 1.165
    },
    "IShowSpeed": {
     "n": 2,
@@ -4205,13 +4191,13 @@
     "n": 8,
     "mean_log_views": 1.791,
     "median_views": 4,
-    "weight": 0.592
+    "weight": 0.624
    },
    "18": {
-    "n": 10,
-    "mean_log_views": 3.167,
-    "median_views": 6,
-    "weight": 2.0
+    "n": 11,
+    "mean_log_views": 2.879,
+    "median_views": 4,
+    "weight": 1.853
    },
    "20": {
     "n": 10,
@@ -4223,7 +4209,7 @@
     "n": 9,
     "mean_log_views": 1.963,
     "median_views": 4,
-    "weight": 0.703
+    "weight": 0.741
    },
    "17": {
     "n": 1,
@@ -4240,6 +4226,19 @@
   }
  },
  "runs": [
+  {
+   "job": "publish",
+   "at": "2026-12-04T23:17:45Z",
+   "status": "ok",
+   "message": "meltdown: zackrawrr Broke GTA 6 So Hard It Ran Out of Cops 😭 (via own uploader)",
+   "slot": "2026-12-04@18"
+  },
+  {
+   "job": "publish",
+   "at": "2026-12-04T23:16:35Z",
+   "status": "warn",
+   "message": "fivestars: slot 2026-12-04@18 skipped: no approved Shorts (4 waiting for your review on the dashboard)"
+  },
   {
    "job": "publish",
    "at": "2026-12-04T19:17:17Z",
@@ -4603,19 +4602,6 @@
    "at": "2026-11-30T18:16:44Z",
    "status": "warn",
    "message": "fivestars: slot 2026-11-30@13 skipped: no approved Shorts (8 waiting for your review on the dashboard)"
-  },
-  {
-   "job": "publish",
-   "at": "2026-11-30T14:16:43Z",
-   "status": "ok",
-   "message": "hindi: Carry Stole a Porsche in GTA 6 and Couldn't Handle It 🏎️ (via own uploader)",
-   "slot": "2026-11-30@19"
-  },
-  {
-   "job": "produce",
-   "at": "2026-11-30T03:07:41Z",
-   "status": "ok",
-   "message": "4 clip(s) queued from 1 stream(s)"
   }
  ],
  "instagram": {
