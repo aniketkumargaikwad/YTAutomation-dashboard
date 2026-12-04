@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-04T18:15:45Z",
- "stats_updated_at": "2026-12-04T18:15:45Z",
+ "generated_at": "2026-12-04T19:15:58Z",
+ "stats_updated_at": "2026-12-04T19:15:58Z",
  "budget": {
   "cap": 5,
   "left": 5,
@@ -2472,7 +2472,7 @@
     "name": "Gully wanted",
     "subscribers": 0,
     "views": 36,
-    "videos": 10,
+    "videos": 11,
     "source": "rss"
    },
    "totals": {
@@ -2482,7 +2482,7 @@
     "likes": 7
    },
    "today": {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "count": 1,
     "slots": [
      20
@@ -2944,7 +2944,8 @@
    "review": [],
    "slots_waiting": [
     "2026-12-05T14:30:00Z",
-    "2026-12-06T14:30:00Z"
+    "2026-12-06T14:30:00Z",
+    "2026-12-07T14:30:00Z"
    ]
   },
   "beanexplains": {
@@ -2955,7 +2956,7 @@
    "stats": {
     "name": "Bean Explains",
     "subscribers": 1,
-    "views": 6,
+    "views": 7,
     "videos": 3,
     "source": "rss"
    },
@@ -2966,10 +2967,10 @@
     "likes": 4
    },
    "today": {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "count": 2,
     "slots": [
-     18,
+     20,
      22
     ]
    },
@@ -3263,7 +3264,7 @@
      "thumb_sm": "thumbs/sm/f9f698a66e6d.jpg",
      "score": 88,
      "seconds": 48.6,
-     "eta": null,
+     "eta": "2026-12-07T12:30:00Z",
      "thumb": "thumbs/f9f698a66e6d.jpg",
      "thumb_text": null,
      "tags": [
@@ -3307,7 +3308,7 @@
      "thumb_sm": "thumbs/sm/61d26bfa8f58.jpg",
      "score": 87,
      "seconds": 53.7,
-     "eta": null,
+     "eta": "2026-12-07T16:30:00Z",
      "thumb": "thumbs/61d26bfa8f58.jpg",
      "thumb_text": null,
      "tags": [
@@ -3481,7 +3482,9 @@
     "2026-12-05T14:30:00Z",
     "2026-12-05T16:30:00Z",
     "2026-12-06T12:30:00Z",
-    "2026-12-06T16:30:00Z"
+    "2026-12-06T16:30:00Z",
+    "2026-12-07T12:30:00Z",
+    "2026-12-07T16:30:00Z"
    ]
   },
   "beansamjhaye": {
@@ -3492,18 +3495,18 @@
    "stats": {
     "name": "Bean Samjhaye",
     "subscribers": 1,
-    "views": 1678,
+    "views": 1812,
     "videos": 3,
     "source": "rss"
    },
    "totals": {
     "published": 3,
     "queued": 8,
-    "views": 1663,
-    "likes": 25
+    "views": 1846,
+    "likes": 37
    },
    "today": {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "count": 2,
     "slots": [
      18,
@@ -3524,8 +3527,8 @@
      "streamer": null,
      "score": 93,
      "url": "https://www.youtube.com/shorts/-5S3Osa1uME",
-     "views": 408,
-     "likes": 12,
+     "views": 576,
+     "likes": 23,
      "comments": 0,
      "history": [
       [
@@ -3537,6 +3540,11 @@
        "2026-12-04T18:15:45Z",
        13,
        1
+      ],
+      [
+       "2026-12-04T19:15:58Z",
+       416,
+       12
       ]
      ],
      "seconds": 56.9,
@@ -3555,8 +3563,8 @@
      "streamer": null,
      "score": 94,
      "url": "https://www.youtube.com/shorts/TKIaWaZnyf4",
-     "views": 581,
-     "likes": 8,
+     "views": 596,
+     "likes": 9,
      "comments": 0,
      "history": [
       [
@@ -3583,6 +3591,11 @@
        "2026-12-04T18:15:45Z",
        581,
        8
+      ],
+      [
+       "2026-12-04T19:15:58Z",
+       596,
+       9
       ]
      ],
      "seconds": 62.6,
@@ -3857,7 +3870,7 @@
      "thumb_sm": "thumbs/sm/810d3f2e4366.jpg",
      "score": 88,
      "seconds": 61.3,
-     "eta": null,
+     "eta": "2026-12-07T13:30:00Z",
      "thumb": "thumbs/810d3f2e4366.jpg",
      "thumb_text": null,
      "tags": [
@@ -3899,7 +3912,7 @@
      "thumb_sm": "thumbs/sm/01f0bc5bac07.jpg",
      "score": 87,
      "seconds": 63.9,
-     "eta": null,
+     "eta": "2026-12-07T15:30:00Z",
      "thumb": "thumbs/01f0bc5bac07.jpg",
      "thumb_text": null,
      "tags": [
@@ -4023,7 +4036,9 @@
     "2026-12-05T12:30:00Z",
     "2026-12-05T15:30:00Z",
     "2026-12-06T12:30:00Z",
-    "2026-12-06T16:30:00Z"
+    "2026-12-06T16:30:00Z",
+    "2026-12-07T13:30:00Z",
+    "2026-12-07T15:30:00Z"
    ]
   }
  },
@@ -4164,6 +4179,12 @@
   }
  },
  "runs": [
+  {
+   "job": "publish",
+   "at": "2026-12-04T19:17:17Z",
+   "status": "warn",
+   "message": "fivestars: slot 2026-12-04@14 skipped: no approved Shorts (4 waiting for your review on the dashboard)"
+  },
   {
    "job": "publish",
    "at": "2026-12-04T17:17:36Z",
@@ -4534,13 +4555,6 @@
    "at": "2026-11-30T03:07:41Z",
    "status": "ok",
    "message": "4 clip(s) queued from 1 stream(s)"
-  },
-  {
-   "job": "publish",
-   "at": "2026-11-30T00:16:46Z",
-   "status": "ok",
-   "message": "winchat: Speed Asked Chat If He Could Pee Mid-GTA 6 😭 (via own uploader)",
-   "slot": "2026-11-29@19"
   }
  ],
  "instagram": {
