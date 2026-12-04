@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-04T04:15:28Z",
- "stats_updated_at": "2026-12-04T04:15:28Z",
+ "generated_at": "2026-12-04T08:44:10Z",
+ "stats_updated_at": "2026-12-04T08:44:10Z",
  "budget": {
   "cap": 5,
   "left": 5,
   "next_free": null,
   "api": {
-   "left": 2,
+   "left": 6,
    "cap": 6,
-   "resets": "2026-12-04T08:00:00Z",
+   "resets": "2026-12-05T08:00:00Z",
    "channels": [
     "Five Stars Deep",
     "Meltdown On Stream",
@@ -41,10 +41,10 @@
     "likes": 20
    },
    "today": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "count": 2,
     "slots": [
-     13,
+     14,
      18
     ]
    },
@@ -790,7 +790,9 @@
     "2026-12-04T19:00:00Z",
     "2026-12-04T23:00:00Z",
     "2026-12-05T18:00:00Z",
-    "2026-12-05T23:00:00Z"
+    "2026-12-05T23:00:00Z",
+    "2026-12-06T18:00:00Z",
+    "2026-12-06T23:00:00Z"
    ]
   },
   "meltdown": {
@@ -801,18 +803,18 @@
    "stats": {
     "name": "Meltdown On Stream",
     "subscribers": 2,
-    "views": 4417,
+    "views": 4419,
     "videos": 10,
     "source": "rss"
    },
    "totals": {
     "published": 10,
     "queued": 1,
-    "views": 4421,
+    "views": 4424,
     "likes": 60
    },
    "today": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "count": 1,
     "slots": [
      18
@@ -858,7 +860,7 @@
      "streamer": "zackrawrr",
      "score": 75.0,
      "url": "https://www.youtube.com/shorts/T7mdf719MzA",
-     "views": 1,
+     "views": 2,
      "likes": 0,
      "comments": 0,
      "history": [
@@ -925,7 +927,7 @@
      "streamer": "xQc",
      "score": 52.0,
      "url": "https://www.youtube.com/shorts/OUviOwrDNjY",
-     "views": 5,
+     "views": 7,
      "likes": 1,
      "comments": 0,
      "history": [
@@ -942,6 +944,11 @@
       [
        "2026-12-02T16:15:41Z",
        5,
+       1
+      ],
+      [
+       "2026-12-04T08:44:10Z",
+       7,
        1
       ]
      ],
@@ -1512,7 +1519,8 @@
    "review": [],
    "slots_waiting": [
     "2026-12-04T23:00:00Z",
-    "2026-12-05T22:00:00Z"
+    "2026-12-05T22:00:00Z",
+    "2026-12-06T22:00:00Z"
    ]
   },
   "winchat": {
@@ -1534,10 +1542,10 @@
     "likes": 9
    },
    "today": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "count": 1,
     "slots": [
-     19
+     20
     ]
    },
    "published": [
@@ -1945,7 +1953,8 @@
    "review": [],
    "slots_waiting": [
     "2026-12-05T01:00:00Z",
-    "2026-12-06T01:00:00Z"
+    "2026-12-06T01:00:00Z",
+    "2026-12-07T01:00:00Z"
    ]
   },
   "hindi": {
@@ -2448,15 +2457,15 @@
    "stats": {
     "name": "Bean Explains",
     "subscribers": 1,
-    "views": 3,
+    "views": 4,
     "videos": 1,
     "source": "rss"
    },
    "totals": {
     "published": 1,
     "queued": 11,
-    "views": 3,
-    "likes": 1
+    "views": 4,
+    "likes": 2
    },
    "today": {
     "date": "2026-12-04",
@@ -2480,8 +2489,8 @@
      "streamer": null,
      "score": 95,
      "url": "https://www.youtube.com/shorts/-5x3YvhGChs",
-     "views": 3,
-     "likes": 1,
+     "views": 4,
+     "likes": 2,
      "comments": 0,
      "history": [
       [
@@ -2493,6 +2502,11 @@
        "2026-12-04T01:57:26Z",
        3,
        1
+      ],
+      [
+       "2026-12-04T08:44:10Z",
+       4,
+       2
       ]
      ],
      "seconds": 48.3,
@@ -3539,24 +3553,24 @@
  },
  "learned": {
   "samples": 40,
-  "overall": 2.219,
+  "overall": 2.236,
   "style": {
    "stack": {
     "n": 14,
     "mean_log_views": 1.985,
     "median_views": 4,
-    "weight": 0.792
+    "weight": 0.778
    },
    "fullframe": {
     "n": 14,
     "mean_log_views": 1.532,
     "median_views": 4,
-    "weight": 0.503
+    "weight": 0.5
    },
    "hookcard": {
     "n": 12,
-    "mean_log_views": 3.292,
-    "median_views": 5,
+    "mean_log_views": 3.35,
+    "median_views": 6,
     "weight": 2.0
    }
   },
@@ -3565,7 +3579,7 @@
     "n": 13,
     "mean_log_views": 1.922,
     "median_views": 5,
-    "weight": 0.743
+    "weight": 0.73
    },
    "CarryMinati": {
     "n": 9,
@@ -3575,7 +3589,7 @@
    },
    "zackrawrr": {
     "n": 3,
-    "mean_log_views": 2.99,
+    "mean_log_views": 3.125,
     "median_views": 2,
     "weight": 1.0
    },
@@ -3605,8 +3619,8 @@
    },
    "xQc": {
     "n": 3,
-    "mean_log_views": 3.39,
-    "median_views": 5,
+    "mean_log_views": 3.486,
+    "median_views": 7,
     "weight": 1.0
    },
    "Fanum": {
@@ -3639,25 +3653,25 @@
     "n": 8,
     "mean_log_views": 1.772,
     "median_views": 4,
-    "weight": 0.64
+    "weight": 0.629
    },
    "18": {
     "n": 9,
-    "mean_log_views": 2.75,
+    "mean_log_views": 2.782,
     "median_views": 4,
-    "weight": 1.702
+    "weight": 1.727
    },
    "20": {
     "n": 9,
     "mean_log_views": 1.581,
     "median_views": 4,
-    "weight": 0.528
+    "weight": 0.519
    },
    "19": {
     "n": 9,
-    "mean_log_views": 1.886,
+    "mean_log_views": 1.931,
     "median_views": 4,
-    "weight": 0.717
+    "weight": 0.737
    },
    "17": {
     "n": 1,
