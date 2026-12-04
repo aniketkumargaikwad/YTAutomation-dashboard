@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-04T00:15:30Z",
- "stats_updated_at": "2026-12-04T00:15:30Z",
+ "generated_at": "2026-12-04T01:16:47Z",
+ "stats_updated_at": "2026-12-04T01:16:47Z",
  "budget": {
   "cap": 5,
   "left": 5,
@@ -30,14 +30,14 @@
    "stats": {
     "name": "Five Stars Deep",
     "subscribers": 0,
-    "views": 303,
+    "views": 306,
     "videos": 14,
     "source": "rss"
    },
    "totals": {
     "published": 14,
     "queued": 0,
-    "views": 305,
+    "views": 306,
     "likes": 20
    },
    "today": {
@@ -62,7 +62,7 @@
      "streamer": "Agent00",
      "score": 66.0,
      "url": "https://www.youtube.com/shorts/gGvU2PILXpI",
-     "views": 36,
+     "views": 37,
      "likes": 1,
      "comments": 0,
      "history": [
@@ -154,6 +154,11 @@
       [
        "2026-12-03T23:15:26Z",
        36,
+       1
+      ],
+      [
+       "2026-12-04T01:16:47Z",
+       37,
        1
       ]
      ],
@@ -782,7 +787,6 @@
    "queue": [],
    "review": [],
    "slots_waiting": [
-    "2026-12-03T23:00:00Z",
     "2026-12-04T19:00:00Z",
     "2026-12-04T23:00:00Z",
     "2026-12-05T18:00:00Z",
@@ -2440,15 +2444,15 @@
    "stats": {
     "name": "Bean Explains",
     "subscribers": 0,
-    "views": 0,
-    "videos": 0,
+    "views": 3,
+    "videos": 1,
     "source": "rss"
    },
    "totals": {
     "published": 1,
     "queued": 11,
-    "views": 0,
-    "likes": 0
+    "views": 3,
+    "likes": 1
    },
    "today": {
     "date": "2026-12-03",
@@ -2471,8 +2475,8 @@
      "streamer": null,
      "score": 95,
      "url": "https://www.youtube.com/shorts/-5x3YvhGChs",
-     "views": 0,
-     "likes": 0,
+     "views": 3,
+     "likes": 1,
      "comments": 0,
      "history": [
       [
@@ -3069,6 +3073,11 @@
        "2026-12-04T00:15:30Z",
        673,
        6
+      ],
+      [
+       "2026-12-04T01:16:47Z",
+       674,
+       6
       ]
      ],
      "seconds": 57.3,
@@ -3506,24 +3515,24 @@
   }
  },
  "learned": {
-  "samples": 39,
-  "overall": 2.257,
+  "samples": 40,
+  "overall": 2.201,
   "style": {
    "stack": {
     "n": 14,
-    "mean_log_views": 1.983,
+    "mean_log_views": 1.985,
     "median_views": 4,
-    "weight": 0.76
+    "weight": 0.806
    },
    "fullframe": {
     "n": 14,
     "mean_log_views": 1.532,
     "median_views": 4,
-    "weight": 0.5
+    "weight": 0.512
    },
    "hookcard": {
-    "n": 11,
-    "mean_log_views": 3.528,
+    "n": 12,
+    "mean_log_views": 3.234,
     "median_views": 5,
     "weight": 2.0
    }
@@ -3533,7 +3542,7 @@
     "n": 13,
     "mean_log_views": 1.922,
     "median_views": 5,
-    "weight": 0.715
+    "weight": 0.756
    },
    "CarryMinati": {
     "n": 9,
@@ -3542,9 +3551,9 @@
     "weight": 0.5
    },
    "zackrawrr": {
-    "n": 2,
-    "mean_log_views": 4.138,
-    "median_views": 62,
+    "n": 3,
+    "mean_log_views": 2.759,
+    "median_views": 2,
     "weight": 1.0
    },
    "IShowSpeed": {
@@ -3585,8 +3594,8 @@
    },
    "Agent00": {
     "n": 1,
-    "mean_log_views": 3.611,
-    "median_views": 36,
+    "mean_log_views": 3.638,
+    "median_views": 37,
     "weight": 1.0
    }
   },
@@ -3605,27 +3614,27 @@
    },
    "13": {
     "n": 8,
-    "mean_log_views": 1.769,
+    "mean_log_views": 1.772,
     "median_views": 4,
-    "weight": 0.614
+    "weight": 0.651
    },
    "18": {
     "n": 9,
     "mean_log_views": 2.75,
     "median_views": 4,
-    "weight": 1.638
+    "weight": 1.732
    },
    "20": {
     "n": 9,
     "mean_log_views": 1.581,
     "median_views": 4,
-    "weight": 0.509
+    "weight": 0.538
    },
    "19": {
-    "n": 8,
-    "mean_log_views": 2.035,
+    "n": 9,
+    "mean_log_views": 1.809,
     "median_views": 4,
-    "weight": 0.801
+    "weight": 0.676
    },
    "17": {
     "n": 1,
