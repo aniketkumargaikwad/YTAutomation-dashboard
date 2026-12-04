@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-04T12:15:47Z",
- "stats_updated_at": "2026-12-04T12:15:47Z",
+ "generated_at": "2026-12-04T13:15:49Z",
+ "stats_updated_at": "2026-12-04T13:15:49Z",
  "budget": {
   "cap": 5,
   "left": 5,
   "next_free": null,
   "api": {
-   "left": 6,
+   "left": 4,
    "cap": 6,
    "resets": "2026-12-05T08:00:00Z",
    "channels": [
@@ -30,7 +30,7 @@
    "stats": {
     "name": "Five Stars Deep",
     "subscribers": 0,
-    "views": 307,
+    "views": 308,
     "videos": 14,
     "source": "rss"
    },
@@ -969,7 +969,7 @@
     "published": 10,
     "queued": 5,
     "views": 4425,
-    "likes": 1033
+    "likes": 60
    },
    "today": {
     "date": "2026-12-04",
@@ -1315,7 +1315,7 @@
      "score": 55.0,
      "url": "https://www.youtube.com/shorts/8w_pzSRIhjA",
      "views": 1205,
-     "likes": 992,
+     "likes": 19,
      "comments": 0,
      "history": [
       [
@@ -1362,6 +1362,11 @@
        "2026-12-04T12:15:47Z",
        1205,
        992
+      ],
+      [
+       "2026-12-04T13:15:49Z",
+       1205,
+       19
       ]
      ],
      "seconds": 33.43,
@@ -1869,7 +1874,7 @@
     "published": 8,
     "queued": 5,
     "views": 35,
-    "likes": 85
+    "likes": 9
    },
    "today": {
     "date": "2026-12-04",
@@ -2149,7 +2154,7 @@
      "score": 86,
      "url": "https://www.youtube.com/shorts/Z1BKmibYSos",
      "views": 6,
-     "likes": 78,
+     "likes": 2,
      "comments": 1,
      "history": [
       [
@@ -2191,6 +2196,11 @@
        "2026-12-04T12:15:47Z",
        6,
        78
+      ],
+      [
+       "2026-12-04T13:15:49Z",
+       6,
+       2
       ]
      ],
      "seconds": 33,
@@ -2456,7 +2466,7 @@
    "stats": {
     "name": "Gully wanted",
     "subscribers": 0,
-    "views": 34,
+    "views": 36,
     "videos": 10,
     "source": "rss"
    },
@@ -2958,8 +2968,8 @@
     "source": "rss"
    },
    "totals": {
-    "published": 1,
-    "queued": 11,
+    "published": 2,
+    "queued": 10,
     "views": 5,
     "likes": 3
    },
@@ -2972,6 +2982,26 @@
     ]
    },
    "published": [
+    {
+     "title": "If your elevator cable snaps, you WON'T fall",
+     "published_at": "2026-12-04T13:15:49Z",
+     "slot": "2026-12-04@18",
+     "youtube_id": "L3-BHq_yY84",
+     "thumb": "thumbs/687914f75379.jpg",
+     "thumb_alt": "https://i.ytimg.com/vi/L3-BHq_yY84/hqdefault.jpg",
+     "thumb_sm": "thumbs/sm/687914f75379.jpg",
+     "thumb_text": null,
+     "style": "build-up-3d",
+     "streamer": null,
+     "score": 94,
+     "url": "https://www.youtube.com/shorts/L3-BHq_yY84",
+     "views": null,
+     "likes": null,
+     "comments": null,
+     "history": [],
+     "seconds": 50.0,
+     "source_url": null
+    },
     {
      "title": "Australia declared war on birds… and LOST",
      "published_at": "2026-12-03T21:15:49Z",
@@ -3015,50 +3045,6 @@
     }
    ],
    "queue": [
-    {
-     "id": "687914f75379",
-     "title": "If your elevator cable snaps, you WON'T fall",
-     "streamer": null,
-     "style": "build-up-3d",
-     "thumb_sm": "thumbs/sm/687914f75379.jpg",
-     "score": 94,
-     "seconds": 50.0,
-     "eta": "2026-12-04T12:30:00Z",
-     "thumb": "thumbs/687914f75379.jpg",
-     "thumb_text": null,
-     "tags": [
-      "engineering",
-      "elevator",
-      "howitworks",
-      "3danimation",
-      "science",
-      "explained",
-      "how it works",
-      "how things work",
-      "weird history",
-      "true stories",
-      "engineering explained",
-      "science facts",
-      "did you know",
-      "fun facts",
-      "history facts",
-      "animated shorts",
-      "3d animation",
-      "educational shorts",
-      "bean explains"
-     ],
-     "description": "Elisha Otis proved it in 1854 by cutting his own rope in front of a crowd 😳 Tag someone who takes the stairs.\n\n🔔 New Short every day: weird true stories & how things really work.\n#shorts #explained #didyouknow #engineering #elevator #howitworks #3danimation #science",
-     "drive_id": "1uoBbXdaIRwXFvj-Y3ESZDSf30zfayJ9T",
-     "review": "approved",
-     "why": null,
-     "hook2": null,
-     "end_text": null,
-     "next": false,
-     "created_at": "2026-12-03T02:50:52Z",
-     "source_url": null,
-     "v2": false,
-     "hd": false
-    },
     {
      "id": "054c4602f09e",
      "title": "Pilots are never supposed to eat the same meal. Here's why",
@@ -3502,7 +3488,6 @@
    ],
    "review": [],
    "slots_waiting": [
-    "2026-12-04T12:30:00Z",
     "2026-12-04T16:30:00Z",
     "2026-12-05T14:30:00Z",
     "2026-12-05T16:30:00Z",
@@ -3523,10 +3508,10 @@
     "source": "rss"
    },
    "totals": {
-    "published": 1,
-    "queued": 10,
+    "published": 2,
+    "queued": 9,
     "views": 674,
-    "likes": 6
+    "likes": 345
    },
    "today": {
     "date": "2026-12-04",
@@ -3537,6 +3522,26 @@
     ]
    },
    "published": [
+    {
+     "title": "लिफ्ट की केबल टूटे, फिर भी तुम नहीं गिरोगे 😳",
+     "published_at": "2026-12-04T13:15:49Z",
+     "slot": "2026-12-04@18",
+     "youtube_id": "TKIaWaZnyf4",
+     "thumb": "thumbs/08bf46e9f7e0.jpg",
+     "thumb_alt": "https://i.ytimg.com/vi/TKIaWaZnyf4/hqdefault.jpg",
+     "thumb_sm": "thumbs/sm/08bf46e9f7e0.jpg",
+     "thumb_text": null,
+     "style": "studio",
+     "streamer": null,
+     "score": 94,
+     "url": "https://www.youtube.com/shorts/TKIaWaZnyf4",
+     "views": null,
+     "likes": null,
+     "comments": null,
+     "history": [],
+     "seconds": 62.6,
+     "source_url": null
+    },
     {
      "title": "ऑस्ट्रेलिया ने पक्षियों से जंग लड़ी… और हार गया 😳",
      "published_at": "2026-12-03T13:15:33Z",
@@ -3551,7 +3556,7 @@
      "score": 95,
      "url": "https://www.youtube.com/shorts/ySGq1pEFF00",
      "views": 674,
-     "likes": 6,
+     "likes": 345,
      "comments": 0,
      "history": [
       [
@@ -3613,6 +3618,11 @@
        "2026-12-04T02:15:33Z",
        674,
        5
+      ],
+      [
+       "2026-12-04T13:15:49Z",
+       674,
+       345
       ]
      ],
      "seconds": 57.3,
@@ -3620,48 +3630,6 @@
     }
    ],
    "queue": [
-    {
-     "id": "08bf46e9f7e0",
-     "title": "लिफ्ट की केबल टूटे, फिर भी तुम नहीं गिरोगे 😳",
-     "streamer": null,
-     "style": "studio",
-     "thumb_sm": "thumbs/sm/08bf46e9f7e0.jpg",
-     "score": 94,
-     "seconds": 62.6,
-     "eta": "2026-12-04T12:30:00Z",
-     "thumb": "thumbs/08bf46e9f7e0.jpg",
-     "thumb_text": null,
-     "tags": [
-      "engineering",
-      "howitworks",
-      "हिंदी",
-      "facts",
-      "hindifacts",
-      "hindi facts",
-      "facts in hindi",
-      "kaise kaam karta hai",
-      "science in hindi",
-      "history in hindi",
-      "amazing facts hindi",
-      "engineering in hindi",
-      "rochak tathya",
-      "did you know hindi",
-      "animated facts hindi",
-      "hindi shorts",
-      "bean samjhaye"
-     ],
-     "description": "1854 में ओटिस ने भीड़ के सामने अपनी ही रस्सी कटवा दी थी।\n\n🔔 रोज़ एक नया Short: अजीब सच और चीज़ें कैसे काम करती हैं।\n#shorts #hindifacts #factsinhindi #engineering #howitworks #हिंदी",
-     "drive_id": "1q1hxgqMLkz0J4cjVeXjPzpstpWBj0fV9",
-     "review": "approved",
-     "why": null,
-     "hook2": null,
-     "end_text": null,
-     "next": false,
-     "created_at": "2026-12-03T03:10:39Z",
-     "source_url": null,
-     "v2": false,
-     "hd": false
-    },
     {
      "id": "c597fda183e4",
      "title": "पायलट कभी एक जैसा खाना नहीं खाते। वजह जानकर हैरान हो जाओगे ✈️",
@@ -4043,7 +4011,6 @@
    ],
    "review": [],
    "slots_waiting": [
-    "2026-12-04T12:30:00Z",
     "2026-12-04T15:30:00Z",
     "2026-12-05T12:30:00Z",
     "2026-12-05T15:30:00Z",
@@ -4053,14 +4020,14 @@
   }
  },
  "learned": {
-  "samples": 40,
-  "overall": 2.24,
+  "samples": 41,
+  "overall": 2.345,
   "style": {
    "stack": {
     "n": 14,
     "mean_log_views": 1.989,
     "median_views": 4,
-    "weight": 0.778
+    "weight": 0.701
    },
    "fullframe": {
     "n": 14,
@@ -4073,6 +4040,12 @@
     "mean_log_views": 3.36,
     "median_views": 6,
     "weight": 2.0
+   },
+   "studio": {
+    "n": 1,
+    "mean_log_views": 6.515,
+    "median_views": 674,
+    "weight": 1.0
    }
   },
   "streamer": {
@@ -4080,7 +4053,7 @@
     "n": 13,
     "mean_log_views": 1.922,
     "median_views": 5,
-    "weight": 0.727
+    "weight": 0.655
    },
    "CarryMinati": {
     "n": 9,
@@ -4154,25 +4127,25 @@
     "n": 8,
     "mean_log_views": 1.779,
     "median_views": 4,
-    "weight": 0.63
+    "weight": 0.568
    },
    "18": {
-    "n": 9,
-    "mean_log_views": 2.796,
-    "median_views": 4,
-    "weight": 1.742
+    "n": 10,
+    "mean_log_views": 3.167,
+    "median_views": 6,
+    "weight": 2.0
    },
    "20": {
     "n": 9,
     "mean_log_views": 1.581,
     "median_views": 4,
-    "weight": 0.517
+    "weight": 0.5
    },
    "19": {
     "n": 9,
     "mean_log_views": 1.931,
     "median_views": 4,
-    "weight": 0.734
+    "weight": 0.662
    },
    "17": {
     "n": 1,
@@ -4183,6 +4156,20 @@
   }
  },
  "runs": [
+  {
+   "job": "publish",
+   "at": "2026-12-04T13:19:41Z",
+   "status": "ok",
+   "message": "beansamjhaye: लिफ्ट की केबल टूटे, फिर भी तुम नहीं गिरोगे 😳 (via own uploader)",
+   "slot": "2026-12-04@18"
+  },
+  {
+   "job": "publish",
+   "at": "2026-12-04T13:17:51Z",
+   "status": "ok",
+   "message": "beanexplains: If your elevator cable snaps, you WON'T fall (via own uploader)",
+   "slot": "2026-12-04@18"
+  },
   {
    "job": "produce",
    "at": "2026-12-04T11:49:48Z",
@@ -4545,19 +4532,6 @@
    "status": "ok",
    "message": "fivestars: Fanum Robs a Store in GTA 6: \"Nobody's Gonna Die\" 😳 (via own uploader)",
    "slot": "2026-11-29@13"
-  },
-  {
-   "job": "produce",
-   "at": "2026-11-29T15:39:43Z",
-   "status": "ok",
-   "message": "8 clip(s) queued from 2 stream(s)"
-  },
-  {
-   "job": "publish",
-   "at": "2026-11-29T15:16:51Z",
-   "status": "ok",
-   "message": "hindi: Carry Tried to Bench 225 in GTA 6… 💀 (via own uploader)",
-   "slot": "2026-11-29@20"
   }
  ],
  "instagram": {
