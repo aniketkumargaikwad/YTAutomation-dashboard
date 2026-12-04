@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-04T11:49:51Z",
- "stats_updated_at": "2026-12-04T08:44:10Z",
+ "generated_at": "2026-12-04T12:15:47Z",
+ "stats_updated_at": "2026-12-04T12:15:47Z",
  "budget": {
   "cap": 5,
   "left": 5,
@@ -30,15 +30,15 @@
    "stats": {
     "name": "Five Stars Deep",
     "subscribers": 0,
-    "views": 306,
+    "views": 307,
     "videos": 14,
     "source": "rss"
    },
    "totals": {
     "published": 14,
     "queued": 4,
-    "views": 306,
-    "likes": 20
+    "views": 308,
+    "likes": 21
    },
    "today": {
     "date": "2026-12-04",
@@ -62,8 +62,8 @@
      "streamer": "Agent00",
      "score": 66.0,
      "url": "https://www.youtube.com/shorts/gGvU2PILXpI",
-     "views": 37,
-     "likes": 1,
+     "views": 39,
+     "likes": 2,
      "comments": 0,
      "history": [
       [
@@ -160,6 +160,11 @@
        "2026-12-04T01:16:47Z",
        37,
        1
+      ],
+      [
+       "2026-12-04T12:15:47Z",
+       39,
+       2
       ]
      ],
      "seconds": 30.7,
@@ -956,15 +961,15 @@
    "stats": {
     "name": "Meltdown On Stream",
     "subscribers": 2,
-    "views": 4419,
+    "views": 4421,
     "videos": 10,
     "source": "rss"
    },
    "totals": {
     "published": 10,
     "queued": 5,
-    "views": 4424,
-    "likes": 60
+    "views": 4425,
+    "likes": 1033
    },
    "today": {
     "date": "2026-12-04",
@@ -1026,6 +1031,11 @@
        "2026-12-04T03:39:33Z",
        1,
        0
+      ],
+      [
+       "2026-12-04T12:15:47Z",
+       2,
+       0
       ]
      ],
      "seconds": 32.0,
@@ -1080,7 +1090,7 @@
      "streamer": "xQc",
      "score": 52.0,
      "url": "https://www.youtube.com/shorts/OUviOwrDNjY",
-     "views": 7,
+     "views": 8,
      "likes": 1,
      "comments": 0,
      "history": [
@@ -1102,6 +1112,11 @@
       [
        "2026-12-04T08:44:10Z",
        7,
+       1
+      ],
+      [
+       "2026-12-04T12:15:47Z",
+       8,
        1
       ]
      ],
@@ -1300,7 +1315,7 @@
      "score": 55.0,
      "url": "https://www.youtube.com/shorts/8w_pzSRIhjA",
      "views": 1205,
-     "likes": 19,
+     "likes": 992,
      "comments": 0,
      "history": [
       [
@@ -1342,6 +1357,11 @@
        "2026-11-27T23:15:31Z",
        1205,
        19
+      ],
+      [
+       "2026-12-04T12:15:47Z",
+       1205,
+       992
       ]
      ],
      "seconds": 33.43,
@@ -1849,7 +1869,7 @@
     "published": 8,
     "queued": 5,
     "views": 35,
-    "likes": 9
+    "likes": 85
    },
    "today": {
     "date": "2026-12-04",
@@ -2129,7 +2149,7 @@
      "score": 86,
      "url": "https://www.youtube.com/shorts/Z1BKmibYSos",
      "views": 6,
-     "likes": 2,
+     "likes": 78,
      "comments": 1,
      "history": [
       [
@@ -2166,6 +2186,11 @@
        "2026-12-03T21:15:49Z",
        6,
        2
+      ],
+      [
+       "2026-12-04T12:15:47Z",
+       6,
+       78
       ]
      ],
      "seconds": 33,
@@ -2438,7 +2463,7 @@
    "totals": {
     "published": 10,
     "queued": 2,
-    "views": 34,
+    "views": 36,
     "likes": 7
    },
    "today": {
@@ -2462,13 +2487,18 @@
      "streamer": "CarryMinati",
      "score": 72,
      "url": "https://www.youtube.com/shorts/lyYF01ib6kI",
-     "views": 0,
+     "views": 2,
      "likes": 0,
      "comments": 0,
      "history": [
       [
        "2026-12-03T15:15:46Z",
        0,
+       0
+      ],
+      [
+       "2026-12-04T12:15:47Z",
+       2,
        0
       ]
      ],
@@ -2923,15 +2953,15 @@
    "stats": {
     "name": "Bean Explains",
     "subscribers": 1,
-    "views": 4,
+    "views": 5,
     "videos": 1,
     "source": "rss"
    },
    "totals": {
     "published": 1,
     "queued": 11,
-    "views": 4,
-    "likes": 2
+    "views": 5,
+    "likes": 3
    },
    "today": {
     "date": "2026-12-04",
@@ -2955,8 +2985,8 @@
      "streamer": null,
      "score": 95,
      "url": "https://www.youtube.com/shorts/-5x3YvhGChs",
-     "views": 4,
-     "likes": 2,
+     "views": 5,
+     "likes": 3,
      "comments": 0,
      "history": [
       [
@@ -2973,6 +3003,11 @@
        "2026-12-04T08:44:10Z",
        4,
        2
+      ],
+      [
+       "2026-12-04T12:15:47Z",
+       5,
+       3
       ]
      ],
      "seconds": 48.3,
@@ -3491,7 +3526,7 @@
     "published": 1,
     "queued": 10,
     "views": 674,
-    "likes": 5
+    "likes": 6
    },
    "today": {
     "date": "2026-12-04",
@@ -3516,7 +3551,7 @@
      "score": 95,
      "url": "https://www.youtube.com/shorts/ySGq1pEFF00",
      "views": 674,
-     "likes": 5,
+     "likes": 6,
      "comments": 0,
      "history": [
       [
@@ -4019,11 +4054,11 @@
  },
  "learned": {
   "samples": 40,
-  "overall": 2.236,
+  "overall": 2.24,
   "style": {
    "stack": {
     "n": 14,
-    "mean_log_views": 1.985,
+    "mean_log_views": 1.989,
     "median_views": 4,
     "weight": 0.778
    },
@@ -4035,7 +4070,7 @@
    },
    "hookcard": {
     "n": 12,
-    "mean_log_views": 3.35,
+    "mean_log_views": 3.36,
     "median_views": 6,
     "weight": 2.0
    }
@@ -4045,7 +4080,7 @@
     "n": 13,
     "mean_log_views": 1.922,
     "median_views": 5,
-    "weight": 0.73
+    "weight": 0.727
    },
    "CarryMinati": {
     "n": 9,
@@ -4085,8 +4120,8 @@
    },
    "xQc": {
     "n": 3,
-    "mean_log_views": 3.486,
-    "median_views": 7,
+    "mean_log_views": 3.525,
+    "median_views": 8,
     "weight": 1.0
    },
    "Fanum": {
@@ -4097,8 +4132,8 @@
    },
    "Agent00": {
     "n": 1,
-    "mean_log_views": 3.638,
-    "median_views": 37,
+    "mean_log_views": 3.689,
+    "median_views": 39,
     "weight": 1.0
    }
   },
@@ -4117,27 +4152,27 @@
    },
    "13": {
     "n": 8,
-    "mean_log_views": 1.772,
+    "mean_log_views": 1.779,
     "median_views": 4,
-    "weight": 0.629
+    "weight": 0.63
    },
    "18": {
     "n": 9,
-    "mean_log_views": 2.782,
+    "mean_log_views": 2.796,
     "median_views": 4,
-    "weight": 1.727
+    "weight": 1.742
    },
    "20": {
     "n": 9,
     "mean_log_views": 1.581,
     "median_views": 4,
-    "weight": 0.519
+    "weight": 0.517
    },
    "19": {
     "n": 9,
     "mean_log_views": 1.931,
     "median_views": 4,
-    "weight": 0.737
+    "weight": 0.734
    },
    "17": {
     "n": 1,
