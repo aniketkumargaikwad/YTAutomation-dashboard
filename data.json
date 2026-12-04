@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-04T17:15:48Z",
- "stats_updated_at": "2026-12-04T17:15:48Z",
+ "generated_at": "2026-12-04T18:15:45Z",
+ "stats_updated_at": "2026-12-04T18:15:45Z",
  "budget": {
   "cap": 5,
   "left": 5,
@@ -30,7 +30,7 @@
    "stats": {
     "name": "Five Stars Deep",
     "subscribers": 0,
-    "views": 308,
+    "views": 310,
     "videos": 14,
     "source": "rss"
    },
@@ -2472,7 +2472,7 @@
     "name": "Gully wanted",
     "subscribers": 0,
     "views": 36,
-    "videos": 11,
+    "videos": 10,
     "source": "rss"
    },
    "totals": {
@@ -2956,7 +2956,7 @@
     "name": "Bean Explains",
     "subscribers": 1,
     "views": 6,
-    "videos": 2,
+    "videos": 3,
     "source": "rss"
    },
    "totals": {
@@ -2987,10 +2987,16 @@
      "streamer": null,
      "score": 93,
      "url": "https://www.youtube.com/shorts/uhCOydEyrQU",
-     "views": null,
-     "likes": null,
-     "comments": null,
-     "history": [],
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "history": [
+      [
+       "2026-12-04T18:15:45Z",
+       0,
+       0
+      ]
+     ],
      "seconds": 45.9,
      "source_url": null
     },
@@ -3486,15 +3492,15 @@
    "stats": {
     "name": "Bean Samjhaye",
     "subscribers": 1,
-    "views": 1267,
+    "views": 1678,
     "videos": 3,
     "source": "rss"
    },
    "totals": {
     "published": 3,
     "queued": 8,
-    "views": 1267,
-    "likes": 14
+    "views": 1663,
+    "likes": 25
    },
    "today": {
     "date": "2026-12-04",
@@ -3518,14 +3524,19 @@
      "streamer": null,
      "score": 93,
      "url": "https://www.youtube.com/shorts/-5S3Osa1uME",
-     "views": 12,
-     "likes": 1,
+     "views": 408,
+     "likes": 12,
      "comments": 0,
      "history": [
       [
        "2026-12-04T17:15:48Z",
        0,
        0
+      ],
+      [
+       "2026-12-04T18:15:45Z",
+       13,
+       1
       ]
      ],
      "seconds": 56.9,
@@ -3567,6 +3578,11 @@
        "2026-12-04T17:15:48Z",
        489,
        7
+      ],
+      [
+       "2026-12-04T18:15:45Z",
+       581,
+       8
       ]
      ],
      "seconds": 62.6,
