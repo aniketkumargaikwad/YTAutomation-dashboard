@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-04T21:33:55Z",
- "stats_updated_at": "2026-12-04T21:16:00Z",
+ "generated_at": "2026-12-04T22:15:53Z",
+ "stats_updated_at": "2026-12-04T22:15:53Z",
  "budget": {
   "cap": 5,
   "left": 5,
@@ -3504,14 +3504,14 @@
    "stats": {
     "name": "Bean Samjhaye",
     "subscribers": 1,
-    "views": 2795,
+    "views": 3121,
     "videos": 3,
     "source": "rss"
    },
    "totals": {
     "published": 3,
     "queued": 8,
-    "views": 2829,
+    "views": 3150,
     "likes": 50
    },
    "today": {
@@ -3536,7 +3536,7 @@
      "streamer": null,
      "score": 93,
      "url": "https://www.youtube.com/shorts/-5S3Osa1uME",
-     "views": 943,
+     "views": 1221,
      "likes": 36,
      "comments": 0,
      "history": [
@@ -3569,6 +3569,11 @@
        "2026-12-04T21:16:00Z",
        865,
        36
+      ],
+      [
+       "2026-12-04T22:15:53Z",
+       962,
+       36
       ]
      ],
      "seconds": 56.9,
@@ -3587,7 +3592,7 @@
      "streamer": null,
      "score": 94,
      "url": "https://www.youtube.com/shorts/TKIaWaZnyf4",
-     "views": 1212,
+     "views": 1255,
      "likes": 9,
      "comments": 0,
      "history": [
@@ -3634,6 +3639,11 @@
       [
        "2026-12-04T21:16:00Z",
        1013,
+       9
+      ],
+      [
+       "2026-12-04T22:15:53Z",
+       1255,
        9
       ]
      ],
