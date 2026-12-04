@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-04T13:15:49Z",
- "stats_updated_at": "2026-12-04T13:15:49Z",
+ "generated_at": "2026-12-04T14:15:46Z",
+ "stats_updated_at": "2026-12-04T14:15:46Z",
  "budget": {
   "cap": 5,
   "left": 5,
@@ -30,7 +30,7 @@
    "stats": {
     "name": "Five Stars Deep",
     "subscribers": 0,
-    "views": 308,
+    "views": 307,
     "videos": 14,
     "source": "rss"
    },
@@ -961,7 +961,7 @@
    "stats": {
     "name": "Meltdown On Stream",
     "subscribers": 2,
-    "views": 4421,
+    "views": 4422,
     "videos": 10,
     "source": "rss"
    },
@@ -2964,7 +2964,7 @@
     "name": "Bean Explains",
     "subscribers": 1,
     "views": 5,
-    "videos": 1,
+    "videos": 2,
     "source": "rss"
    },
    "totals": {
@@ -2995,10 +2995,16 @@
      "streamer": null,
      "score": 94,
      "url": "https://www.youtube.com/shorts/L3-BHq_yY84",
-     "views": null,
-     "likes": null,
-     "comments": null,
-     "history": [],
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "history": [
+      [
+       "2026-12-04T14:15:46Z",
+       0,
+       0
+      ]
+     ],
      "seconds": 50.0,
      "source_url": null
     },
@@ -3503,15 +3509,15 @@
    "stats": {
     "name": "Bean Samjhaye",
     "subscribers": 0,
-    "views": 674,
-    "videos": 1,
+    "views": 697,
+    "videos": 2,
     "source": "rss"
    },
    "totals": {
     "published": 2,
     "queued": 9,
-    "views": 674,
-    "likes": 345
+    "views": 697,
+    "likes": 5
    },
    "today": {
     "date": "2026-12-04",
@@ -3535,10 +3541,16 @@
      "streamer": null,
      "score": 94,
      "url": "https://www.youtube.com/shorts/TKIaWaZnyf4",
-     "views": null,
-     "likes": null,
-     "comments": null,
-     "history": [],
+     "views": 23,
+     "likes": 0,
+     "comments": 0,
+     "history": [
+      [
+       "2026-12-04T14:15:46Z",
+       0,
+       0
+      ]
+     ],
      "seconds": 62.6,
      "source_url": null
     },
@@ -3556,7 +3568,7 @@
      "score": 95,
      "url": "https://www.youtube.com/shorts/ySGq1pEFF00",
      "views": 674,
-     "likes": 345,
+     "likes": 5,
      "comments": 0,
      "history": [
       [
@@ -3623,6 +3635,11 @@
        "2026-12-04T13:15:49Z",
        674,
        345
+      ],
+      [
+       "2026-12-04T14:15:46Z",
+       674,
+       5
       ]
      ],
      "seconds": 57.3,
