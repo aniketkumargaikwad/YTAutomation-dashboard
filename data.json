@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-04T20:15:46Z",
- "stats_updated_at": "2026-12-04T20:15:46Z",
+ "generated_at": "2026-12-04T20:43:12Z",
+ "stats_updated_at": "2026-12-04T20:43:12Z",
  "budget": {
   "cap": 5,
   "left": 5,
@@ -37,7 +37,7 @@
    "totals": {
     "published": 14,
     "queued": 4,
-    "views": 310,
+    "views": 312,
     "likes": 21
    },
    "today": {
@@ -62,7 +62,7 @@
      "streamer": "Agent00",
      "score": 66.0,
      "url": "https://www.youtube.com/shorts/gGvU2PILXpI",
-     "views": 41,
+     "views": 43,
      "likes": 2,
      "comments": 0,
      "history": [
@@ -973,7 +973,7 @@
    "totals": {
     "published": 10,
     "queued": 5,
-    "views": 4425,
+    "views": 4426,
     "likes": 60
    },
    "today": {
@@ -1023,7 +1023,7 @@
      "streamer": "zackrawrr",
      "score": 75.0,
      "url": "https://www.youtube.com/shorts/T7mdf719MzA",
-     "views": 2,
+     "views": 3,
      "likes": 0,
      "comments": 0,
      "history": [
@@ -2957,7 +2957,7 @@
     "name": "Bean Explains",
     "subscribers": 1,
     "views": 7,
-    "videos": 2,
+    "videos": 3,
     "source": "rss"
    },
    "totals": {
@@ -3495,15 +3495,15 @@
    "stats": {
     "name": "Bean Samjhaye",
     "subscribers": 1,
-    "views": 2401,
-    "videos": 2,
+    "views": 2518,
+    "videos": 3,
     "source": "rss"
    },
    "totals": {
     "published": 3,
     "queued": 8,
-    "views": 2435,
-    "likes": 47
+    "views": 2552,
+    "likes": 50
    },
    "today": {
     "date": "2026-12-05",
@@ -3527,8 +3527,8 @@
      "streamer": null,
      "score": 93,
      "url": "https://www.youtube.com/shorts/-5S3Osa1uME",
-     "views": 825,
-     "likes": 33,
+     "views": 865,
+     "likes": 36,
      "comments": 0,
      "history": [
       [
@@ -3550,6 +3550,11 @@
        "2026-12-04T20:15:46Z",
        589,
        24
+      ],
+      [
+       "2026-12-04T20:43:12Z",
+       831,
+       34
       ]
      ],
      "seconds": 56.9,
@@ -3568,7 +3573,7 @@
      "streamer": null,
      "score": 94,
      "url": "https://www.youtube.com/shorts/TKIaWaZnyf4",
-     "views": 936,
+     "views": 1013,
      "likes": 9,
      "comments": 0,
      "history": [
@@ -3605,6 +3610,11 @@
       [
        "2026-12-04T20:15:46Z",
        631,
+       9
+      ],
+      [
+       "2026-12-04T20:43:12Z",
+       936,
        9
       ]
      ],
@@ -4054,13 +4064,13 @@
  },
  "learned": {
   "samples": 42,
-  "overall": 2.316,
+  "overall": 2.324,
   "style": {
    "stack": {
     "n": 14,
-    "mean_log_views": 1.992,
+    "mean_log_views": 1.996,
     "median_views": 4,
-    "weight": 0.723
+    "weight": 0.72
    },
    "fullframe": {
     "n": 15,
@@ -4070,7 +4080,7 @@
    },
    "hookcard": {
     "n": 12,
-    "mean_log_views": 3.36,
+    "mean_log_views": 3.384,
     "median_views": 6,
     "weight": 2.0
    },
@@ -4086,7 +4096,7 @@
     "n": 13,
     "mean_log_views": 1.922,
     "median_views": 5,
-    "weight": 0.674
+    "weight": 0.669
    },
    "CarryMinati": {
     "n": 10,
@@ -4096,8 +4106,8 @@
    },
    "zackrawrr": {
     "n": 3,
-    "mean_log_views": 3.125,
-    "median_views": 2,
+    "mean_log_views": 3.221,
+    "median_views": 3,
     "weight": 1.0
    },
    "IShowSpeed": {
@@ -4138,8 +4148,8 @@
    },
    "Agent00": {
     "n": 1,
-    "mean_log_views": 3.738,
-    "median_views": 41,
+    "mean_log_views": 3.784,
+    "median_views": 43,
     "weight": 1.0
    }
   },
@@ -4158,9 +4168,9 @@
    },
    "13": {
     "n": 8,
-    "mean_log_views": 1.785,
+    "mean_log_views": 1.791,
     "median_views": 4,
-    "weight": 0.588
+    "weight": 0.587
    },
    "18": {
     "n": 10,
@@ -4176,9 +4186,9 @@
    },
    "19": {
     "n": 9,
-    "mean_log_views": 1.931,
+    "mean_log_views": 1.963,
     "median_views": 4,
-    "weight": 0.681
+    "weight": 0.697
    },
    "17": {
     "n": 1,
