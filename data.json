@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-05T14:15:52Z",
- "stats_updated_at": "2026-12-05T14:15:52Z",
+ "generated_at": "2026-12-05T15:15:41Z",
+ "stats_updated_at": "2026-12-05T15:15:41Z",
  "budget": {
   "cap": 2,
   "left": 2,
   "next_free": null,
   "api": {
-   "left": 5,
+   "left": 3,
    "cap": 6,
    "resets": "2026-12-06T08:00:00Z",
    "channels": [
@@ -2275,8 +2275,8 @@
     "source": "rss"
    },
    "totals": {
-    "published": 11,
-    "queued": 1,
+    "published": 12,
+    "queued": 0,
     "views": 36,
     "likes": 7
    },
@@ -2288,6 +2288,26 @@
     ]
    },
    "published": [
+    {
+     "title": "Carry's First Drive in GTA 6 Was a Boat 🚤",
+     "published_at": "2026-12-05T15:15:41Z",
+     "slot": "2026-12-05@20",
+     "youtube_id": "09Wg3rR8AS0",
+     "thumb": "thumbs/6d4ae3dfbc98.jpg",
+     "thumb_alt": "https://i.ytimg.com/vi/09Wg3rR8AS0/hqdefault.jpg",
+     "thumb_sm": "thumbs/sm/6d4ae3dfbc98.jpg",
+     "thumb_text": "HIS FIRST DRIVE?!",
+     "style": "fullframe",
+     "streamer": "CarryMinati",
+     "score": 64,
+     "url": "https://www.youtube.com/shorts/09Wg3rR8AS0",
+     "views": null,
+     "likes": null,
+     "comments": null,
+     "history": [],
+     "seconds": 25.5,
+     "source_url": "https://www.youtube.com/live/irNhWMG560k"
+    },
     {
      "title": "Crouching in GTA 6 Felt Exactly Like GTA 5 🥹",
      "published_at": "2026-12-04T15:15:52Z",
@@ -2720,49 +2740,9 @@
      "source_url": "https://www.youtube.com/live/irNhWMG560k"
     }
    ],
-   "queue": [
-    {
-     "id": "6d4ae3dfbc98",
-     "title": "Carry's First Drive in GTA 6 Was a Boat 🚤",
-     "streamer": "CarryMinati",
-     "style": "fullframe",
-     "thumb_sm": "thumbs/sm/6d4ae3dfbc98.jpg",
-     "score": 64,
-     "seconds": 25.5,
-     "eta": "2026-12-05T14:30:00Z",
-     "thumb": "thumbs/6d4ae3dfbc98.jpg",
-     "thumb_text": "HIS FIRST DRIVE?!",
-     "tags": [
-      "carryminati",
-      "carryminati gta 6",
-      "carryislive",
-      "gta 6 hindi gameplay",
-      "gta 6",
-      "gta vi",
-      "gta 6 gameplay",
-      "gta 6 funny moments",
-      "gta 6 shorts",
-      "streamer clips",
-      "gta 6 hindi",
-      "gta 6 india",
-      "indian gaming"
-     ],
-     "description": "\"I am driving in GTA 6!\"… on water. 😂\n\n🎮 Streamer: CarryMinati\n📺 Full stream: https://www.youtube.com/live/irNhWMG560k\n\nClipped with credit. All rights belong to the streamer.\n\n#gta6 #shorts #indiangaming #carryminati",
-     "drive_id": "1iCpMyERMPRNOeLww3Ri42PuUFIYk5zen",
-     "review": "approved",
-     "why": null,
-     "hook2": "DON'T BLINK",
-     "end_text": "FIRST DRIVE",
-     "next": false,
-     "created_at": "2026-11-19T06:00:00Z",
-     "source_url": "https://www.youtube.com/live/irNhWMG560k",
-     "v2": true,
-     "hd": true
-    }
-   ],
+   "queue": [],
    "review": [],
    "slots_waiting": [
-    "2026-12-05T14:30:00Z",
     "2026-12-06T14:30:00Z",
     "2026-12-07T14:30:00Z"
    ]
@@ -2780,8 +2760,8 @@
     "source": "rss"
    },
    "totals": {
-    "published": 3,
-    "queued": 9,
+    "published": 4,
+    "queued": 8,
     "views": 9,
     "likes": 5
    },
@@ -2794,6 +2774,26 @@
     ]
    },
    "published": [
+    {
+     "title": "Plane windows were square… until planes fell out of the sky",
+     "published_at": "2026-12-05T15:15:41Z",
+     "slot": "2026-12-05@20",
+     "youtube_id": "TQB64WRpjZA",
+     "thumb": "thumbs/ab6fecc983db.jpg",
+     "thumb_alt": "https://i.ytimg.com/vi/TQB64WRpjZA/hqdefault.jpg",
+     "thumb_sm": "thumbs/sm/ab6fecc983db.jpg",
+     "thumb_text": null,
+     "style": "build-up-3d",
+     "streamer": null,
+     "score": 92,
+     "url": "https://www.youtube.com/shorts/TQB64WRpjZA",
+     "views": null,
+     "likes": null,
+     "comments": null,
+     "history": [],
+     "seconds": 52.0,
+     "source_url": null
+    },
     {
      "title": "Pilots are never supposed to eat the same meal. Here's why",
      "published_at": "2026-12-04T17:15:48Z",
@@ -2909,50 +2909,6 @@
     }
    ],
    "queue": [
-    {
-     "id": "ab6fecc983db",
-     "title": "Plane windows were square… until planes fell out of the sky",
-     "streamer": null,
-     "style": "build-up-3d",
-     "thumb_sm": "thumbs/sm/ab6fecc983db.jpg",
-     "score": 92,
-     "seconds": 52.0,
-     "eta": "2026-12-05T14:30:00Z",
-     "thumb": "thumbs/ab6fecc983db.jpg",
-     "thumb_text": null,
-     "tags": [
-      "aviation",
-      "engineering",
-      "planes",
-      "howitworks",
-      "3danimation",
-      "explained",
-      "how it works",
-      "how things work",
-      "weird history",
-      "true stories",
-      "engineering explained",
-      "science facts",
-      "did you know",
-      "fun facts",
-      "history facts",
-      "animated shorts",
-      "3d animation",
-      "educational shorts",
-      "bean explains"
-     ],
-     "description": "The de Havilland Comet disasters of 1954 are why every plane window is round ✈️ Never looking at that tiny hole the same way.\n\n🔔 New Short every day: weird true stories & how things really work.\n#shorts #explained #didyouknow #aviation #engineering #planes #howitworks #3danimation",
-     "drive_id": "1uwES2LaSDVoaAOplaR0QRax8YJPqbrES",
-     "review": "approved",
-     "why": null,
-     "hook2": null,
-     "end_text": null,
-     "next": false,
-     "created_at": "2026-12-03T02:54:39Z",
-     "source_url": null,
-     "v2": false,
-     "hd": false
-    },
     {
      "id": "84edb2dfa7bb",
      "title": "Japan apologized because a train left 20 SECONDS early",
@@ -3308,7 +3264,6 @@
    ],
    "review": [],
    "slots_waiting": [
-    "2026-12-05T14:30:00Z",
     "2026-12-05T16:30:00Z",
     "2026-12-06T12:30:00Z",
     "2026-12-06T16:30:00Z",
@@ -3324,14 +3279,14 @@
    "stats": {
     "name": "Bean Samjhaye",
     "subscribers": 1,
-    "views": 3281,
+    "views": 3485,
     "videos": 4,
     "source": "rss"
    },
    "totals": {
     "published": 4,
     "queued": 7,
-    "views": 3317,
+    "views": 3348,
     "likes": 54
    },
    "today": {
@@ -3364,6 +3319,11 @@
        "2026-12-05T14:15:52Z",
        0,
        0
+      ],
+      [
+       "2026-12-05T15:15:41Z",
+       52,
+       1
       ]
      ],
      "seconds": 57.2,
@@ -3382,7 +3342,7 @@
      "streamer": null,
      "score": 93,
      "url": "https://www.youtube.com/shorts/-5S3Osa1uME",
-     "views": 1313,
+     "views": 1332,
      "likes": 38,
      "comments": 1,
      "history": [
@@ -3468,7 +3428,7 @@
      "streamer": null,
      "score": 94,
      "url": "https://www.youtube.com/shorts/TKIaWaZnyf4",
-     "views": 1278,
+     "views": 1290,
      "likes": 10,
      "comments": 0,
      "history": [
@@ -3973,8 +3933,8 @@
    },
    "studio": {
     "n": 2,
-    "mean_log_views": 6.834,
-    "median_views": 928,
+    "mean_log_views": 6.839,
+    "median_views": 933,
     "weight": 1.0
    },
    "story-2d": {
@@ -3995,7 +3955,7 @@
     "n": 13,
     "mean_log_views": 1.922,
     "median_views": 5,
-    "weight": 0.662
+    "weight": 0.661
    },
    "CarryMinati": {
     "n": 10,
@@ -4073,7 +4033,7 @@
    },
    "18": {
     "n": 13,
-    "mean_log_views": 3.04,
+    "mean_log_views": 3.041,
     "median_views": 4,
     "weight": 2.0
    },
@@ -4104,6 +4064,20 @@
   }
  },
  "runs": [
+  {
+   "job": "publish",
+   "at": "2026-12-05T15:19:41Z",
+   "status": "ok",
+   "message": "beanexplains: Plane windows were square… until planes fell out of the sky (via own uploader)",
+   "slot": "2026-12-05@20"
+  },
+  {
+   "job": "publish",
+   "at": "2026-12-05T15:16:54Z",
+   "status": "ok",
+   "message": "hindi: Carry's First Drive in GTA 6 Was a Boat 🚤 (via own uploader)",
+   "slot": "2026-12-05@20"
+  },
   {
    "job": "studio",
    "at": "2026-12-05T13:32:35Z",
@@ -4467,18 +4441,6 @@
    "at": "2026-12-01T02:49:29Z",
    "status": "ok",
    "message": "1 change(s): reject fivestars: Jynxzi Opens A Viewer Clip And It's A GTA 6 Spoiler 😡"
-  },
-  {
-   "job": "review",
-   "at": "2026-12-01T02:48:47Z",
-   "status": "ok",
-   "message": "1 change(s): reject fivestars: Jynxzi Sets Rules For Chat In GTA 6 Story Mode 😭"
-  },
-  {
-   "job": "review",
-   "at": "2026-12-01T02:48:37Z",
-   "status": "ok",
-   "message": "1 change(s): reject fivestars: Agent00: 70 Hours In and GTA 6 Is \"Boring\"? 😳"
   }
  ],
  "instagram": {
