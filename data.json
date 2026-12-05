@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-05T11:48:25Z",
- "stats_updated_at": "2026-12-05T11:48:25Z",
+ "generated_at": "2026-12-05T12:15:45Z",
+ "stats_updated_at": "2026-12-05T12:15:45Z",
  "budget": {
   "cap": 2,
   "left": 2,
@@ -2507,7 +2507,7 @@
     "published": 11,
     "queued": 1,
     "views": 36,
-    "likes": 1000
+    "likes": 7
    },
    "today": {
     "date": "2026-12-05",
@@ -2901,7 +2901,7 @@
      "score": 92,
      "url": "https://www.youtube.com/shorts/AwUQyl8TjSk",
      "views": 6,
-     "likes": 994,
+     "likes": 1,
      "comments": 1,
      "history": [
       [
@@ -2938,6 +2938,11 @@
        "2026-12-05T11:48:25Z",
        6,
        994
+      ],
+      [
+       "2026-12-05T12:15:45Z",
+       6,
+       1
       ]
      ],
      "seconds": 32,
@@ -3548,7 +3553,7 @@
    "stats": {
     "name": "Bean Samjhaye",
     "subscribers": 1,
-    "views": 3211,
+    "views": 3220,
     "videos": 3,
     "source": "rss"
    },
@@ -3638,6 +3643,11 @@
        "2026-12-05T11:48:25Z",
        1296,
        37
+      ],
+      [
+       "2026-12-05T12:15:45Z",
+       1305,
+       37
       ]
      ],
      "seconds": 56.9,
@@ -3723,6 +3733,11 @@
       [
        "2026-12-05T11:48:25Z",
        1270,
+       10
+      ],
+      [
+       "2026-12-05T12:15:45Z",
+       1274,
        10
       ]
      ],
