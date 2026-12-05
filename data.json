@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T13:06:23Z",
+ "generated_at": "2026-12-05T13:06:46Z",
  "stats_updated_at": "2026-12-05T12:15:45Z",
  "budget": {
   "cap": 2,
@@ -799,8 +799,7 @@
      "source_url": "https://www.youtube.com/live/OIeLbmyraRQ"
     }
    ],
-   "queue": [],
-   "review": [
+   "queue": [
     {
      "id": "88ee25d4a891",
      "title": "Agent00 finds Elite's charger in the SHOWER in GTA 6 😂",
@@ -809,7 +808,7 @@
      "thumb_sm": "thumbs/sm/88ee25d4a891.jpg",
      "score": 64.0,
      "seconds": 33.0,
-     "eta": null,
+     "eta": "2026-12-05T18:00:00Z",
      "thumb": "thumbs/88ee25d4a891.jpg",
      "thumb_text": "CHARGER IN SHOWER",
      "tags": [
@@ -829,7 +828,7 @@
      ],
      "description": "Desk, bed, beanbag, even the shower. Is Elite over-prepared or are you the same?\n\n🎮 Streamer: Agent00\n📺 Full stream: https://www.twitch.tv/videos/2948277926\n\nClipped with credit. All rights belong to the streamer.\n\n#gta6 #shorts #Agent00 #Elite #funny",
      "drive_id": "1jvMtum42YB2gB8ID0H38E3dtUbb8L9UZ",
-     "review": "pending",
+     "review": "approved",
      "why": "Absurd escalating list of chargers that ends on a punchline.",
      "hook2": "WAIT FOR THE LAST ONE",
      "end_text": "OVERPREPARED",
@@ -838,7 +837,9 @@
      "source_url": "https://www.twitch.tv/videos/2948277926",
      "v2": true,
      "hd": true
-    },
+    }
+   ],
+   "review": [
     {
      "id": "efbda046e0bc",
      "title": "Agent00: Elite SPIRALS over one missing charger in GTA 6 🤯",
@@ -1837,7 +1838,7 @@
    },
    "totals": {
     "published": 8,
-    "queued": 2,
+    "queued": 1,
     "views": 35,
     "likes": 9
    },
@@ -2290,47 +2291,7 @@
      "hd": true
     }
    ],
-   "review": [
-    {
-     "id": "b26af3ba3a4a",
-     "title": "yourragegaming as Twitch CEO is a GTA 6 disaster 😭",
-     "streamer": "yourragegaming",
-     "style": "fullframe",
-     "thumb_sm": "thumbs/sm/b26af3ba3a4a.jpg",
-     "score": 70.0,
-     "seconds": 31.07,
-     "eta": null,
-     "thumb": "thumbs/b26af3ba3a4a.jpg",
-     "thumb_text": "TWITCH CEO MODE",
-     "tags": [
-      "yourragegaming",
-      "gta 6",
-      "twitch ceo",
-      "twitch sub split",
-      "streamer funny moments",
-      "twitch rant",
-      "gta 6 clips",
-      "funny stream clips",
-      "hot take",
-      "gta vi",
-      "gta 6 gameplay",
-      "gta 6 funny moments",
-      "gta 6 shorts",
-      "streamer clips"
-     ],
-     "description": "He takes over Twitch with a 30/70 sub split and a chatter ban. What's the first thing YOU'd change?\n\n🎮 Streamer: yourragegaming\n📺 Full stream: https://www.twitch.tv/videos/2947662945\n\nClipped with credit. All rights belong to the streamer.\n\n#gta6 #shorts #gaming #yourragegaming #twitch #funny",
-     "drive_id": "1xn5nm8zYDAFw3p5x-j8Eew7AmU2cxl5Q",
-     "review": "pending",
-     "why": "Self-contained comedy bit with a hot take: a 30/70 sub split and banning a chatter, with a sound-effect beat. It's relatable and quotable, and needs no earlier context.",
-     "hook2": "IT GETS WORSE",
-     "end_text": "PLOT TWIST",
-     "next": false,
-     "created_at": "2026-12-04T11:45:35Z",
-     "source_url": "https://www.twitch.tv/videos/2947662945",
-     "v2": true,
-     "hd": true
-    }
-   ],
+   "review": [],
    "slots_waiting": [
     "2026-12-06T01:00:00Z",
     "2026-12-07T01:00:00Z",
@@ -4182,6 +4143,18 @@
  "runs": [
   {
    "job": "review",
+   "at": "2026-12-05T13:06:46Z",
+   "status": "ok",
+   "message": "1 change(s): approve fivestars: Agent00 finds Elite's charger in the SHOWER in GTA 6 😂"
+  },
+  {
+   "job": "review",
+   "at": "2026-12-05T13:06:37Z",
+   "status": "ok",
+   "message": "1 change(s): reject winchat: yourragegaming as Twitch CEO is a GTA 6 disaster 😭"
+  },
+  {
+   "job": "review",
    "at": "2026-12-05T13:06:23Z",
    "status": "ok",
    "message": "1 change(s): approve meltdown: zackrawrr Reacts to GTA 6 Roller Skate Car Thief Game 🛼"
@@ -4542,18 +4515,6 @@
    "at": "2026-12-01T02:46:24Z",
    "status": "ok",
    "message": "1 change(s): approve meltdown: zackrawrr Broke GTA 6 So Hard It Ran Out of Cops 😭"
-  },
-  {
-   "job": "review",
-   "at": "2026-12-01T02:46:13Z",
-   "status": "ok",
-   "message": "1 change(s): approve meltdown: zackrawrr Can't Stop Laughing at This GTA 6 Scene 😭"
-  },
-  {
-   "job": "review",
-   "at": "2026-12-01T02:46:11Z",
-   "status": "ok",
-   "message": "1 change(s): approve meltdown: zackrawrr Loses It Over the GTA 6 7-Day Download Guy 😂"
   }
  ],
  "instagram": {
