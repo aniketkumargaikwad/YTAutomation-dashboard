@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-05T04:15:48Z",
- "stats_updated_at": "2026-12-05T04:15:48Z",
+ "generated_at": "2026-12-05T11:48:25Z",
+ "stats_updated_at": "2026-12-05T11:48:25Z",
  "budget": {
   "cap": 2,
   "left": 2,
   "next_free": null,
   "api": {
-   "left": 0,
+   "left": 6,
    "cap": 6,
-   "resets": "2026-12-05T08:00:00Z",
+   "resets": "2026-12-06T08:00:00Z",
    "channels": [
     "Five Stars Deep",
     "Meltdown On Stream",
@@ -41,10 +41,10 @@
     "likes": 21
    },
    "today": {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "count": 2,
     "slots": [
-     14,
+     13,
      18
     ]
    },
@@ -958,7 +958,9 @@
     "2026-12-05T18:00:00Z",
     "2026-12-05T23:00:00Z",
     "2026-12-06T18:00:00Z",
-    "2026-12-06T23:00:00Z"
+    "2026-12-06T23:00:00Z",
+    "2026-12-07T18:00:00Z",
+    "2026-12-07T23:00:00Z"
    ]
   },
   "meltdown": {
@@ -980,10 +982,10 @@
     "likes": 60
    },
    "today": {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "count": 1,
     "slots": [
-     18
+     17
     ]
    },
    "published": [
@@ -1855,7 +1857,8 @@
    ],
    "slots_waiting": [
     "2026-12-05T22:00:00Z",
-    "2026-12-06T22:00:00Z"
+    "2026-12-06T22:00:00Z",
+    "2026-12-07T23:00:00Z"
    ]
   },
   "winchat": {
@@ -1874,10 +1877,10 @@
     "published": 8,
     "queued": 5,
     "views": 35,
-    "likes": 639
+    "likes": 9
    },
    "today": {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "count": 1,
     "slots": [
      20
@@ -2174,7 +2177,7 @@
      "score": 86,
      "url": "https://www.youtube.com/shorts/Z1BKmibYSos",
      "views": 6,
-     "likes": 632,
+     "likes": 2,
      "comments": 1,
      "history": [
       [
@@ -2226,6 +2229,11 @@
        "2026-12-05T04:15:48Z",
        6,
        632
+      ],
+      [
+       "2026-12-05T11:48:25Z",
+       6,
+       2
       ]
      ],
      "seconds": 33,
@@ -2479,7 +2487,8 @@
    ],
    "slots_waiting": [
     "2026-12-06T01:00:00Z",
-    "2026-12-07T01:00:00Z"
+    "2026-12-07T01:00:00Z",
+    "2026-12-08T00:00:00Z"
    ]
   },
   "hindi": {
@@ -2498,7 +2507,7 @@
     "published": 11,
     "queued": 1,
     "views": 36,
-    "likes": 7
+    "likes": 1000
    },
    "today": {
     "date": "2026-12-05",
@@ -2892,7 +2901,7 @@
      "score": 92,
      "url": "https://www.youtube.com/shorts/AwUQyl8TjSk",
      "views": 6,
-     "likes": 1,
+     "likes": 994,
      "comments": 1,
      "history": [
       [
@@ -2924,6 +2933,11 @@
        "2026-11-26T12:15:47Z",
        6,
        1
+      ],
+      [
+       "2026-12-05T11:48:25Z",
+       6,
+       994
       ]
      ],
      "seconds": 32,
@@ -2985,14 +2999,14 @@
    "stats": {
     "name": "Bean Explains",
     "subscribers": 1,
-    "views": 8,
+    "views": 9,
     "videos": 3,
     "source": "rss"
    },
    "totals": {
     "published": 3,
     "queued": 9,
-    "views": 8,
+    "views": 9,
     "likes": 5
    },
    "today": {
@@ -3017,7 +3031,7 @@
      "streamer": null,
      "score": 93,
      "url": "https://www.youtube.com/shorts/uhCOydEyrQU",
-     "views": 1,
+     "views": 2,
      "likes": 1,
      "comments": 0,
      "history": [
@@ -3029,6 +3043,11 @@
       [
        "2026-12-05T03:15:39Z",
        1,
+       1
+      ],
+      [
+       "2026-12-05T11:48:25Z",
+       2,
        1
       ]
      ],
@@ -3529,14 +3548,14 @@
    "stats": {
     "name": "Bean Samjhaye",
     "subscribers": 1,
-    "views": 3159,
+    "views": 3211,
     "videos": 3,
     "source": "rss"
    },
    "totals": {
     "published": 3,
     "queued": 8,
-    "views": 3188,
+    "views": 3253,
     "likes": 52
    },
    "today": {
@@ -3561,7 +3580,7 @@
      "streamer": null,
      "score": 93,
      "url": "https://www.youtube.com/shorts/-5S3Osa1uME",
-     "views": 1257,
+     "views": 1305,
      "likes": 37,
      "comments": 0,
      "history": [
@@ -3614,6 +3633,11 @@
        "2026-12-05T03:15:39Z",
        1247,
        37
+      ],
+      [
+       "2026-12-05T11:48:25Z",
+       1296,
+       37
       ]
      ],
      "seconds": 56.9,
@@ -3632,7 +3656,7 @@
      "streamer": null,
      "score": 94,
      "url": "https://www.youtube.com/shorts/TKIaWaZnyf4",
-     "views": 1257,
+     "views": 1274,
      "likes": 10,
      "comments": 0,
      "history": [
@@ -3694,6 +3718,11 @@
       [
        "2026-12-05T03:15:39Z",
        1257,
+       10
+      ],
+      [
+       "2026-12-05T11:48:25Z",
+       1270,
        10
       ]
      ],
