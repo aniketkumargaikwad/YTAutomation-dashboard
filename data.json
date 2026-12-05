@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-05T18:15:35Z",
- "stats_updated_at": "2026-12-05T18:15:35Z",
+ "generated_at": "2026-12-05T19:15:47Z",
+ "stats_updated_at": "2026-12-05T19:15:47Z",
  "budget": {
   "cap": 2,
   "left": 2,
@@ -30,8 +30,8 @@
    "stats": {
     "name": "Five Stars Deep",
     "subscribers": 0,
-    "views": 312,
-    "videos": 14,
+    "views": 313,
+    "videos": 15,
     "source": "rss"
    },
    "totals": {
@@ -62,10 +62,16 @@
      "streamer": "Agent00",
      "score": 66.0,
      "url": "https://www.youtube.com/shorts/LsLDQoT6ovk",
-     "views": null,
-     "likes": null,
-     "comments": null,
-     "history": [],
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "history": [
+      [
+       "2026-12-05T19:15:47Z",
+       0,
+       0
+      ]
+     ],
      "seconds": 31.4,
      "source_url": "https://www.twitch.tv/videos/2948277926"
     },
@@ -2415,7 +2421,7 @@
     "likes": 7
    },
    "today": {
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "count": 1,
     "slots": [
      20
@@ -2884,7 +2890,8 @@
    "review": [],
    "slots_waiting": [
     "2026-12-06T14:30:00Z",
-    "2026-12-07T14:30:00Z"
+    "2026-12-07T14:30:00Z",
+    "2026-12-08T14:30:00Z"
    ]
   },
   "beanexplains": {
@@ -2906,10 +2913,10 @@
     "likes": 5
    },
    "today": {
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "count": 2,
     "slots": [
-     20,
+     18,
      22
     ]
    },
@@ -3265,7 +3272,7 @@
      "thumb_sm": "thumbs/sm/ef0f87e609e1.jpg",
      "score": 86,
      "seconds": 51.5,
-     "eta": null,
+     "eta": "2026-12-08T12:30:00Z",
      "thumb": "thumbs/ef0f87e609e1.jpg",
      "thumb_text": null,
      "tags": [
@@ -3309,7 +3316,7 @@
      "thumb_sm": "thumbs/sm/c5836733aa35.jpg",
      "score": 85,
      "seconds": 54.9,
-     "eta": null,
+     "eta": "2026-12-08T17:30:00Z",
      "thumb": "thumbs/c5836733aa35.jpg",
      "thumb_text": null,
      "tags": [
@@ -3395,7 +3402,9 @@
     "2026-12-06T12:30:00Z",
     "2026-12-06T16:30:00Z",
     "2026-12-07T12:30:00Z",
-    "2026-12-07T16:30:00Z"
+    "2026-12-07T16:30:00Z",
+    "2026-12-08T12:30:00Z",
+    "2026-12-08T17:30:00Z"
    ]
   },
   "beansamjhaye": {
@@ -3406,22 +3415,22 @@
    "stats": {
     "name": "Bean Samjhaye",
     "subscribers": 1,
-    "views": 4257,
+    "views": 4418,
     "videos": 5,
     "source": "rss"
    },
    "totals": {
     "published": 5,
     "queued": 6,
-    "views": 4283,
-    "likes": 61
+    "views": 4447,
+    "likes": 63
    },
    "today": {
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "count": 2,
     "slots": [
      18,
-     21
+     22
     ]
    },
    "published": [
@@ -3438,8 +3447,8 @@
      "streamer": null,
      "score": 91,
      "url": "https://www.youtube.com/shorts/UVKPfEpfXzQ",
-     "views": 112,
-     "likes": 0,
+     "views": 164,
+     "likes": 1,
      "comments": 0,
      "history": [
       [
@@ -3450,6 +3459,11 @@
       [
        "2026-12-05T18:15:35Z",
        17,
+       0
+      ],
+      [
+       "2026-12-05T19:15:47Z",
+       112,
        0
       ]
      ],
@@ -3469,8 +3483,8 @@
      "streamer": null,
      "score": 92,
      "url": "https://www.youtube.com/shorts/S0XAFxyG5jM",
-     "views": 873,
-     "likes": 8,
+     "views": 982,
+     "likes": 9,
      "comments": 0,
      "history": [
       [
@@ -3497,6 +3511,11 @@
        "2026-12-05T18:15:35Z",
        566,
        6
+      ],
+      [
+       "2026-12-05T19:15:47Z",
+       896,
+       9
       ]
      ],
      "seconds": 57.2,
@@ -3515,7 +3534,7 @@
      "streamer": null,
      "score": 93,
      "url": "https://www.youtube.com/shorts/-5S3Osa1uME",
-     "views": 1334,
+     "views": 1336,
      "likes": 38,
      "comments": 1,
      "history": [
@@ -3593,6 +3612,11 @@
        "2026-12-05T17:15:42Z",
        1334,
        38
+      ],
+      [
+       "2026-12-05T19:15:47Z",
+       1336,
+       38
       ]
      ],
      "seconds": 56.9,
@@ -3611,7 +3635,7 @@
      "streamer": null,
      "score": 94,
      "url": "https://www.youtube.com/shorts/TKIaWaZnyf4",
-     "views": 1290,
+     "views": 1291,
      "likes": 10,
      "comments": 0,
      "history": [
@@ -3693,6 +3717,11 @@
       [
        "2026-12-05T16:15:39Z",
        1290,
+       10
+      ],
+      [
+       "2026-12-05T19:15:47Z",
+       1291,
        10
       ]
      ],
@@ -3968,7 +3997,7 @@
      "thumb_sm": "thumbs/sm/85614214dff5.jpg",
      "score": 86,
      "seconds": 64.4,
-     "eta": null,
+     "eta": "2026-12-08T12:30:00Z",
      "thumb": "thumbs/85614214dff5.jpg",
      "thumb_text": null,
      "tags": [
@@ -4010,7 +4039,7 @@
      "thumb_sm": "thumbs/sm/81fca8657000.jpg",
      "score": 75,
      "seconds": 68.3,
-     "eta": null,
+     "eta": "2026-12-08T15:30:00Z",
      "thumb": "thumbs/81fca8657000.jpg",
      "thumb_text": null,
      "tags": [
@@ -4050,7 +4079,9 @@
     "2026-12-06T12:30:00Z",
     "2026-12-06T16:30:00Z",
     "2026-12-07T13:30:00Z",
-    "2026-12-07T15:30:00Z"
+    "2026-12-07T15:30:00Z",
+    "2026-12-08T12:30:00Z",
+    "2026-12-08T15:30:00Z"
    ]
   }
  },
@@ -4078,8 +4109,8 @@
    },
    "studio": {
     "n": 3,
-    "mean_log_views": 6.958,
-    "median_views": 1290,
+    "mean_log_views": 6.959,
+    "median_views": 1291,
     "weight": 1.0
    },
    "story-2d": {
@@ -4166,7 +4197,7 @@
    },
    "21": {
     "n": 2,
-    "mean_log_views": 4.571,
+    "mean_log_views": 4.572,
     "median_views": 96,
     "weight": 1.0
    },
