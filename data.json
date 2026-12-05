@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-05T13:15:44Z",
- "stats_updated_at": "2026-12-05T13:15:44Z",
+ "generated_at": "2026-12-05T14:15:52Z",
+ "stats_updated_at": "2026-12-05T14:15:52Z",
  "budget": {
   "cap": 2,
   "left": 2,
@@ -3324,15 +3324,15 @@
    "stats": {
     "name": "Bean Samjhaye",
     "subscribers": 1,
-    "views": 3229,
-    "videos": 3,
+    "views": 3281,
+    "videos": 4,
     "source": "rss"
    },
    "totals": {
     "published": 4,
     "queued": 7,
-    "views": 3265,
-    "likes": 53
+    "views": 3317,
+    "likes": 54
    },
    "today": {
     "date": "2026-12-05",
@@ -3356,10 +3356,16 @@
      "streamer": null,
      "score": 92,
      "url": "https://www.youtube.com/shorts/S0XAFxyG5jM",
-     "views": null,
-     "likes": null,
-     "comments": null,
-     "history": [],
+     "views": 52,
+     "likes": 1,
+     "comments": 0,
+     "history": [
+      [
+       "2026-12-05T14:15:52Z",
+       0,
+       0
+      ]
+     ],
      "seconds": 57.2,
      "source_url": null
     },
@@ -3944,14 +3950,14 @@
   }
  },
  "learned": {
-  "samples": 44,
-  "overall": 2.263,
+  "samples": 46,
+  "overall": 2.335,
   "style": {
    "stack": {
     "n": 14,
     "mean_log_views": 1.996,
     "median_views": 4,
-    "weight": 0.766
+    "weight": 0.712
    },
    "fullframe": {
     "n": 15,
@@ -3966,15 +3972,21 @@
     "weight": 2.0
    },
    "studio": {
-    "n": 1,
-    "mean_log_views": 6.515,
-    "median_views": 674,
+    "n": 2,
+    "mean_log_views": 6.834,
+    "median_views": 928,
     "weight": 1.0
    },
    "story-2d": {
     "n": 1,
     "mean_log_views": 1.946,
     "median_views": 6,
+    "weight": 1.0
+   },
+   "build-up-3d": {
+    "n": 1,
+    "mean_log_views": 0.693,
+    "median_views": 1,
     "weight": 1.0
    }
   },
@@ -3983,7 +3995,7 @@
     "n": 13,
     "mean_log_views": 1.922,
     "median_views": 5,
-    "weight": 0.711
+    "weight": 0.662
    },
    "CarryMinati": {
     "n": 10,
@@ -3995,7 +4007,7 @@
     "n": 4,
     "mean_log_views": 2.416,
     "median_views": 2,
-    "weight": 1.165
+    "weight": 1.084
    },
    "IShowSpeed": {
     "n": 2,
@@ -4057,13 +4069,13 @@
     "n": 8,
     "mean_log_views": 1.791,
     "median_views": 4,
-    "weight": 0.624
+    "weight": 0.58
    },
    "18": {
-    "n": 11,
-    "mean_log_views": 2.879,
+    "n": 13,
+    "mean_log_views": 3.04,
     "median_views": 4,
-    "weight": 1.853
+    "weight": 2.0
    },
    "20": {
     "n": 10,
@@ -4075,7 +4087,7 @@
     "n": 9,
     "mean_log_views": 1.963,
     "median_views": 4,
-    "weight": 0.741
+    "weight": 0.69
    },
    "17": {
     "n": 1,
@@ -4092,6 +4104,12 @@
   }
  },
  "runs": [
+  {
+   "job": "studio",
+   "at": "2026-12-05T13:32:35Z",
+   "status": "error",
+   "message": "autopilot pisatower: pisatower: render failed (see channels/_shared/render_log.txt)"
+  },
   {
    "job": "publish",
    "at": "2026-12-05T13:17:45Z",
@@ -4461,12 +4479,6 @@
    "at": "2026-12-01T02:48:37Z",
    "status": "ok",
    "message": "1 change(s): reject fivestars: Agent00: 70 Hours In and GTA 6 Is \"Boring\"? 😳"
-  },
-  {
-   "job": "review",
-   "at": "2026-12-01T02:48:28Z",
-   "status": "ok",
-   "message": "1 change(s): reject fivestars: Agent00 Almost Got ARRESTED in the Netherlands 😭 | GTA 6"
   }
  ],
  "instagram": {
