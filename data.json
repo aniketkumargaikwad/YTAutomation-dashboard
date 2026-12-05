@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-05T13:07:28Z",
- "stats_updated_at": "2026-12-05T12:15:45Z",
+ "generated_at": "2026-12-05T13:15:44Z",
+ "stats_updated_at": "2026-12-05T13:15:44Z",
  "budget": {
   "cap": 2,
   "left": 2,
   "next_free": null,
   "api": {
-   "left": 6,
+   "left": 5,
    "cap": 6,
    "resets": "2026-12-06T08:00:00Z",
    "channels": [
@@ -971,15 +971,15 @@
    "stats": {
     "name": "Meltdown On Stream",
     "subscribers": 2,
-    "views": 4423,
+    "views": 4426,
     "videos": 11,
     "source": "rss"
    },
    "totals": {
     "published": 11,
-    "queued": 3,
-    "views": 4426,
-    "likes": 60
+    "queued": 2,
+    "views": 4429,
+    "likes": 61
    },
    "today": {
     "date": "2026-12-05",
@@ -1002,14 +1002,19 @@
      "streamer": "zackrawrr",
      "score": 58.0,
      "url": "https://www.youtube.com/shorts/-9o0ehDRbVc",
-     "views": 0,
-     "likes": 0,
+     "views": 3,
+     "likes": 1,
      "comments": 0,
      "history": [
       [
        "2026-12-05T00:15:41Z",
        0,
        0
+      ],
+      [
+       "2026-12-05T13:15:44Z",
+       3,
+       1
       ]
      ],
      "seconds": 32.5,
@@ -1776,47 +1781,7 @@
      "hd": true
     }
    ],
-   "review": [
-    {
-     "id": "19d0aa517cb8",
-     "title": "zackrawrr Loses It Over Games That Never Release, GTA 6 😭",
-     "streamer": "zackrawrr",
-     "style": "hookcard",
-     "thumb_sm": "thumbs/sm/19d0aa517cb8.jpg",
-     "score": 61.0,
-     "seconds": 28.3,
-     "eta": null,
-     "thumb": "thumbs/19d0aa517cb8.jpg",
-     "thumb_text": "NORMALIZE DELAYS",
-     "tags": [
-      "zackrawrr",
-      "gta 6",
-      "gta 6 delay",
-      "game delays",
-      "gaming show",
-      "stream reaction",
-      "funny stream moments",
-      "gaming clips",
-      "gta 6 release",
-      "gta vi",
-      "gta 6 gameplay",
-      "gta 6 funny moments",
-      "gta 6 shorts",
-      "streamer clips"
-     ],
-     "description": "Zackrawrr says we need to normalize games taking forever to release. Do you agree?\n\n🎮 Streamer: zackrawrr\n📺 Full stream: https://www.twitch.tv/videos/2948190676\n\nClipped with credit. All rights belong to the streamer.\n\n#gta6 #shorts #streamer #gaming #fyp #zackrawrr",
-     "drive_id": "1T_lpqeM5eSdTEBqkOw_A99AOMBEiHutF",
-     "review": "pending",
-     "why": "loudest moment around 98:37 (no AI used)",
-     "hook2": "HE SNAPPED",
-     "end_text": "NO WAY",
-     "next": false,
-     "created_at": "2026-12-04T11:23:38Z",
-     "source_url": "https://www.twitch.tv/videos/2948190676",
-     "v2": true,
-     "hd": true
-    }
-   ],
+   "review": [],
    "slots_waiting": [
     "2026-12-05T22:00:00Z",
     "2026-12-06T22:00:00Z",
@@ -3359,15 +3324,15 @@
    "stats": {
     "name": "Bean Samjhaye",
     "subscribers": 1,
-    "views": 3220,
+    "views": 3229,
     "videos": 3,
     "source": "rss"
    },
    "totals": {
-    "published": 3,
-    "queued": 8,
-    "views": 3253,
-    "likes": 52
+    "published": 4,
+    "queued": 7,
+    "views": 3265,
+    "likes": 53
    },
    "today": {
     "date": "2026-12-05",
@@ -3378,6 +3343,26 @@
     ]
    },
    "published": [
+    {
+     "title": "प्लेन की खिड़कियां पहले चौकोर थीं… फिर प्लेन टूटने लगे ✈️",
+     "published_at": "2026-12-05T13:15:44Z",
+     "slot": "2026-12-05@18",
+     "youtube_id": "S0XAFxyG5jM",
+     "thumb": "thumbs/ed5ce3084bcf.jpg",
+     "thumb_alt": "https://i.ytimg.com/vi/S0XAFxyG5jM/hqdefault.jpg",
+     "thumb_sm": "thumbs/sm/ed5ce3084bcf.jpg",
+     "thumb_text": null,
+     "style": "studio",
+     "streamer": null,
+     "score": 92,
+     "url": "https://www.youtube.com/shorts/S0XAFxyG5jM",
+     "views": null,
+     "likes": null,
+     "comments": null,
+     "history": [],
+     "seconds": 57.2,
+     "source_url": null
+    },
     {
      "title": "पायलट कभी एक जैसा खाना नहीं खाते। वजह जानकर हैरान हो जाओगे ✈️",
      "published_at": "2026-12-04T16:15:49Z",
@@ -3391,9 +3376,9 @@
      "streamer": null,
      "score": 93,
      "url": "https://www.youtube.com/shorts/-5S3Osa1uME",
-     "views": 1305,
-     "likes": 37,
-     "comments": 0,
+     "views": 1313,
+     "likes": 38,
+     "comments": 1,
      "history": [
       [
        "2026-12-04T17:15:48Z",
@@ -3454,6 +3439,11 @@
        "2026-12-05T12:15:45Z",
        1305,
        37
+      ],
+      [
+       "2026-12-05T13:15:44Z",
+       1313,
+       38
       ]
      ],
      "seconds": 56.9,
@@ -3472,7 +3462,7 @@
      "streamer": null,
      "score": 94,
      "url": "https://www.youtube.com/shorts/TKIaWaZnyf4",
-     "views": 1274,
+     "views": 1278,
      "likes": 10,
      "comments": 0,
      "history": [
@@ -3544,6 +3534,11 @@
       [
        "2026-12-05T12:15:45Z",
        1274,
+       10
+      ],
+      [
+       "2026-12-05T13:15:44Z",
+       1278,
        10
       ]
      ],
@@ -3643,48 +3638,6 @@
     }
    ],
    "queue": [
-    {
-     "id": "ed5ce3084bcf",
-     "title": "प्लेन की खिड़कियां पहले चौकोर थीं… फिर प्लेन टूटने लगे ✈️",
-     "streamer": null,
-     "style": "studio",
-     "thumb_sm": "thumbs/sm/ed5ce3084bcf.jpg",
-     "score": 92,
-     "seconds": 57.2,
-     "eta": "2026-12-05T12:30:00Z",
-     "thumb": "thumbs/ed5ce3084bcf.jpg",
-     "thumb_text": null,
-     "tags": [
-      "aviation",
-      "engineering",
-      "हिंदी",
-      "facts",
-      "hindifacts",
-      "hindi facts",
-      "facts in hindi",
-      "kaise kaam karta hai",
-      "science in hindi",
-      "history in hindi",
-      "amazing facts hindi",
-      "engineering in hindi",
-      "rochak tathya",
-      "did you know hindi",
-      "animated facts hindi",
-      "hindi shorts",
-      "bean samjhaye"
-     ],
-     "description": "1954 के कॉमेट हादसों की वजह से आज हर खिड़की गोल है।\n\n🔔 रोज़ एक नया Short: अजीब सच और चीज़ें कैसे काम करती हैं।\n#shorts #hindifacts #factsinhindi #aviation #engineering #हिंदी",
-     "drive_id": "1umDcup5rejxkToITpIJdOPbsuKCtFVJ0",
-     "review": "approved",
-     "why": null,
-     "hook2": null,
-     "end_text": null,
-     "next": false,
-     "created_at": "2026-12-03T03:42:32Z",
-     "source_url": null,
-     "v2": false,
-     "hd": false
-    },
     {
      "id": "ee3da7b6aa99",
      "title": "जापान में ट्रेन सिर्फ़ 20 सेकंड पहले निकली… और कंपनी ने माफ़ी मांगी 🚄",
@@ -3982,7 +3935,6 @@
    ],
    "review": [],
    "slots_waiting": [
-    "2026-12-05T12:30:00Z",
     "2026-12-05T15:30:00Z",
     "2026-12-06T12:30:00Z",
     "2026-12-06T16:30:00Z",
@@ -4140,6 +4092,19 @@
   }
  },
  "runs": [
+  {
+   "job": "publish",
+   "at": "2026-12-05T13:17:45Z",
+   "status": "ok",
+   "message": "beansamjhaye: प्लेन की खिड़कियां पहले चौकोर थीं… फिर प्लेन टूटने लगे ✈️ (via own uploader)",
+   "slot": "2026-12-05@18"
+  },
+  {
+   "job": "review",
+   "at": "2026-12-05T13:07:35Z",
+   "status": "ok",
+   "message": "1 change(s): reject meltdown: zackrawrr Loses It Over Games That Never Release, GTA 6 😭"
+  },
   {
    "job": "review",
    "at": "2026-12-05T13:07:28Z",
@@ -4502,18 +4467,6 @@
    "at": "2026-12-01T02:48:28Z",
    "status": "ok",
    "message": "1 change(s): reject fivestars: Agent00 Almost Got ARRESTED in the Netherlands 😭 | GTA 6"
-  },
-  {
-   "job": "review",
-   "at": "2026-12-01T02:47:46Z",
-   "status": "ok",
-   "message": "1 change(s): reject fivestars: Agent00 Can't Believe the Engagement Twist in GTA 6 😳"
-  },
-  {
-   "job": "review",
-   "at": "2026-12-01T02:47:36Z",
-   "status": "ok",
-   "message": "1 change(s): reject winchat: yourragegaming Played Dead in a Pool in GTA 6 😭"
   }
  ],
  "instagram": {
