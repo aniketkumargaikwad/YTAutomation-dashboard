@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-05T00:15:41Z",
- "stats_updated_at": "2026-12-05T00:15:41Z",
+ "generated_at": "2026-12-05T01:15:39Z",
+ "stats_updated_at": "2026-12-05T01:15:39Z",
  "budget": {
   "cap": 2,
   "left": 2,
@@ -955,7 +955,6 @@
     }
    ],
    "slots_waiting": [
-    "2026-12-04T23:00:00Z",
     "2026-12-05T18:00:00Z",
     "2026-12-05T23:00:00Z",
     "2026-12-06T18:00:00Z",
@@ -3566,6 +3565,11 @@
        "2026-12-04T23:15:39Z",
        1221,
        36
+      ],
+      [
+       "2026-12-05T01:15:39Z",
+       1241,
+       36
       ]
      ],
      "seconds": 56.9,
@@ -4239,6 +4243,12 @@
  "runs": [
   {
    "job": "publish",
+   "at": "2026-12-05T01:16:43Z",
+   "status": "warn",
+   "message": "winchat: slot 2026-12-04@20 skipped: no approved Shorts (4 waiting for your review on the dashboard)"
+  },
+  {
+   "job": "publish",
    "at": "2026-12-04T23:17:45Z",
    "status": "ok",
    "message": "meltdown: zackrawrr Broke GTA 6 So Hard It Ran Out of Cops 😭 (via own uploader)",
@@ -4607,12 +4617,6 @@
    "at": "2026-11-30T23:15:36Z",
    "status": "warn",
    "message": "fivestars: slot 2026-11-30@18 skipped: no approved Shorts (8 waiting for your review on the dashboard)"
-  },
-  {
-   "job": "publish",
-   "at": "2026-11-30T18:16:44Z",
-   "status": "warn",
-   "message": "fivestars: slot 2026-11-30@13 skipped: no approved Shorts (8 waiting for your review on the dashboard)"
   }
  ],
  "instagram": {
