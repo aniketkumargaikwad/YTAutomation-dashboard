@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-05T15:44:22Z",
- "stats_updated_at": "2026-12-05T15:15:41Z",
+ "generated_at": "2026-12-05T16:15:39Z",
+ "stats_updated_at": "2026-12-05T16:15:39Z",
  "budget": {
   "cap": 2,
   "left": 2,
   "next_free": null,
   "api": {
-   "left": 3,
+   "left": 2,
    "cap": 6,
    "resets": "2026-12-06T08:00:00Z",
    "channels": [
@@ -2424,7 +2424,7 @@
     "name": "Gully wanted",
     "subscribers": 0,
     "views": 36,
-    "videos": 11,
+    "videos": 12,
     "source": "rss"
    },
    "totals": {
@@ -2454,10 +2454,16 @@
      "streamer": "CarryMinati",
      "score": 64,
      "url": "https://www.youtube.com/shorts/09Wg3rR8AS0",
-     "views": null,
-     "likes": null,
-     "comments": null,
-     "history": [],
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "history": [
+      [
+       "2026-12-05T16:15:39Z",
+       0,
+       0
+      ]
+     ],
      "seconds": 25.5,
      "source_url": "https://www.youtube.com/live/irNhWMG560k"
     },
@@ -2909,7 +2915,7 @@
     "name": "Bean Explains",
     "subscribers": 1,
     "views": 9,
-    "videos": 3,
+    "videos": 4,
     "source": "rss"
    },
    "totals": {
@@ -2940,10 +2946,16 @@
      "streamer": null,
      "score": 92,
      "url": "https://www.youtube.com/shorts/TQB64WRpjZA",
-     "views": null,
-     "likes": null,
-     "comments": null,
-     "history": [],
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "history": [
+      [
+       "2026-12-05T16:15:39Z",
+       0,
+       0
+      ]
+     ],
      "seconds": 52.0,
      "source_url": null
     },
@@ -3432,15 +3444,15 @@
    "stats": {
     "name": "Bean Samjhaye",
     "subscribers": 1,
-    "views": 3485,
+    "views": 3671,
     "videos": 4,
     "source": "rss"
    },
    "totals": {
-    "published": 4,
-    "queued": 7,
-    "views": 3348,
-    "likes": 54
+    "published": 5,
+    "queued": 6,
+    "views": 3718,
+    "likes": 57
    },
    "today": {
     "date": "2026-12-05",
@@ -3451,6 +3463,26 @@
     ]
    },
    "published": [
+    {
+     "title": "जापान में ट्रेन सिर्फ़ 20 सेकंड पहले निकली… और कंपनी ने माफ़ी मांगी 🚄",
+     "published_at": "2026-12-05T16:15:39Z",
+     "slot": "2026-12-05@21",
+     "youtube_id": "UVKPfEpfXzQ",
+     "thumb": "thumbs/ee3da7b6aa99.jpg",
+     "thumb_alt": "https://i.ytimg.com/vi/UVKPfEpfXzQ/hqdefault.jpg",
+     "thumb_sm": "thumbs/sm/ee3da7b6aa99.jpg",
+     "thumb_text": null,
+     "style": "studio",
+     "streamer": null,
+     "score": 91,
+     "url": "https://www.youtube.com/shorts/UVKPfEpfXzQ",
+     "views": null,
+     "likes": null,
+     "comments": null,
+     "history": [],
+     "seconds": 53.3,
+     "source_url": null
+    },
     {
      "title": "प्लेन की खिड़कियां पहले चौकोर थीं… फिर प्लेन टूटने लगे ✈️",
      "published_at": "2026-12-05T13:15:44Z",
@@ -3464,8 +3496,8 @@
      "streamer": null,
      "score": 92,
      "url": "https://www.youtube.com/shorts/S0XAFxyG5jM",
-     "views": 52,
-     "likes": 1,
+     "views": 422,
+     "likes": 4,
      "comments": 0,
      "history": [
       [
@@ -3477,6 +3509,11 @@
        "2026-12-05T15:15:41Z",
        52,
        1
+      ],
+      [
+       "2026-12-05T16:15:39Z",
+       379,
+       4
       ]
      ],
      "seconds": 57.2,
@@ -3562,6 +3599,11 @@
       [
        "2026-12-05T13:15:44Z",
        1313,
+       38
+      ],
+      [
+       "2026-12-05T16:15:39Z",
+       1332,
        38
       ]
      ],
@@ -3658,6 +3700,11 @@
       [
        "2026-12-05T13:15:44Z",
        1278,
+       10
+      ],
+      [
+       "2026-12-05T16:15:39Z",
+       1290,
        10
       ]
      ],
@@ -3757,48 +3804,6 @@
     }
    ],
    "queue": [
-    {
-     "id": "ee3da7b6aa99",
-     "title": "जापान में ट्रेन सिर्फ़ 20 सेकंड पहले निकली… और कंपनी ने माफ़ी मांगी 🚄",
-     "streamer": null,
-     "style": "studio",
-     "thumb_sm": "thumbs/sm/ee3da7b6aa99.jpg",
-     "score": 91,
-     "seconds": 53.3,
-     "eta": "2026-12-05T15:30:00Z",
-     "thumb": "thumbs/ee3da7b6aa99.jpg",
-     "thumb_text": null,
-     "tags": [
-      "japan",
-      "train",
-      "हिंदी",
-      "facts",
-      "hindifacts",
-      "hindi facts",
-      "facts in hindi",
-      "kaise kaam karta hai",
-      "science in hindi",
-      "history in hindi",
-      "amazing facts hindi",
-      "engineering in hindi",
-      "rochak tathya",
-      "did you know hindi",
-      "animated facts hindi",
-      "hindi shorts",
-      "bean samjhaye"
-     ],
-     "description": "और हमारी ट्रेन? 😅 इस दोस्त को भेजो जो हमेशा लेट होता है।\n\n🔔 रोज़ एक नया Short: अजीब सच और चीज़ें कैसे काम करती हैं।\n#shorts #hindifacts #factsinhindi #japan #train #हिंदी",
-     "drive_id": "1F-n6Qbo79CCUeswfaVNMOxTxyhkFoSc-",
-     "review": "approved",
-     "why": null,
-     "hook2": null,
-     "end_text": null,
-     "next": false,
-     "created_at": "2026-12-03T03:29:26Z",
-     "source_url": null,
-     "v2": false,
-     "hd": false
-    },
     {
      "id": "dcafb19319ca",
      "title": "पनामा में जहाज़ 26 मीटर ऊंचा पानी का पहाड़ चढ़ते हैं 🚢",
@@ -4054,7 +4059,6 @@
    ],
    "review": [],
    "slots_waiting": [
-    "2026-12-05T15:30:00Z",
     "2026-12-06T12:30:00Z",
     "2026-12-06T16:30:00Z",
     "2026-12-07T13:30:00Z",
@@ -4063,18 +4067,18 @@
   }
  },
  "learned": {
-  "samples": 46,
-  "overall": 2.335,
+  "samples": 47,
+  "overall": 2.285,
   "style": {
    "stack": {
     "n": 14,
     "mean_log_views": 1.996,
     "median_views": 4,
-    "weight": 0.712
+    "weight": 0.749
    },
    "fullframe": {
-    "n": 15,
-    "mean_log_views": 1.503,
+    "n": 16,
+    "mean_log_views": 1.409,
     "median_views": 4,
     "weight": 0.5
    },
@@ -4108,11 +4112,11 @@
     "n": 13,
     "mean_log_views": 1.922,
     "median_views": 5,
-    "weight": 0.661
+    "weight": 0.695
    },
    "CarryMinati": {
-    "n": 10,
-    "mean_log_views": 1.423,
+    "n": 11,
+    "mean_log_views": 1.294,
     "median_views": 4,
     "weight": 0.5
    },
@@ -4120,7 +4124,7 @@
     "n": 4,
     "mean_log_views": 2.416,
     "median_views": 2,
-    "weight": 1.084
+    "weight": 1.139
    },
    "IShowSpeed": {
     "n": 2,
@@ -4182,7 +4186,7 @@
     "n": 8,
     "mean_log_views": 1.791,
     "median_views": 4,
-    "weight": 0.58
+    "weight": 0.61
    },
    "18": {
     "n": 13,
@@ -4191,8 +4195,8 @@
     "weight": 2.0
    },
    "20": {
-    "n": 10,
-    "mean_log_views": 1.533,
+    "n": 11,
+    "mean_log_views": 1.393,
     "median_views": 4,
     "weight": 0.5
    },
@@ -4200,7 +4204,7 @@
     "n": 9,
     "mean_log_views": 1.963,
     "median_views": 4,
-    "weight": 0.69
+    "weight": 0.725
    },
    "17": {
     "n": 1,
@@ -4217,6 +4221,13 @@
   }
  },
  "runs": [
+  {
+   "job": "publish",
+   "at": "2026-12-05T16:16:46Z",
+   "status": "ok",
+   "message": "beansamjhaye: जापान में ट्रेन सिर्फ़ 20 सेकंड पहले निकली… और कंपनी ने माफ़ी मांगी 🚄 (via own uploader)",
+   "slot": "2026-12-05@21"
+  },
   {
    "job": "produce",
    "at": "2026-12-05T15:44:20Z",
@@ -4588,12 +4599,6 @@
    "at": "2026-12-01T02:50:39Z",
    "status": "ok",
    "message": "1 change(s): reject fivestars: Jynxzi Says He'd Catch 8 Passes On The Cowboys 😳 | GTA 6"
-  },
-  {
-   "job": "review",
-   "at": "2026-12-01T02:49:45Z",
-   "status": "ok",
-   "message": "1 change(s): reject fivestars: Jynxzi Threatens To Sue Over $5 'Unlimited' Plan 😂 | GTA 6"
   }
  ],
  "instagram": {
