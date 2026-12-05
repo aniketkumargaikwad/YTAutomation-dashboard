@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-05T21:15:39Z",
- "stats_updated_at": "2026-12-05T21:15:39Z",
+ "generated_at": "2026-12-05T22:15:54Z",
+ "stats_updated_at": "2026-12-05T22:15:54Z",
  "budget": {
   "cap": 2,
-  "left": 2,
-  "next_free": null,
+  "left": 1,
+  "next_free": "2026-12-06T22:15:54Z",
   "api": {
    "left": 0,
    "cap": 6,
@@ -1121,8 +1121,8 @@
     "source": "rss"
    },
    "totals": {
-    "published": 11,
-    "queued": 2,
+    "published": 12,
+    "queued": 1,
     "views": 4429,
     "likes": 61
    },
@@ -1134,6 +1134,26 @@
     ]
    },
    "published": [
+    {
+     "title": "zackrawrr Reacts to GTA 6 Roller Skate Car Thief Game 🛼",
+     "published_at": "2026-12-05T22:15:54Z",
+     "slot": "2026-12-05@17",
+     "youtube_id": null,
+     "thumb": "thumbs/1b1d4c32d074.jpg",
+     "thumb_alt": null,
+     "thumb_sm": "thumbs/sm/1b1d4c32d074.jpg",
+     "thumb_text": "CAR THIEF SKATER",
+     "style": "hookcard",
+     "streamer": "zackrawrr",
+     "score": 62.0,
+     "url": null,
+     "views": null,
+     "likes": null,
+     "comments": null,
+     "history": [],
+     "seconds": 31.0,
+     "source_url": "https://www.twitch.tv/videos/2948190676"
+    },
     {
      "title": "zackrawrr Broke GTA 6 So Hard It Ran Out of Cops 😭",
      "published_at": "2026-12-04T23:15:39Z",
@@ -1848,45 +1868,6 @@
    ],
    "queue": [
     {
-     "id": "1b1d4c32d074",
-     "title": "zackrawrr Reacts to GTA 6 Roller Skate Car Thief Game 🛼",
-     "streamer": "zackrawrr",
-     "style": "hookcard",
-     "thumb_sm": "thumbs/sm/1b1d4c32d074.jpg",
-     "score": 62.0,
-     "seconds": 31.0,
-     "eta": "2026-12-05T22:00:00Z",
-     "thumb": "thumbs/1b1d4c32d074.jpg",
-     "thumb_text": "CAR THIEF SKATER",
-     "tags": [
-      "zackrawrr",
-      "gta 6",
-      "roller skating game",
-      "car break in game",
-      "stream reaction",
-      "gta 6 streamer",
-      "cozy crime game",
-      "gaming clips",
-      "funny stream moments",
-      "gta vi",
-      "gta 6 gameplay",
-      "gta 6 funny moments",
-      "gta 6 shorts",
-      "streamer clips"
-     ],
-     "description": "A cute roller skating game where you rob cars at night and sell the loot. Would you play it?\n\n🎮 Streamer: zackrawrr\n📺 Full stream: https://www.twitch.tv/videos/2948190676\n\nClipped with credit. All rights belong to the streamer.\n\n#gta6 #shorts #streamer #gaming #fyp #zackrawrr",
-     "drive_id": "10NXxb7BqFYaUP9H67jtB8BwghggwMeWc",
-     "review": "approved",
-     "why": "loudest moment around 104:54 (no AI used)",
-     "hook2": "WAIT FOR IT",
-     "end_text": "BUSTED",
-     "next": false,
-     "created_at": "2026-12-04T11:20:38Z",
-     "source_url": "https://www.twitch.tv/videos/2948190676",
-     "v2": true,
-     "hd": true
-    },
-    {
      "id": "f733db701960",
      "title": "zackrawrr's DEADPAN Stare at a Cringe Host, GTA 6 😭",
      "streamer": "zackrawrr",
@@ -1928,7 +1909,6 @@
    ],
    "review": [],
    "slots_waiting": [
-    "2026-12-05T22:00:00Z",
     "2026-12-06T22:00:00Z",
     "2026-12-07T23:00:00Z"
    ]
@@ -2928,14 +2908,14 @@
     "name": "Bean Explains",
     "subscribers": 1,
     "views": 9,
-    "videos": 4,
+    "videos": 5,
     "source": "rss"
    },
    "totals": {
     "published": 5,
     "queued": 7,
     "views": 9,
-    "likes": 281
+    "likes": 5
    },
    "today": {
     "date": "2026-12-06",
@@ -3089,7 +3069,7 @@
      "score": 95,
      "url": "https://www.youtube.com/shorts/-5x3YvhGChs",
      "views": 6,
-     "likes": 279,
+     "likes": 3,
      "comments": 0,
      "history": [
       [
@@ -3121,6 +3101,11 @@
        "2026-12-05T21:15:39Z",
        6,
        279
+      ],
+      [
+       "2026-12-05T22:15:54Z",
+       6,
+       3
       ]
      ],
      "seconds": 48.3,
@@ -3455,14 +3440,14 @@
    "stats": {
     "name": "Bean Samjhaye",
     "subscribers": 1,
-    "views": 4511,
+    "views": 4560,
     "videos": 5,
     "source": "rss"
    },
    "totals": {
     "published": 5,
     "queued": 6,
-    "views": 4794,
+    "views": 4858,
     "likes": 65
    },
    "today": {
@@ -3487,7 +3472,7 @@
      "streamer": null,
      "score": 91,
      "url": "https://www.youtube.com/shorts/UVKPfEpfXzQ",
-     "views": 238,
+     "views": 287,
      "likes": 3,
      "comments": 0,
      "history": [
@@ -3520,6 +3505,11 @@
        "2026-12-05T21:15:39Z",
        224,
        3
+      ],
+      [
+       "2026-12-05T22:15:54Z",
+       238,
+       3
       ]
      ],
      "seconds": 53.3,
@@ -3538,7 +3528,7 @@
      "streamer": null,
      "score": 92,
      "url": "https://www.youtube.com/shorts/S0XAFxyG5jM",
-     "views": 1237,
+     "views": 1251,
      "likes": 9,
      "comments": 0,
      "history": [
@@ -3581,6 +3571,11 @@
        "2026-12-05T20:22:44Z",
        1236,
        9
+      ],
+      [
+       "2026-12-05T22:15:54Z",
+       1239,
+       9
       ]
      ],
      "seconds": 57.2,
@@ -3599,7 +3594,7 @@
      "streamer": null,
      "score": 93,
      "url": "https://www.youtube.com/shorts/-5S3Osa1uME",
-     "views": 1354,
+     "views": 1355,
      "likes": 38,
      "comments": 1,
      "history": [
@@ -4194,7 +4189,7 @@
    },
    "studio": {
     "n": 3,
-    "mean_log_views": 6.963,
+    "mean_log_views": 6.964,
     "median_views": 1291,
     "weight": 1.0
    },
@@ -4331,6 +4326,13 @@
   }
  },
  "runs": [
+  {
+   "job": "publish",
+   "at": "2026-12-05T22:17:50Z",
+   "status": "ok",
+   "message": "meltdown: zackrawrr Reacts to GTA 6 Roller Skate Car Thief Game 🛼 (via Zapier)",
+   "slot": "2026-12-05@17"
+  },
   {
    "job": "publish",
    "at": "2026-12-05T18:16:43Z",
@@ -4704,13 +4706,6 @@
    "status": "ok",
    "message": "fivestars: Agent00 vs COWS on the Road in India: GTA 6 Reaction 🐄 (via own uploader)",
    "slot": "2026-12-01@13"
-  },
-  {
-   "job": "publish",
-   "at": "2026-12-01T15:18:29Z",
-   "status": "ok",
-   "message": "hindi: GTA 6 Punishes You for Doomscrolling 📱 (via own uploader)",
-   "slot": "2026-12-01@20"
   }
  ],
  "instagram": {
