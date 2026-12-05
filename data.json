@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-04T23:15:39Z",
- "stats_updated_at": "2026-12-04T23:15:39Z",
+ "generated_at": "2026-12-05T00:15:41Z",
+ "stats_updated_at": "2026-12-05T00:15:41Z",
  "budget": {
-  "cap": 5,
-  "left": 5,
+  "cap": 2,
+  "left": 2,
   "next_free": null,
   "api": {
    "left": 0,
@@ -970,8 +970,8 @@
    "stats": {
     "name": "Meltdown On Stream",
     "subscribers": 2,
-    "views": 4422,
-    "videos": 10,
+    "views": 4423,
+    "videos": 11,
     "source": "rss"
    },
    "totals": {
@@ -1001,10 +1001,16 @@
      "streamer": "zackrawrr",
      "score": 58.0,
      "url": "https://www.youtube.com/shorts/-9o0ehDRbVc",
-     "views": null,
-     "likes": null,
-     "comments": null,
-     "history": [],
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "history": [
+      [
+       "2026-12-05T00:15:41Z",
+       0,
+       0
+      ]
+     ],
      "seconds": 32.5,
      "source_url": "https://www.twitch.tv/videos/2943501971"
     },
@@ -3492,7 +3498,7 @@
    "totals": {
     "published": 3,
     "queued": 8,
-    "views": 3150,
+    "views": 3172,
     "likes": 50
    },
    "today": {
@@ -3517,7 +3523,7 @@
      "streamer": null,
      "score": 93,
      "url": "https://www.youtube.com/shorts/-5S3Osa1uME",
-     "views": 1221,
+     "views": 1241,
      "likes": 36,
      "comments": 0,
      "history": [
@@ -3578,7 +3584,7 @@
      "streamer": null,
      "score": 94,
      "url": "https://www.youtube.com/shorts/TKIaWaZnyf4",
-     "views": 1255,
+     "views": 1257,
      "likes": 9,
      "comments": 0,
      "history": [
@@ -3630,6 +3636,11 @@
       [
        "2026-12-04T22:15:53Z",
        1255,
+       9
+      ],
+      [
+       "2026-12-05T00:15:41Z",
+       1257,
        9
       ]
      ],
