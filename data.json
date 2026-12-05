@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T13:07:05Z",
+ "generated_at": "2026-12-05T13:07:28Z",
  "stats_updated_at": "2026-12-05T12:15:45Z",
  "budget": {
   "cap": 2,
@@ -913,9 +913,7 @@
      "source_url": "https://www.twitch.tv/videos/2948277926",
      "v2": true,
      "hd": true
-    }
-   ],
-   "review": [
+    },
     {
      "id": "431fb1682082",
      "title": "Agent00 watches her get his IG in 20 SECONDS in GTA 6 😳",
@@ -924,7 +922,7 @@
      "thumb_sm": "thumbs/sm/431fb1682082.jpg",
      "score": 62.0,
      "seconds": 33.0,
-     "eta": null,
+     "eta": "2026-12-06T23:00:00Z",
      "thumb": "thumbs/431fb1682082.jpg",
      "thumb_text": "IG IN 20 SECONDS",
      "tags": [
@@ -944,7 +942,7 @@
      ],
      "description": "Sushi spots to his number in 20 seconds. Smooth or sketchy?\n\n🎮 Streamer: Agent00\n📺 Full stream: https://www.twitch.tv/videos/2948277926\n\nClipped with credit. All rights belong to the streamer.\n\n#gta6 #shorts #Agent00 #Reacts #Dating",
      "drive_id": "1C0Ft6SPB2HumXFoIbRV5ANBnFR_DNff8",
-     "review": "pending",
+     "review": "approved",
      "why": "A fast escalation from small talk to swapping contacts, with the joke about nudes as the punchline.",
      "hook2": "WATCH THE PUNCHLINE",
      "end_text": "SMOOTH OPERATOR",
@@ -955,6 +953,7 @@
      "hd": true
     }
    ],
+   "review": [],
    "slots_waiting": [
     "2026-12-05T18:00:00Z",
     "2026-12-05T23:00:00Z",
@@ -4143,6 +4142,12 @@
  "runs": [
   {
    "job": "review",
+   "at": "2026-12-05T13:07:28Z",
+   "status": "ok",
+   "message": "1 change(s): approve fivestars: Agent00 watches her get his IG in 20 SECONDS in GTA 6 😳"
+  },
+  {
+   "job": "review",
    "at": "2026-12-05T13:07:05Z",
    "status": "ok",
    "message": "1 change(s): approve fivestars: Agent00 and Elite rage: \"My time is WORTHLESS\" GTA 6 😤"
@@ -4509,12 +4514,6 @@
    "at": "2026-12-01T02:47:36Z",
    "status": "ok",
    "message": "1 change(s): reject winchat: yourragegaming Played Dead in a Pool in GTA 6 😭"
-  },
-  {
-   "job": "review",
-   "at": "2026-12-01T02:47:06Z",
-   "status": "ok",
-   "message": "1 change(s): approve fivestars: Agent00 vs COWS on the Road in India: GTA 6 Reaction 🐄"
   }
  ],
  "instagram": {
