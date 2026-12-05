@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-05T02:15:44Z",
- "stats_updated_at": "2026-12-05T02:15:44Z",
+ "generated_at": "2026-12-05T02:52:46Z",
+ "stats_updated_at": "2026-12-05T02:52:46Z",
  "budget": {
   "cap": 2,
   "left": 2,
@@ -1874,7 +1874,7 @@
     "published": 8,
     "queued": 5,
     "views": 35,
-    "likes": 915
+    "likes": 9
    },
    "today": {
     "date": "2026-12-04",
@@ -1985,7 +1985,7 @@
      "score": 71,
      "url": "https://www.youtube.com/shorts/xAT0gv9P_DY",
      "views": 2,
-     "likes": 906,
+     "likes": 0,
      "comments": 0,
      "history": [
       [
@@ -2012,6 +2012,11 @@
        "2026-12-05T02:15:44Z",
        2,
        906
+      ],
+      [
+       "2026-12-05T02:52:46Z",
+       2,
+       0
       ]
      ],
      "seconds": 32.73,
@@ -2479,7 +2484,7 @@
     "published": 11,
     "queued": 1,
     "views": 36,
-    "likes": 7
+    "likes": 337
    },
    "today": {
     "date": "2026-12-05",
@@ -2586,7 +2591,7 @@
      "score": 78,
      "url": "https://www.youtube.com/shorts/c4lsxxwEokY",
      "views": 3,
-     "likes": 0,
+     "likes": 330,
      "comments": 0,
      "history": [
       [
@@ -2603,6 +2608,11 @@
        "2026-12-02T16:15:41Z",
        3,
        0
+      ],
+      [
+       "2026-12-05T02:52:46Z",
+       3,
+       330
       ]
      ],
      "seconds": 22.53,
@@ -2956,15 +2966,15 @@
    "stats": {
     "name": "Bean Explains",
     "subscribers": 1,
-    "views": 7,
+    "views": 8,
     "videos": 3,
     "source": "rss"
    },
    "totals": {
     "published": 3,
     "queued": 9,
-    "views": 7,
-    "likes": 4
+    "views": 8,
+    "likes": 5
    },
    "today": {
     "date": "2026-12-05",
@@ -2988,8 +2998,8 @@
      "streamer": null,
      "score": 93,
      "url": "https://www.youtube.com/shorts/uhCOydEyrQU",
-     "views": 0,
-     "likes": 0,
+     "views": 1,
+     "likes": 1,
      "comments": 0,
      "history": [
       [
@@ -3495,15 +3505,15 @@
    "stats": {
     "name": "Bean Samjhaye",
     "subscribers": 1,
-    "views": 3148,
+    "views": 3149,
     "videos": 3,
     "source": "rss"
    },
    "totals": {
     "published": 3,
     "queued": 8,
-    "views": 3175,
-    "likes": 50
+    "views": 3178,
+    "likes": 52
    },
    "today": {
     "date": "2026-12-05",
@@ -3527,8 +3537,8 @@
      "streamer": null,
      "score": 93,
      "url": "https://www.youtube.com/shorts/-5S3Osa1uME",
-     "views": 1244,
-     "likes": 36,
+     "views": 1247,
+     "likes": 37,
      "comments": 0,
      "history": [
       [
@@ -3594,7 +3604,7 @@
      "score": 94,
      "url": "https://www.youtube.com/shorts/TKIaWaZnyf4",
      "views": 1257,
-     "likes": 9,
+     "likes": 10,
      "comments": 0,
      "history": [
       [
