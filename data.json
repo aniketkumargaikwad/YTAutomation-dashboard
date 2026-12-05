@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T13:06:46Z",
+ "generated_at": "2026-12-05T13:07:05Z",
  "stats_updated_at": "2026-12-05T12:15:45Z",
  "budget": {
   "cap": 2,
@@ -801,6 +801,44 @@
    ],
    "queue": [
     {
+     "id": "efbda046e0bc",
+     "title": "Agent00: Elite SPIRALS over one missing charger in GTA 6 🤯",
+     "streamer": "Agent00",
+     "style": "fullscreen",
+     "thumb_sm": "thumbs/sm/efbda046e0bc.jpg",
+     "score": 66.0,
+     "seconds": 31.4,
+     "eta": "2026-12-05T18:00:00Z",
+     "thumb": "thumbs/efbda046e0bc.jpg",
+     "thumb_text": "ELITE SPIRALS",
+     "tags": [
+      "agent00",
+      "elite",
+      "gta 6",
+      "charger drama",
+      "elite spirals",
+      "streamer roast",
+      "gta 6 funny moments",
+      "agent00 reacts",
+      "unhinged logic",
+      "gta vi",
+      "gta 6 gameplay",
+      "gta 6 shorts",
+      "streamer clips"
+     ],
+     "description": "One charger in the whole house? Did Elite's logic actually add up?\n\n🎮 Streamer: Agent00\n📺 Full stream: https://www.twitch.tv/videos/2948277926\n\nClipped with credit. All rights belong to the streamer.\n\n#gta6 #shorts #Agent00 #Elite #funny #reaction",
+     "drive_id": "1xHVi5dzk-zHywA-oC-DURpnpe01xS1TP",
+     "review": "approved",
+     "why": "Escalating roast with loud, funny delivery that builds to 'everybody in this crib'.",
+     "hook2": "IT GETS WORSE",
+     "end_text": "PLOT TWIST",
+     "next": false,
+     "created_at": "2026-12-04T11:02:41Z",
+     "source_url": "https://www.twitch.tv/videos/2948277926",
+     "v2": true,
+     "hd": true
+    },
+    {
      "id": "88ee25d4a891",
      "title": "Agent00 finds Elite's charger in the SHOWER in GTA 6 😂",
      "streamer": "Agent00",
@@ -808,7 +846,7 @@
      "thumb_sm": "thumbs/sm/88ee25d4a891.jpg",
      "score": 64.0,
      "seconds": 33.0,
-     "eta": "2026-12-05T18:00:00Z",
+     "eta": "2026-12-05T23:00:00Z",
      "thumb": "thumbs/88ee25d4a891.jpg",
      "thumb_text": "CHARGER IN SHOWER",
      "tags": [
@@ -837,46 +875,6 @@
      "source_url": "https://www.twitch.tv/videos/2948277926",
      "v2": true,
      "hd": true
-    }
-   ],
-   "review": [
-    {
-     "id": "efbda046e0bc",
-     "title": "Agent00: Elite SPIRALS over one missing charger in GTA 6 🤯",
-     "streamer": "Agent00",
-     "style": "fullscreen",
-     "thumb_sm": "thumbs/sm/efbda046e0bc.jpg",
-     "score": 66.0,
-     "seconds": 31.4,
-     "eta": null,
-     "thumb": "thumbs/efbda046e0bc.jpg",
-     "thumb_text": "ELITE SPIRALS",
-     "tags": [
-      "agent00",
-      "elite",
-      "gta 6",
-      "charger drama",
-      "elite spirals",
-      "streamer roast",
-      "gta 6 funny moments",
-      "agent00 reacts",
-      "unhinged logic",
-      "gta vi",
-      "gta 6 gameplay",
-      "gta 6 shorts",
-      "streamer clips"
-     ],
-     "description": "One charger in the whole house? Did Elite's logic actually add up?\n\n🎮 Streamer: Agent00\n📺 Full stream: https://www.twitch.tv/videos/2948277926\n\nClipped with credit. All rights belong to the streamer.\n\n#gta6 #shorts #Agent00 #Elite #funny #reaction",
-     "drive_id": "1xHVi5dzk-zHywA-oC-DURpnpe01xS1TP",
-     "review": "pending",
-     "why": "Escalating roast with loud, funny delivery that builds to 'everybody in this crib'.",
-     "hook2": "IT GETS WORSE",
-     "end_text": "PLOT TWIST",
-     "next": false,
-     "created_at": "2026-12-04T11:02:41Z",
-     "source_url": "https://www.twitch.tv/videos/2948277926",
-     "v2": true,
-     "hd": true
     },
     {
      "id": "691d942b5d70",
@@ -886,7 +884,7 @@
      "thumb_sm": "thumbs/sm/691d942b5d70.jpg",
      "score": 62.0,
      "seconds": 31.2,
-     "eta": null,
+     "eta": "2026-12-06T18:00:00Z",
      "thumb": "thumbs/691d942b5d70.jpg",
      "thumb_text": "IT'S A CHARGER, BRO",
      "tags": [
@@ -906,7 +904,7 @@
      ],
      "description": "Would you drive an hour round trip for a charger, or is Elite right?\n\n🎮 Streamer: Agent00\n📺 Full stream: https://www.twitch.tv/videos/2948277926\n\nClipped with credit. All rights belong to the streamer.\n\n#gta6 #shorts #Agent00 #Elite #reaction #viral",
      "drive_id": "17jo7p3wQwIxBpq8_W95n5KLZwcEXzDuY",
-     "review": "pending",
+     "review": "approved",
      "why": "A relatable, funny rant with a clear punchline, 'It's a charger, bro.'",
      "hook2": "HERE COMES THE RANT",
      "end_text": "NO WAY",
@@ -915,7 +913,9 @@
      "source_url": "https://www.twitch.tv/videos/2948277926",
      "v2": true,
      "hd": true
-    },
+    }
+   ],
+   "review": [
     {
      "id": "431fb1682082",
      "title": "Agent00 watches her get his IG in 20 SECONDS in GTA 6 😳",
@@ -4143,6 +4143,18 @@
  "runs": [
   {
    "job": "review",
+   "at": "2026-12-05T13:07:05Z",
+   "status": "ok",
+   "message": "1 change(s): approve fivestars: Agent00 and Elite rage: \"My time is WORTHLESS\" GTA 6 😤"
+  },
+  {
+   "job": "review",
+   "at": "2026-12-05T13:06:58Z",
+   "status": "ok",
+   "message": "1 change(s): approve fivestars: Agent00: Elite SPIRALS over one missing charger in GTA 6 🤯"
+  },
+  {
+   "job": "review",
    "at": "2026-12-05T13:06:46Z",
    "status": "ok",
    "message": "1 change(s): approve fivestars: Agent00 finds Elite's charger in the SHOWER in GTA 6 😂"
@@ -4503,18 +4515,6 @@
    "at": "2026-12-01T02:47:06Z",
    "status": "ok",
    "message": "1 change(s): approve fivestars: Agent00 vs COWS on the Road in India: GTA 6 Reaction 🐄"
-  },
-  {
-   "job": "review",
-   "at": "2026-12-01T02:46:37Z",
-   "status": "ok",
-   "message": "1 change(s): reject winchat: yourragegaming Rates Himself Below Average in GTA 6 😂"
-  },
-  {
-   "job": "review",
-   "at": "2026-12-01T02:46:24Z",
-   "status": "ok",
-   "message": "1 change(s): approve meltdown: zackrawrr Broke GTA 6 So Hard It Ran Out of Cops 😭"
   }
  ],
  "instagram": {
