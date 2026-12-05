@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-05T16:15:39Z",
- "stats_updated_at": "2026-12-05T16:15:39Z",
+ "generated_at": "2026-12-05T17:15:42Z",
+ "stats_updated_at": "2026-12-05T17:15:42Z",
  "budget": {
   "cap": 2,
   "left": 2,
   "next_free": null,
   "api": {
-   "left": 2,
+   "left": 1,
    "cap": 6,
    "resets": "2026-12-06T08:00:00Z",
    "channels": [
@@ -2919,8 +2919,8 @@
     "source": "rss"
    },
    "totals": {
-    "published": 4,
-    "queued": 8,
+    "published": 5,
+    "queued": 7,
     "views": 9,
     "likes": 5
    },
@@ -2933,6 +2933,26 @@
     ]
    },
    "published": [
+    {
+     "title": "Japan apologized because a train left 20 SECONDS early",
+     "published_at": "2026-12-05T17:15:42Z",
+     "slot": "2026-12-05@22",
+     "youtube_id": "UK9PDk9xT0w",
+     "thumb": "thumbs/84edb2dfa7bb.jpg",
+     "thumb_alt": "https://i.ytimg.com/vi/UK9PDk9xT0w/hqdefault.jpg",
+     "thumb_sm": "thumbs/sm/84edb2dfa7bb.jpg",
+     "thumb_text": null,
+     "style": "story-2d",
+     "streamer": null,
+     "score": 91,
+     "url": "https://www.youtube.com/shorts/UK9PDk9xT0w",
+     "views": null,
+     "likes": null,
+     "comments": null,
+     "history": [],
+     "seconds": 45.0,
+     "source_url": null
+    },
     {
      "title": "Plane windows were square… until planes fell out of the sky",
      "published_at": "2026-12-05T15:15:41Z",
@@ -3074,50 +3094,6 @@
     }
    ],
    "queue": [
-    {
-     "id": "84edb2dfa7bb",
-     "title": "Japan apologized because a train left 20 SECONDS early",
-     "streamer": null,
-     "style": "story-2d",
-     "thumb_sm": "thumbs/sm/84edb2dfa7bb.jpg",
-     "score": 91,
-     "seconds": 45.0,
-     "eta": "2026-12-05T16:30:00Z",
-     "thumb": "thumbs/84edb2dfa7bb.jpg",
-     "thumb_text": null,
-     "tags": [
-      "japan",
-      "japantravel",
-      "train",
-      "didyouknow",
-      "culture",
-      "explained",
-      "how it works",
-      "how things work",
-      "weird history",
-      "true stories",
-      "engineering explained",
-      "science facts",
-      "did you know",
-      "fun facts",
-      "history facts",
-      "animated shorts",
-      "3d animation",
-      "educational shorts",
-      "bean explains"
-     ],
-     "description": "Tsukuba Express, Nov 2017 🚄 20 seconds early = national apology. Meanwhile my train... Send this to your late friend.\n\n🔔 New Short every day: weird true stories & how things really work.\n#shorts #explained #didyouknow #japan #japantravel #train #culture",
-     "drive_id": "1fSYupGLrM_lathoeICEr8LIOSq6WIN4y",
-     "review": "approved",
-     "why": null,
-     "hook2": null,
-     "end_text": null,
-     "next": false,
-     "created_at": "2026-12-03T02:52:02Z",
-     "source_url": null,
-     "v2": false,
-     "hd": false
-    },
     {
      "id": "dc724dbcfadd",
      "title": "Ships climb a 26 m mountain of water to cross Panama",
@@ -3429,7 +3405,6 @@
    ],
    "review": [],
    "slots_waiting": [
-    "2026-12-05T16:30:00Z",
     "2026-12-06T12:30:00Z",
     "2026-12-06T16:30:00Z",
     "2026-12-07T12:30:00Z",
@@ -3444,15 +3419,15 @@
    "stats": {
     "name": "Bean Samjhaye",
     "subscribers": 1,
-    "views": 3671,
-    "videos": 4,
+    "views": 3834,
+    "videos": 5,
     "source": "rss"
    },
    "totals": {
     "published": 5,
     "queued": 6,
-    "views": 3718,
-    "likes": 57
+    "views": 3884,
+    "likes": 59
    },
    "today": {
     "date": "2026-12-05",
@@ -3476,10 +3451,16 @@
      "streamer": null,
      "score": 91,
      "url": "https://www.youtube.com/shorts/UVKPfEpfXzQ",
-     "views": null,
-     "likes": null,
-     "comments": null,
-     "history": [],
+     "views": 17,
+     "likes": 0,
+     "comments": 0,
+     "history": [
+      [
+       "2026-12-05T17:15:42Z",
+       0,
+       0
+      ]
+     ],
      "seconds": 53.3,
      "source_url": null
     },
@@ -3496,8 +3477,8 @@
      "streamer": null,
      "score": 92,
      "url": "https://www.youtube.com/shorts/S0XAFxyG5jM",
-     "views": 422,
-     "likes": 4,
+     "views": 566,
+     "likes": 6,
      "comments": 0,
      "history": [
       [
@@ -3513,6 +3494,11 @@
       [
        "2026-12-05T16:15:39Z",
        379,
+       4
+      ],
+      [
+       "2026-12-05T17:15:42Z",
+       422,
        4
       ]
      ],
@@ -3532,7 +3518,7 @@
      "streamer": null,
      "score": 93,
      "url": "https://www.youtube.com/shorts/-5S3Osa1uME",
-     "views": 1332,
+     "views": 1336,
      "likes": 38,
      "comments": 1,
      "history": [
@@ -3605,6 +3591,11 @@
        "2026-12-05T16:15:39Z",
        1332,
        38
+      ],
+      [
+       "2026-12-05T17:15:42Z",
+       1334,
+       38
       ]
      ],
      "seconds": 56.9,
@@ -3623,7 +3614,7 @@
      "streamer": null,
      "score": 94,
      "url": "https://www.youtube.com/shorts/TKIaWaZnyf4",
-     "views": 1290,
+     "views": 1291,
      "likes": 10,
      "comments": 0,
      "history": [
@@ -4067,14 +4058,14 @@
   }
  },
  "learned": {
-  "samples": 47,
-  "overall": 2.285,
+  "samples": 48,
+  "overall": 2.388,
   "style": {
    "stack": {
     "n": 14,
     "mean_log_views": 1.996,
     "median_views": 4,
-    "weight": 0.749
+    "weight": 0.676
    },
    "fullframe": {
     "n": 16,
@@ -4089,9 +4080,9 @@
     "weight": 2.0
    },
    "studio": {
-    "n": 2,
-    "mean_log_views": 6.839,
-    "median_views": 933,
+    "n": 3,
+    "mean_log_views": 6.959,
+    "median_views": 1291,
     "weight": 1.0
    },
    "story-2d": {
@@ -4112,7 +4103,7 @@
     "n": 13,
     "mean_log_views": 1.922,
     "median_views": 5,
-    "weight": 0.695
+    "weight": 0.628
    },
    "CarryMinati": {
     "n": 11,
@@ -4124,7 +4115,7 @@
     "n": 4,
     "mean_log_views": 2.416,
     "median_views": 2,
-    "weight": 1.139
+    "weight": 1.028
    },
    "IShowSpeed": {
     "n": 2,
@@ -4177,22 +4168,22 @@
     "weight": 1.0
    },
    "21": {
-    "n": 1,
-    "mean_log_views": 1.946,
-    "median_views": 6,
+    "n": 2,
+    "mean_log_views": 4.572,
+    "median_views": 96,
     "weight": 1.0
    },
    "13": {
     "n": 8,
     "mean_log_views": 1.791,
     "median_views": 4,
-    "weight": 0.61
+    "weight": 0.55
    },
    "18": {
     "n": 13,
     "mean_log_views": 3.041,
     "median_views": 4,
-    "weight": 2.0
+    "weight": 1.922
    },
    "20": {
     "n": 11,
@@ -4204,7 +4195,7 @@
     "n": 9,
     "mean_log_views": 1.963,
     "median_views": 4,
-    "weight": 0.725
+    "weight": 0.654
    },
    "17": {
     "n": 1,
@@ -4221,6 +4212,13 @@
   }
  },
  "runs": [
+  {
+   "job": "publish",
+   "at": "2026-12-05T17:17:46Z",
+   "status": "ok",
+   "message": "beanexplains: Japan apologized because a train left 20 SECONDS early (via own uploader)",
+   "slot": "2026-12-05@22"
+  },
   {
    "job": "publish",
    "at": "2026-12-05T16:16:46Z",
@@ -4593,12 +4591,6 @@
    "at": "2026-12-01T11:00:47Z",
    "status": "ok",
    "message": "8 clip(s) queued from 2 stream(s)"
-  },
-  {
-   "job": "review",
-   "at": "2026-12-01T02:50:39Z",
-   "status": "ok",
-   "message": "1 change(s): reject fivestars: Jynxzi Says He'd Catch 8 Passes On The Cowboys 😳 | GTA 6"
   }
  ],
  "instagram": {
