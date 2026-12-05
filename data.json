@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-05T22:15:54Z",
- "stats_updated_at": "2026-12-05T22:15:54Z",
+ "generated_at": "2026-12-05T23:15:45Z",
+ "stats_updated_at": "2026-12-05T23:15:45Z",
  "budget": {
   "cap": 2,
-  "left": 1,
+  "left": 0,
   "next_free": "2026-12-06T22:15:54Z",
   "api": {
    "left": 0,
@@ -35,8 +35,8 @@
     "source": "rss"
    },
    "totals": {
-    "published": 15,
-    "queued": 7,
+    "published": 16,
+    "queued": 6,
     "views": 313,
     "likes": 21
    },
@@ -49,6 +49,26 @@
     ]
    },
    "published": [
+    {
+     "title": "Agent00 finds Elite's charger in the SHOWER in GTA 6 😂",
+     "published_at": "2026-12-05T23:15:45Z",
+     "slot": "2026-12-05@18",
+     "youtube_id": null,
+     "thumb": "thumbs/88ee25d4a891.jpg",
+     "thumb_alt": null,
+     "thumb_sm": "thumbs/sm/88ee25d4a891.jpg",
+     "thumb_text": "CHARGER IN SHOWER",
+     "style": "fullscreen",
+     "streamer": "Agent00",
+     "score": 64.0,
+     "url": null,
+     "views": null,
+     "likes": null,
+     "comments": null,
+     "history": [],
+     "seconds": 33.0,
+     "source_url": "https://www.twitch.tv/videos/2948277926"
+    },
     {
      "title": "Agent00: Elite SPIRALS over one missing charger in GTA 6 🤯",
      "published_at": "2026-12-05T18:15:35Z",
@@ -832,44 +852,6 @@
    ],
    "queue": [
     {
-     "id": "88ee25d4a891",
-     "title": "Agent00 finds Elite's charger in the SHOWER in GTA 6 😂",
-     "streamer": "Agent00",
-     "style": "fullscreen",
-     "thumb_sm": "thumbs/sm/88ee25d4a891.jpg",
-     "score": 64.0,
-     "seconds": 33.0,
-     "eta": "2026-12-05T23:00:00Z",
-     "thumb": "thumbs/88ee25d4a891.jpg",
-     "thumb_text": "CHARGER IN SHOWER",
-     "tags": [
-      "agent00",
-      "elite",
-      "gta 6",
-      "charger in shower",
-      "over prepared",
-      "streamer funny moments",
-      "gta 6 funny moments",
-      "agent00 reacts",
-      "relatable humor",
-      "gta vi",
-      "gta 6 gameplay",
-      "gta 6 shorts",
-      "streamer clips"
-     ],
-     "description": "Desk, bed, beanbag, even the shower. Is Elite over-prepared or are you the same?\n\n🎮 Streamer: Agent00\n📺 Full stream: https://www.twitch.tv/videos/2948277926\n\nClipped with credit. All rights belong to the streamer.\n\n#gta6 #shorts #Agent00 #Elite #funny",
-     "drive_id": "1jvMtum42YB2gB8ID0H38E3dtUbb8L9UZ",
-     "review": "approved",
-     "why": "Absurd escalating list of chargers that ends on a punchline.",
-     "hook2": "WAIT FOR THE LAST ONE",
-     "end_text": "OVERPREPARED",
-     "next": false,
-     "created_at": "2026-12-04T11:05:43Z",
-     "source_url": "https://www.twitch.tv/videos/2948277926",
-     "v2": true,
-     "hd": true
-    },
-    {
      "id": "691d942b5d70",
      "title": "Agent00 and Elite rage: \"My time is WORTHLESS\" GTA 6 😤",
      "streamer": "Agent00",
@@ -1101,7 +1083,6 @@
     }
    ],
    "slots_waiting": [
-    "2026-12-05T23:00:00Z",
     "2026-12-06T18:00:00Z",
     "2026-12-06T23:00:00Z",
     "2026-12-07T18:00:00Z",
@@ -1117,7 +1098,7 @@
     "name": "Meltdown On Stream",
     "subscribers": 2,
     "views": 4426,
-    "videos": 11,
+    "videos": 12,
     "source": "rss"
    },
    "totals": {
@@ -1138,19 +1119,25 @@
      "title": "zackrawrr Reacts to GTA 6 Roller Skate Car Thief Game 🛼",
      "published_at": "2026-12-05T22:15:54Z",
      "slot": "2026-12-05@17",
-     "youtube_id": null,
+     "youtube_id": "gI7SlLMqUYM",
      "thumb": "thumbs/1b1d4c32d074.jpg",
-     "thumb_alt": null,
+     "thumb_alt": "https://i.ytimg.com/vi/gI7SlLMqUYM/hqdefault.jpg",
      "thumb_sm": "thumbs/sm/1b1d4c32d074.jpg",
      "thumb_text": "CAR THIEF SKATER",
      "style": "hookcard",
      "streamer": "zackrawrr",
      "score": 62.0,
-     "url": null,
-     "views": null,
-     "likes": null,
-     "comments": null,
-     "history": [],
+     "url": "https://www.youtube.com/shorts/gI7SlLMqUYM",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "history": [
+      [
+       "2026-12-05T23:15:45Z",
+       0,
+       0
+      ]
+     ],
      "seconds": 31.0,
      "source_url": "https://www.twitch.tv/videos/2948190676"
     },
@@ -3440,15 +3427,15 @@
    "stats": {
     "name": "Bean Samjhaye",
     "subscribers": 1,
-    "views": 4560,
+    "views": 4562,
     "videos": 5,
     "source": "rss"
    },
    "totals": {
     "published": 5,
     "queued": 6,
-    "views": 4858,
-    "likes": 65
+    "views": 4877,
+    "likes": 64
    },
    "today": {
     "date": "2026-12-06",
@@ -3472,8 +3459,8 @@
      "streamer": null,
      "score": 91,
      "url": "https://www.youtube.com/shorts/UVKPfEpfXzQ",
-     "views": 287,
-     "likes": 3,
+     "views": 299,
+     "likes": 2,
      "comments": 0,
      "history": [
       [
@@ -3510,6 +3497,11 @@
        "2026-12-05T22:15:54Z",
        238,
        3
+      ],
+      [
+       "2026-12-05T23:15:45Z",
+       287,
+       2
       ]
      ],
      "seconds": 53.3,
@@ -3528,7 +3520,7 @@
      "streamer": null,
      "score": 92,
      "url": "https://www.youtube.com/shorts/S0XAFxyG5jM",
-     "views": 1251,
+     "views": 1258,
      "likes": 9,
      "comments": 0,
      "history": [
@@ -3575,6 +3567,11 @@
       [
        "2026-12-05T22:15:54Z",
        1239,
+       9
+      ],
+      [
+       "2026-12-05T23:15:45Z",
+       1251,
        9
       ]
      ],
@@ -3686,6 +3683,11 @@
       [
        "2026-12-05T21:15:39Z",
        1354,
+       38
+      ],
+      [
+       "2026-12-05T23:15:45Z",
+       1355,
        38
       ]
      ],
@@ -4166,14 +4168,14 @@
   }
  },
  "learned": {
-  "samples": 49,
-  "overall": 2.362,
+  "samples": 50,
+  "overall": 2.343,
   "style": {
    "stack": {
     "n": 14,
     "mean_log_views": 1.997,
     "median_views": 4,
-    "weight": 0.694
+    "weight": 0.708
    },
    "fullframe": {
     "n": 16,
@@ -4182,10 +4184,10 @@
     "weight": 0.5
    },
    "hookcard": {
-    "n": 13,
-    "mean_log_views": 3.123,
-    "median_views": 5,
-    "weight": 2.0
+    "n": 14,
+    "mean_log_views": 2.999,
+    "median_views": 4,
+    "weight": 1.928
    },
    "studio": {
     "n": 3,
@@ -4211,7 +4213,7 @@
     "n": 13,
     "mean_log_views": 1.922,
     "median_views": 5,
-    "weight": 0.644
+    "weight": 0.656
    },
    "CarryMinati": {
     "n": 11,
@@ -4220,10 +4222,10 @@
     "weight": 0.5
    },
    "zackrawrr": {
-    "n": 4,
-    "mean_log_views": 2.416,
-    "median_views": 2,
-    "weight": 1.055
+    "n": 5,
+    "mean_log_views": 2.21,
+    "median_views": 3,
+    "weight": 0.876
    },
    "IShowSpeed": {
     "n": 2,
@@ -4285,13 +4287,13 @@
     "n": 8,
     "mean_log_views": 1.793,
     "median_views": 4,
-    "weight": 0.566
+    "weight": 0.577
    },
    "18": {
-    "n": 13,
-    "mean_log_views": 3.041,
-    "median_views": 4,
-    "weight": 1.971
+    "n": 14,
+    "mean_log_views": 2.923,
+    "median_views": 3,
+    "weight": 1.786
    },
    "20": {
     "n": 11,
@@ -4303,7 +4305,7 @@
     "n": 9,
     "mean_log_views": 1.963,
     "median_views": 4,
-    "weight": 0.671
+    "weight": 0.684
    },
    "17": {
     "n": 1,
@@ -4326,6 +4328,13 @@
   }
  },
  "runs": [
+  {
+   "job": "publish",
+   "at": "2026-12-05T23:17:51Z",
+   "status": "ok",
+   "message": "fivestars: Agent00 finds Elite's charger in the SHOWER in GTA 6 😂 (via Zapier)",
+   "slot": "2026-12-05@18"
+  },
   {
    "job": "publish",
    "at": "2026-12-05T22:17:50Z",
@@ -4699,13 +4708,6 @@
    "at": "2026-12-01T23:15:49Z",
    "status": "warn",
    "message": "fivestars: slot 2026-12-01@18 skipped: no approved Shorts (4 waiting for your review on the dashboard)"
-  },
-  {
-   "job": "publish",
-   "at": "2026-12-01T18:16:31Z",
-   "status": "ok",
-   "message": "fivestars: Agent00 vs COWS on the Road in India: GTA 6 Reaction 🐄 (via own uploader)",
-   "slot": "2026-12-01@13"
   }
  ],
  "instagram": {
