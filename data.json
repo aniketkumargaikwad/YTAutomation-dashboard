@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-05T23:15:45Z",
- "stats_updated_at": "2026-12-05T23:15:45Z",
+ "generated_at": "2026-12-06T00:15:33Z",
+ "stats_updated_at": "2026-12-06T00:15:33Z",
  "budget": {
   "cap": 2,
   "left": 0,
@@ -30,8 +30,8 @@
    "stats": {
     "name": "Five Stars Deep",
     "subscribers": 0,
-    "views": 313,
-    "videos": 15,
+    "views": 312,
+    "videos": 16,
     "source": "rss"
    },
    "totals": {
@@ -53,19 +53,25 @@
      "title": "Agent00 finds Elite's charger in the SHOWER in GTA 6 😂",
      "published_at": "2026-12-05T23:15:45Z",
      "slot": "2026-12-05@18",
-     "youtube_id": null,
+     "youtube_id": "SpOpZli6oNw",
      "thumb": "thumbs/88ee25d4a891.jpg",
-     "thumb_alt": null,
+     "thumb_alt": "https://i.ytimg.com/vi/SpOpZli6oNw/hqdefault.jpg",
      "thumb_sm": "thumbs/sm/88ee25d4a891.jpg",
      "thumb_text": "CHARGER IN SHOWER",
      "style": "fullscreen",
      "streamer": "Agent00",
      "score": 64.0,
-     "url": null,
-     "views": null,
-     "likes": null,
-     "comments": null,
-     "history": [],
+     "url": "https://www.youtube.com/shorts/SpOpZli6oNw",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "history": [
+      [
+       "2026-12-06T00:15:33Z",
+       0,
+       0
+      ]
+     ],
      "seconds": 33.0,
      "source_url": "https://www.twitch.tv/videos/2948277926"
     },
@@ -3427,15 +3433,15 @@
    "stats": {
     "name": "Bean Samjhaye",
     "subscribers": 1,
-    "views": 4562,
+    "views": 4838,
     "videos": 5,
     "source": "rss"
    },
    "totals": {
     "published": 5,
     "queued": 6,
-    "views": 4877,
-    "likes": 64
+    "views": 4880,
+    "likes": 65
    },
    "today": {
     "date": "2026-12-06",
@@ -3459,8 +3465,8 @@
      "streamer": null,
      "score": 91,
      "url": "https://www.youtube.com/shorts/UVKPfEpfXzQ",
-     "views": 299,
-     "likes": 2,
+     "views": 302,
+     "likes": 3,
      "comments": 0,
      "history": [
       [
@@ -3502,6 +3508,11 @@
        "2026-12-05T23:15:45Z",
        287,
        2
+      ],
+      [
+       "2026-12-06T00:15:33Z",
+       302,
+       3
       ]
      ],
      "seconds": 53.3,
@@ -3572,6 +3583,11 @@
       [
        "2026-12-05T23:15:45Z",
        1251,
+       9
+      ],
+      [
+       "2026-12-06T00:15:33Z",
+       1258,
        9
       ]
      ],
